@@ -1,306 +1,399 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MotoBugs</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/index.css" />
+    <link rel="shortcut icon" href="/media/motobug.svg" type="image/x-icon" />
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MotoBugs</title>
-  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/index.css" />
-  <link rel="shortcut icon" href="/media/motobug.svg" type="image/x-icon" />
-</head>
-
-<body>
-  <header class="header">
-    <div class="header__top">
-      <span> Fictional store for testers / get the bike, find the bug </span>
-    </div>
-    <div class="header__bottom">
-      <div class="header__bottom-left">
-        <a href="index.html">
-          <img class="header__logo" src="media/motobugsfull.svg" alt="Motobug logo" />
-        </a>
-        <form action="#" method="post" class="header__search">
-          <input class="form__field" type="search" placeholder="Search bikes, brands…" />
-        </form>
+  <body>
+    <header class="header">
+      <div class="header__top">
+        <span> Fictional store for testers / get the bike, find the bug </span>
       </div>
-      <nav>
-        <ul class="header__nav">
-          <li>
-            <a href="store.html" class="btn btn-white">store</a>
-          </li>
-          <li><a href="store.html" class="btn">favorites</a></li>
-          <li><a href="store.html" class="btn btn-red">cart</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-  <main>
-
-    <!--Product head-->
-    <section>
-      <div class="product__breadcrumb block">
-        <span class="eyebrow">Store › Trail › Honda Africa Twin Adventure Sports DCT Special
-          Edition
-        </span>
-        <a href="store.html" class="btn btn-white">
-          <i class="ri-arrow-left-double-line"></i> back to the store</a>
+      <div class="header__bottom">
+        <div class="header__bottom-left">
+          <a href="index.html">
+            <img
+              class="header__logo"
+              src="media/motobugsfull.svg"
+              alt="Motobug logo"
+            />
+          </a>
+          <form action="#" method="post" class="header__search">
+            <input
+              class="form__field"
+              type="search"
+              placeholder="Search bikes, brands…"
+            />
+          </form>
+        </div>
+        <nav>
+          <ul class="header__nav">
+            <li>
+              <a href="store.html" class="btn btn-white">store</a>
+            </li>
+            <li><a href="store.html" class="btn">favorites</a></li>
+            <li><a href="empty-cart.html" class="btn btn-red">cart</a></li>
+          </ul>
+        </nav>
       </div>
+    </header>
+    <main>
+      <!--Product head-->
+      <section class="product">
+        <div class="product__breadcrumb block">
+          <nav aria-label="Breadcrumb">
+            <ol class="breadcrumb">
+              <li>
+                <a href="store.html">Store</a>
+              </li>
 
-      <!--Product-->
-      <div class="product">
+               <li>
+                <a aria-current="page">Honda Africa Twin Adventure Sports DCT Special</a>
+              </li>
+            </ol>
+          </nav>
+          
+          <a href="store.html" class="btn btn-white">
+            <i class="ri-arrow-left-double-line"></i> back to the store</a
+          >
+        </div>
 
+        <!--Product-->
+        <div>
+          <div class="product__block block">
+            <div class="product__block-left">
+              <picture>
+                <source
+                  srcset="
+                    /media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.avif
+                  "
+                  type="image/avif"
+                  media="(min-width: 65rem)"
+                />
+                <source
+                  srcset="
+                    /media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.webp
+                  "
+                  type="image/webp"
+                  media="(min-width: 65rem)"
+                />
+                <img
+                  class="product__img"
+                  src="/media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.jpg"
+                  alt="Yamaha MT-07"
+                />
+              </picture>
+            </div>
 
-        <div class="product__block block">
-          <div class="product__block-left">
-            <picture>
-              <source srcset="
-                  /media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.avif
-                " type="image/avif" media="(min-width: 65rem)" />
-              <source srcset="
-                  /media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.webp
-                " type="image/webp" media="(min-width: 65rem)" />
-              <img class="product__img" src="/media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.jpg"
-                alt="Yamaha MT-07" />
-            </picture>
-          </div>
+            <div class="product__block-right">
+              <span class="eyebrow red-text">-- Practice environment</span>
+              <h2>Yamaha MT-07</h2>
 
-          <div class="product__block-right">
-            <span class="eyebrow red-text">-- Practice environment</span>
-            <h2>Yamaha MT-07</h2>
+              <span class="product__meta">2021 · 18,500 km · A2</span>
 
-            <span class="product__meta">2021 · 18,500 km · A2</span>
+              <span class="product__price heading-h4">€6,490</span>
+              <span class="product__meta light-text"> or €119/month </span>
+              <div class="product__actions">
+                <div class="qty">
+                  <button
+                    type="button"
+                    class="qty__btn qty__btn--minus"
+                    aria-label="Decrease quantity"
+                  >
+                    −
+                  </button>
+                  <input
+                    class="qty__input"
+                    type="number"
+                    value="1"
+                    min="1"
+                    aria-label="Quantity"
+                  />
+                  <button
+                    type="button"
+                    class="qty__btn qty__btn--plus"
+                    aria-label="Increase quantity"
+                  >
+                    +
+                  </button>
+                </div>
 
-            <span class="product__price heading-h4">€6,490</span>
-            <span class="product__meta light-text"> or €119/month </span>
-            <div class="product__actions">
-              <div class="qty">
-                <button type="button" class="qty__btn qty__btn--minus" aria-label="Decrease quantity">
-                  −
+                <button
+                  type="button"
+                  class="btn btn-red product__add-btn"
+                  data-id="1"
+                >
+                  Add to cart
                 </button>
-                <input class="qty__input" type="number" value="1" min="1" aria-label="Quantity" />
-                <button type="button" class="qty__btn qty__btn--plus" aria-label="Increase quantity">
-                  +
+
+                <button
+                  type="button"
+                  class="product__fav-btn"
+                  data-id="1"
+                  aria-label="Add to favorites"
+                >
+                  <i class="ri-heart-line"></i>
                 </button>
               </div>
+            </div>
+          </div>
 
-              <button type="button" class="btn btn-red product__add-btn" data-id="1">
-                Add to cart
-              </button>
+          <!--Description-->
 
-              <button type="button" class="product__fav-btn" data-id="1" aria-label="Add to favorites">
-                <i class="ri-heart-line"></i>
-              </button>
+          <div class="product__block block">
+            <div class="specs">
+              <h4>specs</h4>
+              <dl>
+                <div class="specs__row">
+                  <dt class="specs__label">Year</dt>
+                  <dd class="specs__value">2021</dd>
+                </div>
+                <div class="specs__row">
+                  <dt class="specs__label">brand</dt>
+                  <dd class="specs__value">Yamaha</dd>
+                </div>
+                <div class="specs__row">
+                  <dt class="specs__label">type</dt>
+                  <dd class="specs__value">Naked</dd>
+                </div>
+                <div class="specs__row">
+                  <dt class="specs__label">Fuel</dt>
+                  <dd class="specs__value">petrol</dd>
+                </div>
+                <div class="specs__row">
+                  <dt class="specs__label">km</dt>
+                  <dd class="specs__value">18500</dd>
+                </div>
+                <div class="specs__row">
+                  <dt class="specs__label">Engine cc</dt>
+                  <dd class="specs__value">689</dd>
+                </div>
+                <div class="specs__row">
+                  <dt class="specs__label">condition</dt>
+                  <dd class="specs__value">Good</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="product__content">
+              <div class="description__content">
+                <h4>description</h4>
+                <p>
+                  This Africa Twin is a well-kept example with full service
+                  history, two keys and a fresh inspection. Fictional listing
+                  for testing purposes only.
+                </p>
+                <p class="light-text">
+                  Delivered with a 12-month warranty and 14-day returns. Test
+                  rides available at the dealer.
+                </p>
+              </div>
+
+              <div class="financing">
+                <h4>Financing simulator</h4>
+
+                <form class="financing__form">
+                  <div class="financing__field">
+                    <label class="financing__label" for="down-payment"
+                      >Down payment (€)</label
+                    >
+                    <input
+                      class="form__field"
+                      id="down-payment"
+                      type="number"
+                      min="0"
+                      placeholder="0"
+                    />
+                  </div>
+                  <div class="financing__field">
+                    <label class="financing__label" for="months">Months</label>
+                    <select class="form__field" id="months" name="months">
+                      <option value="12">12</option>
+                      <option value="24" selected>24</option>
+                      <option value="36">36</option>
+                      <option value="48">48</option>
+                    </select>
+                  </div>
+                </form>
+
+                <div class="financing__result">
+                  <div class="financing__item">
+                    <span class="financing__label">Monthly fee</span>
+                    <output class="financing__value financing__value--red"
+                      >€548</output
+                    >
+                  </div>
+                  <div class="financing__item">
+                    <span class="financing__label">Total to pay</span>
+                    <output class="financing__value">€13,152</output>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
 
-
-
-        <!--Description-->
-
-        <div class="product__block block">
-          <div class="specs">
-            <h4>specs</h4>
-            <dl>
-              <div class="specs__row">
-                <dt class="specs__label">Year</dt>
-                <dd class="specs__value">2021</dd>
-              </div>
-              <div class="specs__row">
-                <dt class="specs__label">brand</dt>
-                <dd class="specs__value">Yamaha</dd>
-              </div>
-              <div class="specs__row">
-                <dt class="specs__label">type</dt>
-                <dd class="specs__value">Naked</dd>
-              </div>
-              <div class="specs__row">
-                <dt class="specs__label">Fuel</dt>
-                <dd class="specs__value">petrol</dd>
-              </div>
-              <div class="specs__row">
-                <dt class="specs__label">km</dt>
-                <dd class="specs__value">18500</dd>
-              </div>
-              <div class="specs__row">
-                <dt class="specs__label">Engine cc</dt>
-                <dd class="specs__value">689</dd>
-              </div>
-              <div class="specs__row">
-                <dt class="specs__label">condition</dt>
-                <dd class="specs__value">Good</dd>
-              </div>
-            </dl>
-          </div>
-
-
-          <div class="product__content">
-
-            <div class="description__content">
-              <h4>description</h4>
-              <p>This Africa Twin is a well-kept example with full service history, two keys
-                and a fresh inspection. Fictional listing for testing purposes only.</p>
-              <p class="light-text">
-                Delivered with a 12-month warranty and 14-day returns. Test rides available at the dealer.
-              </p>
+        <div>
+          <div class="products__block block">
+            <div class="store__head">
+              <span class="eyebrow red-text">More bikes</span>
+              <h4>Related products</h4>
             </div>
+            <ul class="products__grid">
+              <li>
+                <article class="product__card">
+                  <div class="product__media">
+                    <a class="product__link" href="product.html?id=1">
+                      <picture>
+                        <source
+                          srcset="
+                            /media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.avif
+                          "
+                          type="image/avif"
+                          media="(min-width: 12.5rem)"
+                        />
+                        <source
+                          srcset="
+                            /media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.webp
+                          "
+                          type="image/webp"
+                          media="(min-width: 12.5rem)"
+                        />
+                        <img
+                          class="product__img"
+                          src="/media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.jpg"
+                          alt="Yamaha MT-07"
+                        />
+                      </picture>
+                    </a>
+                    <button
+                      class="product__fav"
+                      data-id="1"
+                      aria-label="Add to favorites"
+                    >
+                      <i class="ri-heart-line"></i>
+                    </button>
+                  </div>
 
-            <div class="financing">
-              <h4>Financing simulator</h4>
+                  <h5 class="product__title"><a href="#">Yamaha MT-07</a></h5>
 
-              <form class="financing__form">
-                <div class="financing__field">
-                  <label class="financing__label" for="down-payment">Down payment (€)</label>
-                  <input class="form__field" id="down-payment" type="number" min="0" placeholder="0" />
-                </div>
-                <div class="financing__field">
-                  <label class="financing__label" for="months">Months</label>
-                  <select class="form__field" id="months" name="months">
-                    <option value="12">12</option>
-                    <option value="24" selected>24</option>
-                    <option value="36">36</option>
-                    <option value="48">48</option>
-                  </select>
-                </div>
-              </form>
+                  <span class="product__meta">2021 · 18,500 km · A2</span>
 
-              <div class="financing__result">
-                <div class="financing__item">
-                  <span class="financing__label">Monthly fee</span>
-                  <output class="financing__value financing__value--red">€548</output>
-                </div>
-                <div class="financing__item">
-                  <span class="financing__label">Total to pay</span>
-                  <output class="financing__value">€13,152</output>
-                </div>
-              </div>
-            </div>
+                  <span class="product__price heading-h4">€6,490</span>
+                  <span> or €119/month </span>
+
+                  <button class="btn btn-add-cart" data-id="1">
+                    add to cart
+                  </button>
+                </article>
+              </li>
+
+              <li>
+                <article class="product__card">
+                  <div class="product__media">
+                    <a class="product__link" href="product.html?id=1">
+                      <picture>
+                        <source
+                          srcset="
+                            /media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.avif
+                          "
+                          type="image/avif"
+                          media="(min-width: 12.5rem)"
+                        />
+                        <source
+                          srcset="
+                            /media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.webp
+                          "
+                          type="image/webp"
+                          media="(min-width: 12.5rem)"
+                        />
+                        <img
+                          class="product__img"
+                          src="/media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.jpg"
+                          alt="Yamaha MT-07"
+                        />
+                      </picture>
+                    </a>
+                    <button
+                      class="product__fav"
+                      data-id="1"
+                      aria-label="Add to favorites"
+                    >
+                      <i class="ri-heart-line"></i>
+                    </button>
+                  </div>
+
+                  <h5 class="product__title"><a href="#">Yamaha MT-07</a></h5>
+
+                  <span class="product__meta">2021 · 18,500 km · A2</span>
+
+                  <span class="product__price heading-h4">€6,490</span>
+                  <span> or €119/month </span>
+
+                  <button class="btn btn-add-cart" data-id="1">
+                    add to cart
+                  </button>
+                </article>
+              </li>
+            </ul>
           </div>
         </div>
+      </section>
+    </main>
 
-
-
+    <footer class="footer">
+      <div class="block footer__block">
+        <div class="footer__column footer__column-left">
+          <a href="index.html">
+            <img
+              src="media/motobugsfull-light.svg"
+              alt="Motobug logo"
+              class="footer__logo"
+            />
+          </a>
+          <p>
+            A fictional store built as a practice ground for software testers.
+            Nothing is sold. No payment is real.
+          </p>
+        </div>
+        <div class="footer__column footer__column-center">
+          <span class="eyebrow red-text">links</span>
+          <ul>
+            <li><a href="#">About this site</a></li>
+            <li><a href="#">Store</a></li>
+            <li><a href="#">Cart</a></li>
+          </ul>
+        </div>
+        <div class="footer__column footer__column-right">
+          <span class="eyebrow red-text">Contact</span>
+          <ul>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/daniel-melendez-breto-testing/"
+                ><i class="ri-linkedin-box-fill"></i> Daniel Melendez</a
+              >
+            </li>
+            <li>
+              <a href="mailto:danmelendez1986@gmail.com"
+                ><i class="ri-mail-send-fill"></i>danmelendez1986@gmail.com</a
+              >
+            </li>
+            <li>
+              <a href="https://github.com/DanMelend5"
+                ><i class="ri-github-fill"></i>DanMelend5</a
+              >
+            </li>
+          </ul>
+        </div>
       </div>
-    </section>
-
-    <section>
-            <div class="products__block block">
-                    <div class="store__head">
-                    <span class="eyebrow red-text">More bikes</span>
-                    <h4>Related products</h4>
-                </div>
-                <ul class="products__grid">
-                    <li>
-                        <article class="product__card">
-                            <div class="product__media">
-                                <a class="product__link" href="product.html?id=1">
-                                    <picture>
-                                        <source srcset="
-                        /media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.avif
-                        " type="image/avif" media="(min-width: 12.5rem)" />
-                                        <source srcset="
-                        /media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.webp
-                        " type="image/webp" media="(min-width: 12.5rem)" />
-                                        <img class="product__img"
-                                            src="/media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.jpg"
-                                            alt="Yamaha MT-07" />
-                                    </picture>
-                                </a>
-                                <button class="product__fav" data-id="1" aria-label="Add to favorites">
-                                    <i class="ri-heart-line"></i>
-                                </button>
-                            </div>
-
-                            <h5 class="product__title"><a href="#">Yamaha MT-07</a></h5>
-
-                            <span class="product__meta">2021 · 18,500 km · A2</span>
-
-                            <span class="product__price heading-h4">€6,490</span>
-                            <span> or €119/month </span>
-
-                            <button class="btn btn-add-cart" data-id="1">
-                                add to cart
-                            </button>
-                        </article>
-                    </li>
-
-                    <li>
-                        <article class="product__card">
-                            <div class="product__media">
-                                <a class="product__link" href="product.html?id=1">
-                                    <picture>
-                                        <source srcset="
-                        /media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.avif
-                        " type="image/avif" media="(min-width: 12.5rem)" />
-                                        <source srcset="
-                        /media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.webp
-                        " type="image/webp" media="(min-width: 12.5rem)" />
-                                        <img class="product__img"
-                                            src="/media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.jpg"
-                                            alt="Yamaha MT-07" />
-                                    </picture>
-                                </a>
-                                <button class="product__fav" data-id="1" aria-label="Add to favorites">
-                                    <i class="ri-heart-line"></i>
-                                </button>
-                            </div>
-
-                            <h5 class="product__title"><a href="#">Yamaha MT-07</a></h5>
-
-                            <span class="product__meta">2021 · 18,500 km · A2</span>
-
-                            <span class="product__price heading-h4">€6,490</span>
-                            <span> or €119/month </span>
-
-                            <button class="btn btn-add-cart" data-id="1">
-                                add to cart
-                            </button>
-                        </article>
-                    </li>
-
-                   
-                </ul>
-            </div>
-        </section>
-  </main>
-
-  <footer class="footer">
-    <div class="block footer__block">
-      <div class="footer__column footer__column-left">
-        <a href="index.html">
-          <img src="media/motobugsfull-light.svg" alt="Motobug logo" class="footer__logo" />
-        </a>
-        <p>
-          A fictional store built as a practice ground for software testers.
-          Nothing is sold. No payment is real.
-        </p>
-      </div>
-      <div class="footer__column footer__column-center">
-        <span class="eyebrow red-text">links</span>
-        <ul>
-          <li><a href="#">About this site</a></li>
-          <li><a href="#">Store</a></li>
-          <li><a href="#">Cart</a></li>
-        </ul>
-      </div>
-      <div class="footer__column footer__column-right">
-        <span class="eyebrow red-text">Contact</span>
-        <ul>
-          <li>
-            <a href="https://www.linkedin.com/in/daniel-melendez-breto-testing/"><i class="ri-linkedin-box-fill"></i>
-              Daniel Melendez</a>
-          </li>
-          <li>
-            <a href="mailto:danmelendez1986@gmail.com"><i class="ri-mail-send-fill"></i>danmelendez1986@gmail.com</a>
-          </li>
-          <li>
-            <a href="https://github.com/DanMelend5"><i class="ri-github-fill"></i>DanMelend5</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </footer>
-</body>
-
+    </footer>
+  </body>
 </html>
