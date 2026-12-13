@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MotoBugs</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/index.css" />
+    <link rel="shortcut icon" href="/media/motobug.svg" type="image/x-icon" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__top">
+            <span> Fictional store for testers / get the bike, find the bug </span>
+        </div>
+        <div class="header__bottom">
+            <div class="header__bottom-left">
+                <a href="index.html">
+                    <img class="header__logo" src="media/motobugsfull.svg" alt="Motobug logo" />
+                </a>
+                <form action="#" method="post" class="header__search">
+                    <input class="form__field" type="search" placeholder="Search bikes, brands…" />
+                </form>
+            </div>
+            <nav>
+                <ul class="header__nav">
+                    <li>
+                        <a href="store.html" class="btn btn-white">store</a>
+                    </li>
+                    <li><a href="store.html" class="btn">favorites</a></li>
+                    <li><a href="store.html" class="btn btn-red">cart</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="cart">
+            <div class="cart__block block">
+                <div class="cart__head">
+                    <span class="eyebrow red-text">step 1</span>
+                    <div class="cart__head-bottom">
+                        <h2 class="heading-h1">
+                            Your cart
+                        </h2>
+                        <span class="light-text">(0 items)</span>
+                    </div>
+                </div>
+                <div class="cart__layout">
+                    <div class="cart__items">
+
+                        <!--Cart Table-->
+
+                        <table class="cart__table">
+                            <thead>
+                                <tr>
+                                    <th scope="col" colspan="2">Bike</th>
+                                    <th scope="col">Unit</th>
+                                    <th scope="col">Qty</th>
+                                    <th scope="col">Subtotal</th>
+                                    <th scope="col"></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="cart__row" data-id="1">
+                                    <td class="cart__img"><img
+                                            src="/media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.jpg" alt="" />
+                                    </td>
+                                    <th scope="row" class="cart__name">Triumph Bonneville Bobber</th>
+                                    <td>€10,200</td>
+                                    <td>
+                                        <div class="qty">
+                                            <button type="button" class="qty__btn qty__btn--minus"
+                                                aria-label="Decrease quantity">
+                                                −
+                                            </button>
+                                            <input class="qty__input" type="number" value="1" min="1"
+                                                aria-label="Quantity" />
+                                            <button type="button" class="qty__btn qty__btn--plus"
+                                                aria-label="Increase quantity">
+                                                +
+                                            </button>
+                                        </div>
+                                    </td>
+                                    <td class="cart__subtotal">€10,200</td>
+                                    <td class="cart__action">
+                                        <button type="button" class="btn btn-white">Remove</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="product__filters">
+                            <form id="discount__form" class="filters__form" action="#" method="post">
+                                <div class="product__filter">
+                                    <label for="Discount">Discount Code</label>
+                                    <input id="Discount" class="form__field" type="text" placeholder="Try MOTOBUG" />
+                                </div>
+
+                                <button type="button" class="btn">Apply</button>
+                            </form>
+                        </div>
+                    </div>
+
+
+                    <div class="order__summary">
+                        <h4>Order summary</h4>
+                        <div class="order__cal">
+                            <dl>
+                                <div class="summary__row">
+                                    <dt class="specs__label">Subtotal</dt>
+                                    <dd class="specs__value">€10,200</dd>
+                                </div>
+                                <div class="summary__row">
+                                    <dt class="specs__label">Discount </dt>
+                                    <dd class="specs__value"> −€0</dd>
+                                </div>
+                                <div class="summary__row">
+                                    <dt class="specs__label">Shipping</dt>
+                                    <dd class="specs__value">Free</dd>
+                                </div>
+                                <div class="summary__row summary__row-total">
+                                    <dt class="specs__label">Total</dt>
+                                    <dd class="specs__value">€10,200</dd>
+                                </div>
+                            </dl>
+                        </div>
+                        <p>Free shipping above €8,000. Taxes included. Nothing is really charged.</p>
+                    </div>
+                </div>
+                <div class="cart__buttons">
+                    <div>
+                        <a href="store.html" class="btn btn-white">continue shopping</a>
+                        <a href="empty-cart.html" class="btn btn-white">clear cart</a>
+                    </div>
+                    <a href="checkout.html" class="btn btn-red">Proceed to checkout</a>
+                </div>
+
+            </div>
+
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="block footer__block">
+            <div class="footer__column footer__column-left">
+                <a href="index.html">
+                    <img src="media/motobugsfull-light.svg" alt="Motobug logo" class="footer__logo" />
+                </a>
+                <p>
+                    A fictional store built as a practice ground for software testers.
+                    Nothing is sold. No payment is real.
+                </p>
+            </div>
+            <div class="footer__column footer__column-center">
+                <span class="eyebrow red-text">links</span>
+                <ul>
+                    <li><a href="#">About this site</a></li>
+                    <li><a href="#">Store</a></li>
+                    <li><a href="#">Cart</a></li>
+                </ul>
+            </div>
+            <div class="footer__column footer__column-right">
+                <span class="eyebrow red-text">Contact</span>
+                <ul>
+                    <li>
+                        <a href="https://www.linkedin.com/in/daniel-melendez-breto-testing/"><i
+                                class="ri-linkedin-box-fill"></i>
+                            Daniel Melendez</a>
+                    </li>
+                    <li>
+                        <a href="mailto:danmelendez1986@gmail.com"><i
+                                class="ri-mail-send-fill"></i>danmelendez1986@gmail.com</a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/DanMelend5"><i class="ri-github-fill"></i>DanMelend5</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
