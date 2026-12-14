@@ -48,60 +48,52 @@
                     </div>
                 </div>
                 <div class="cart__layout">
-                    <div class="cart__items">
-
-                        <!--Cart Table-->
-
-
-                        
-                        <table class="cart__table">
-                            <thead>
-                                <tr>
-                                    <th scope="col" colspan="2">Bike</th>
-                                    <th scope="col">Unit</th>
-                                    <th scope="col">Qty</th>
-                                    <th scope="col">Subtotal</th>
-                                    <th scope="col"></th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr class="cart__row" data-id="1">
-                                    <td class="cart__img"><img
-                                            src="/media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.jpg" alt="" />
-                                    </td>
-                                    <th scope="row" class="cart__name">Triumph Bonneville Bobber</th>
-                                    <td>€10,200</td>
-                                    <td>
-                                        <div class="qty">
-                                            <button type="button" class="qty__btn qty__btn--minus"
-                                                aria-label="Decrease quantity">
-                                                −
-                                            </button>
-                                            <input class="qty__input" type="number" value="1" min="1"
-                                                aria-label="Quantity" />
-                                            <button type="button" class="qty__btn qty__btn--plus"
-                                                aria-label="Increase quantity">
-                                                +
-                                            </button>
-                                        </div>
-                                    </td>
-                                    <td class="cart__subtotal">€10,200</td>
-                                    <td class="cart__action">
-                                        <button type="button" class="btn btn-white">Remove</button>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                        <div class="product__filters">
-                            <form id="discount__form" class="form__group" action="#" method="post">
-                                <div class="form__field">
-                                    <label for="Discount">Discount Code</label>
-                                    <input id="Discount" class="form__box" type="text" placeholder="Try MOTOBUG" />
+                    <div class="cart__summary">
+                        <div class="cart__grid">
+                            <div class="cart__row">
+                                <div class=" form__label"> Bike</div>
+                                <div class="form__label">Unit </div>
+                                <div class="form__label">Qty </div>
+                                <div class="form__label">Subtotal </div>
+                                <div></div>
+                            </div>
+                            <div class="cart__row" data-id="1">
+                                <div class="cart__img" > <img
+                                        src="/media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.jpg" alt="" />
+                                    <a href="product.html">Yamaha MT </a>
                                 </div>
 
-                                <button type="button" class="btn">Apply</button>
-                            </form>
+                                <div class="">€10,200 </div>
+
+                                <div class="qty">
+                                    <button type="button" class="qty__btn qty__btn--minus"
+                                        aria-label="Decrease quantity">
+                                        −
+                                    </button>
+                                    <input class="qty__input" type="number" value="1" min="1" aria-label="Quantity" />
+                                    <button type="button" class="qty__btn qty__btn--plus"
+                                        aria-label="Increase quantity">
+                                        +
+                                    </button>
+                                </div>
+
+                                <div class="cart__subtotal"> €10,200</div>
+                                <button type="button" class="btn btn-white">Remove</button>
+                            </div>
+
                         </div>
+
+
+
+                        <form id="discount__form" class="form__group" action="#" method="post">
+                            <div class="form__field">
+                                <label class="form__label" for="Discount">Discount Code</label>
+                                <input id="Discount" class="form__box" type="text" placeholder="Try MOTOBUG" />
+                            </div>
+
+                            <button type="button" class="btn">Apply</button>
+                        </form>
+
                     </div>
 
 
@@ -110,19 +102,19 @@
                         <div class="order__cal">
                             <dl>
                                 <div class="summary__row">
-                                    <dt class="specs__label">Subtotal</dt>
+                                    <dt class="form__label">Subtotal</dt>
                                     <dd class="specs__value">€10,200</dd>
                                 </div>
                                 <div class="summary__row">
-                                    <dt class="specs__label">Discount </dt>
+                                    <dt class="form__label">Discount </dt>
                                     <dd class="specs__value"> −€0</dd>
                                 </div>
                                 <div class="summary__row">
-                                    <dt class="specs__label">Shipping</dt>
+                                    <dt class="form__label">Shipping</dt>
                                     <dd class="specs__value">Free</dd>
                                 </div>
                                 <div class="summary__row summary__row-total">
-                                    <dt class="specs__label">Total</dt>
+                                    <dt class="form__label">Total</dt>
                                     <dd class="specs__value">€10,200</dd>
                                 </div>
                             </dl>

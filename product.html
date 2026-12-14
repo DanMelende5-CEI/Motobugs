@@ -153,31 +153,31 @@
               <h4>specs</h4>
               <dl>
                 <div class="specs__row">
-                  <dt class="specs__label">Year</dt>
+                  <dt class="form__label">Year</dt>
                   <dd class="specs__value">2021</dd>
                 </div>
                 <div class="specs__row">
-                  <dt class="specs__label">brand</dt>
+                  <dt class="form__label">brand</dt>
                   <dd class="specs__value">Yamaha</dd>
                 </div>
                 <div class="specs__row">
-                  <dt class="specs__label">type</dt>
+                  <dt class="form__label">type</dt>
                   <dd class="specs__value">Naked</dd>
                 </div>
                 <div class="specs__row">
-                  <dt class="specs__label">Fuel</dt>
+                  <dt class="form__label">Fuel</dt>
                   <dd class="specs__value">petrol</dd>
                 </div>
                 <div class="specs__row">
-                  <dt class="specs__label">km</dt>
+                  <dt class="form__label">km</dt>
                   <dd class="specs__value">18500</dd>
                 </div>
                 <div class="specs__row">
-                  <dt class="specs__label">Engine cc</dt>
+                  <dt class="form__label">Engine cc</dt>
                   <dd class="specs__value">689</dd>
                 </div>
                 <div class="specs__row">
-                  <dt class="specs__label">condition</dt>
+                  <dt class="form__label">condition</dt>
                   <dd class="specs__value">Good</dd>
                 </div>
               </dl>
@@ -200,22 +200,22 @@
               <div class="financing">
                 <h4>Financing simulator</h4>
 
-                <form class="financing__form">
-                  <div class="financing__field">
-                    <label class="financing__label" for="down-payment"
+                <form class="form__group">
+                  <div class="form__field">
+                    <label class="form__label" for="down-payment"
                       >Down payment (€)</label
                     >
                     <input
-                      class="form__field"
+                      class="form__box"
                       id="down-payment"
                       type="number"
                       min="0"
                       placeholder="0"
                     />
                   </div>
-                  <div class="financing__field">
-                    <label class="financing__label" for="months">Months</label>
-                    <select class="form__field" id="months" name="months">
+                  <div class="form__field">
+                    <label class="form__label" for="months">Months</label>
+                    <select class="form__box" id="months" name="months">
                       <option value="12">12</option>
                       <option value="24" selected>24</option>
                       <option value="36">36</option>
@@ -224,18 +224,18 @@
                   </div>
                 </form>
 
-                <div class="financing__result">
-                  <div class="financing__item">
-                    <span class="financing__label">Monthly fee</span>
+                <form class="financing__result">
+                  <div class="form__field">
+                    <label class="form__label">Monthly fee</label>
                     <output class="financing__value financing__value--red"
                       >€548</output
                     >
                   </div>
-                  <div class="financing__item">
-                    <span class="financing__label">Total to pay</span>
+                  <div class="form__field">
+                    <label class="form__label">Total to pay</label>
                     <output class="financing__value">€13,152</output>
                   </div>
-                </div>
+                </form>
               </div>
             </div>
           </div>
