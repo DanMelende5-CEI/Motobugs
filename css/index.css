@@ -246,7 +246,7 @@ section {
   text-transform: uppercase;
 }
 
-.form__field {
+.form__box {
   width: 100%;
   height: var(--field-height);
   padding: 0 var(--size-sm);
@@ -262,6 +262,13 @@ section {
     -webkit-appearance: none;
     margin: 0;
   }
+}
+
+.form__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-xs);
+  flex: 1 1 10rem;
 }
 
 /************************** Product Actions *****************/
@@ -689,10 +696,6 @@ section {
 }
 
 /************************** Product filters *******************/
-.product__filtgers {
-  border: var(--black-border);
-  padding: var(--size-lg);
-}
 
 .form__group {
   display: flex;
@@ -711,12 +714,7 @@ section {
   }
 }
 
-.product__filter {
-  display: flex;
-  flex-direction: column;
-  gap: var(--size-xs);
-  flex: 1 1 10rem;
-}
+
 
 .found__bikes {
   font: var(--font-h5);
@@ -966,6 +964,13 @@ section {
   display: flex;
   justify-content: space-between;
   gap: var(--size-sm);
+  flex-wrap: wrap;
+}
+
+.cart__buttons--left{
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--size-xs);
 }
 
 /* Cart__layout*/

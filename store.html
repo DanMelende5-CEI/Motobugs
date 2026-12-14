@@ -21,7 +21,7 @@
                     <img class="header__logo" src="media/motobugsfull.svg" alt="Motobug logo" />
                 </a>
                 <form action="#" method="post" class="header__search">
-                    <input class="form__field" type="search" placeholder="Search bikes, brands…" />
+                    <input class="form__box" type="search" placeholder="Search bikes, brands…" />
                 </form>
             </div>
             <nav>
@@ -36,6 +36,7 @@
         </div>
     </header>
     <main>
+
         <!--STORE HERO-->
         <section class="section-dark">
             <div class="store__hero__block block">
@@ -56,10 +57,10 @@
                 </div>
                 
                     <form id="product__filters__form" class="form__group" action="#" method="post">
-                        <div class="product__filtder">
+                        <div class="form__field">
                             <label for="Type">Type</label>
 
-                            <select name="type" id="Type" class="form__field">
+                            <select name="type" id="Type" class="form__box">
                                 <option value="All types" selected>All types</option>
                                 <option value="Enduro">Enduro</option>
                                 <option value="Naked">Naked</option>
@@ -70,9 +71,9 @@
                             </select>
                         </div>
 
-                        <div class="product__filter">
+                        <div class="form__field">
                             <label for="brands">Brands</label>
-                            <select name="brands" id="brands" class="form__field">
+                            <select name="brands" id="brands" class="form__box">
                                 <option value="all" selected>All brands</option>
                                 <option value="BMW">BMW</option>
                                 <option value="Ducati">Ducati</option>
@@ -87,15 +88,15 @@
                             </select>
                         </div>
 
-                        <div class="product__filter">
+                        <div class="form__field">
                             <label for="Max_Price">Max price (€)</label>
-                            <input id="Max_Price" class="form__field" type="number" placeholder="e.g 9000" />
+                            <input id="Max_Price" class="form__box" type="number" placeholder="e.g 9000" />
                         </div>
 
-                        <div class="product__filter">
+                        <div class="form__field">
                             <label for="Type">Sort by</label>
 
-                            <select name="type" id="Sort" class="form__field">
+                            <select name="type" id="Sort" class="form__box">
                                 <option value="All types" selected>Color</option>
                                 <option value="Condition">Condition</option>
                                 <option value="Licence">Licence</option>
