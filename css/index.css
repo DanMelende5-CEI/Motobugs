@@ -689,7 +689,7 @@ section {
 }
 
 /************************** Product filters *******************/
-.product__filters {
+.product__filtgers {
   border: var(--black-border);
   padding: var(--size-lg);
 }
@@ -700,6 +700,8 @@ section {
   align-items: flex-end;
   justify-content: space-between;
   flex-wrap: wrap;
+    border: var(--black-border);
+  padding: var(--size-lg);
 
   & .found__bikes,
   & .btn {
