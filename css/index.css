@@ -694,7 +694,7 @@ section {
   padding: var(--size-lg);
 }
 
-.filters__form {
+.form__group {
   display: flex;
   gap: var(--size-md);
   align-items: flex-end;
@@ -1051,27 +1051,6 @@ section {
 }
 
 /************************* CHECKOUT *************************/
-
-.checkout__steps {
-  display: flex;
-  border: var(--black-border);
-  width: fit-content;
-}
-.checkout__step {
-  display: flex;
-  gap: var(--size-xs);
-  padding: var(--size-md) var(--size-xs);
-  align-items: center;
-  justify-content: center;
-}
-.checkout__step--red {
-  display: flex;
-  gap: var(--size-xs);
-  padding: var(--size-md) var(--size-xs);
-  align-items: center;
-  color: var(--color-white);
-  background-color: var(--color-red);
-}
 
 
 /************ checkout form **************/
