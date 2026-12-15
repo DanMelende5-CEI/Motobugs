@@ -43,116 +43,97 @@
                     <div class="cart__head-bottom">
                         <h2 class="heading-h1">checkout</h2>
                     </div>
-                    
                 </div>
 
                 <div class="cart__layout">
-                    <div class="cart__items">
-                        <div class="checkout__form">
-                            <form id="checkout__form" class="checkout" action="#" method="post">
-                                <div class="form__columns">
-                                    <div class="form__group">
-                                        <label for="name">Name</label>
-                                        <input id="name" name="name" class="form__field" type="text" placeholder="" />
-                                    </div>
-                                    <div class="form__group">
-                                        <label for="last__name">Last Name</label>
-                                        <input id="last__name" name="last__name" class="form__field" type="text" />
-                                    </div>
-                                </div>
-
-                                <div class="form__columns">
-                                    <div class="form__group">
-                                        <label for="email">Email</label>
-                                        <input id="email" class="form__field" type="text" placeholder="" />
-                                    </div>
-                                    <div class="form__group">
-                                        <label for="phone">Phone</label>
-                                        <input id="phone" class="form__field" type="text" placeholder="" />
-                                    </div>
-                                </div>
-
-                                <div class="form__columns">
-                                    <div class="form__group">
-                                        <label for="id__number">Id Number</label>
-                                        <input id="id__number" class="form__field" type="text" placeholder="" />
-                                    </div>
-                                    <div class="form__group">
-                                        <label for="post__code">Post Code</label>
-                                        <input id="post__code" class="form__field" type="text" placeholder="" />
-                                    </div>
-
-                                </div>
-
-                                <div class="form__columns">
-                                    <div class="form__group">
-                                        <label for="Address">Address</label>
-                                        <input id="Address" class="form__field" type="text" placeholder="" />
-                                    </div>
-                                </div>
-
-                                <div class="form__columns">
-                                    <div class="form__group">
-                                        <label for="city">City</label>
-                                        <input id="city" class="form__field" type="text" placeholder="" />
-                                    </div>
-                                    <div class="form__group">
-                                        <label for="Country">Country</label>
-                                        <input id="Country" class="form__field" type="text" placeholder="" />
-                                    </div>
-                                </div>
-
-                                <div class="form__columns">
-                                    <div class="form__group">
-                                        <span>Payment Methods</span>
-                                        <label for="credit__card">Credit card</label>
-                                        <input id="credit__card" class="form__field" type="radio" placeholder="" />
-                                    </div>
-                                    <div class="form__group">
-                                        <label for="bank__transfer">Bank Transfer</label>
-                                        <input id="bank__transfer" class="form__field" type="radio" placeholder="" />
-                                    </div>
-
-                                    <div class="form__group">
-                                        <label for="pay__store">Pay at the store</label>
-                                        <input id="pay__store" class="form__field" type="radio" placeholder="" />
-                                    </div>
-                                </div>
-
-
-
-                                <div class="form__group">
-                                    <label for="notes">notes</label>
-                                    <textarea id="notes" class="form__field" type="radio" placeholder=""></textarea>
-                                </div>
-
-
-                            </form>
-                            <div class="cart__buttons">
-                                <div>
-                                    <a href="store.html" class="btn btn-white">back to the store</a>
-
-                                </div>
-                                <a href="checkout.html" class="btn btn-red">continue to review</a>
-                            </div>
+                    <form id="checkout__form" class="checkout__grid form__group" action="#" method="post">
+                        <div class="form__field">
+                            <label for="name" class="form__label">Name</label>
+                            <input id="name" name="name" class="form__box" type="text" />
                         </div>
-                    </div>
+                        <div class="form__field">
+                            <label for="last-name" class="form__label">Last Name</label>
+                            <input id="last-name" name="last-name" class="form__box" type="text" />
+                        </div>
+
+                        <div class="form__field">
+                            <label for="email" class="form__label">Email</label>
+                            <input id="email" class="form__box" type="email" />
+                        </div>
+                        <div class="form__field">
+                            <label for="phone" class="form__label">Phone</label>
+                            <input id="phone" class="form__box" type="tel" />
+                        </div>
+
+                        <div class="form__field">
+                            <label for="id-number">Id Number</label>
+                            <input id="id-number" class="form__box" type="text" />
+                        </div>
+                        <div class="form__field">
+                            <label for="post-code" class="form__label">Post Code</label>
+                            <input id="post-code" class="form__box" type="text" />
+                        </div>
+
+                        <div class="form__field form__field--full">
+                            <label for="address" class="form__label form__field--full">Address</label>
+                            <input id="address" class="form__box" type="text" />
+                        </div>
+
+                        <div class="form__field">
+                            <label for="city" class="form__label">City</label>
+                            <input id="city" class="form__box" type="text" />
+                        </div>
+                        <div class="form__field">
+                            <label class="form__label" for="country">Country</label>
+                            <input id="country" class="form__box" type="text" />
+                        </div>
+
+                        <fieldset class="payment__methods">
+                            <legend class="form__label">Payment method</legend>
+                            <label><input type="radio" name="payment" value="card" checked /> Credit card (fake)</label>
+                            <label><input type="radio" name="payment" value="transfer" /> Bank transfer (fake)</label>
+                            <label><input type="radio" name="payment" value="dealer" /> Pay at the dealer</label>
+                        </fieldset>
+
+                        <div class="form__field form__field--full">
+                            <label class="form__label" for="notes">Notes (optional)</label>
+                            <textarea id="notes" name="notes" class="form__box" rows="4"></textarea>
+                        </div>
+
+                        <div class="cart__buttons">
+                            <div>
+                                <a href="store.html" class="btn btn-white">back to the store</a>
+                            </div>
+                            <button type="submit" class="btn btn-red">continue to review</button>
+                        </div>
+                    </form>
 
                     <div class="order__summary">
-                        <h4>Your order</h4>
+                        <h4>Order summary</h4>
                         <div class="order__cal">
                             <dl>
                                 <div class="summary__row">
-                                    <dt class="specs__label">1 × Triumph Bonneville Bobber</dt>
+                                    <dt class="form__label">Subtotal</dt>
                                     <dd class="specs__value">€10,200</dd>
                                 </div>
-
+                                <div class="summary__row">
+                                    <dt class="form__label">Discount</dt>
+                                    <dd class="specs__value">−€0</dd>
+                                </div>
+                                <div class="summary__row">
+                                    <dt class="form__label">Shipping</dt>
+                                    <dd class="specs__value">Free</dd>
+                                </div>
                                 <div class="summary__row summary__row-total">
-                                    <dt class="specs__label">Total</dt>
+                                    <dt class="form__label">Total</dt>
                                     <dd class="specs__value">€10,200</dd>
                                 </div>
                             </dl>
                         </div>
+                        <p>
+                            Free shipping above €8,000. Taxes included. Nothing is really
+                            charged.
+                        </p>
                     </div>
                 </div>
 
