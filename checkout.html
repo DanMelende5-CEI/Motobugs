@@ -1,183 +1,241 @@
 <!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MotoBugs</title>
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <!-- Primary Meta Tags -->
+<title>Motobugs</title>
+<meta name="title" content="Motobugs" />
+<meta name="description" content="A fictional store built as a practice ground for software testers. Nothing is sold. No payment is real." />
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://metatags.io/" />
+<meta property="og:title" content="Motobugs" />
+<meta property="og:description" content="A fictional store built as a practice ground for software testers. Nothing is sold. No payment is real." />
+<meta property="og:image" content="https://metatags.io/images/meta-tags.png" />
+
+<!-- X (Twitter) -->
+<meta property="twitter:card" content="summary_large_image" />
+<meta property="twitter:url" content="https://metatags.io/" />
+<meta property="twitter:title" content="Motobugs" />
+<meta property="twitter:description" content="A fictional store built as a practice ground for software testers. Nothing is sold. No payment is real." />
+<meta property="twitter:image" content="https://metatags.io/images/meta-tags.png" />
+
+<!-- Meta Tags Generated with https://metatags.io -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="/css/index.css" />
     <link rel="shortcut icon" href="/media/motobug.svg" type="image/x-icon" />
-</head>
+  </head>
 
-<body>
+  <body>
     <header class="header">
-        <div class="header__top">
-            <span> Fictional store for testers / get the bike, find the bug </span>
+      <div class="header__top">
+        <span> Fictional store for testers / get the bike, find the bug </span>
+      </div>
+      <div class="header__bottom">
+        <div class="header__bottom-left">
+          <a href="index.html">
+            <img
+              class="header__logo"
+              src="media/motobugsfull.svg"
+              alt="Motobug logo"
+            />
+          </a>
+          <form action="#" method="post" class="header__search">
+            <input
+              class="form__box"
+              type="search"
+              placeholder="Search bikes, brands…"
+            />
+          </form>
         </div>
-        <div class="header__bottom">
-            <div class="header__bottom-left">
-                <a href="index.html">
-                    <img class="header__logo" src="media/motobugsfull.svg" alt="Motobug logo" />
-                </a>
-                <form action="#" method="post" class="header__search">
-                    <input class="form__box" type="search" placeholder="Search bikes, brands…" />
-                </form>
-            </div>
-            <nav>
-                <ul class="header__nav">
-                    <li>
-                        <a href="store.html" class="btn btn-white">store</a>
-                    </li>
-                    <li><a href="store.html" class="btn">favorites</a></li>
-                    <li><a href="store.html" class="btn btn-red">cart</a></li>
-                </ul>
-            </nav>
-        </div>
+        <nav>
+          <ul class="header__nav">
+            <li>
+              <a href="store.html" class="btn btn-white">store</a>
+            </li>
+            <li><a href="store.html" class="btn">favorites</a></li>
+            <li><a href="store.html" class="btn btn-red">cart</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
     <main>
-        <section class="cart">
-            <div class="cart__block block">
-                <div class="cart__head">
-                    <span class="eyebrow red-text">step 2</span>
-                    <div class="cart__head-bottom">
-                        <h2 class="heading-h1">checkout</h2>
-                    </div>
-                </div>
-
-                <div class="cart__layout">
-                    <form id="checkout__form" class="checkout__grid form__group" action="#" method="post">
-                        <div class="form__field">
-                            <label for="name" class="form__label">Name</label>
-                            <input id="name" name="name" class="form__box" type="text" />
-                        </div>
-                        <div class="form__field">
-                            <label for="last-name" class="form__label">Last Name</label>
-                            <input id="last-name" name="last-name" class="form__box" type="text" />
-                        </div>
-
-                        <div class="form__field">
-                            <label for="email" class="form__label">Email</label>
-                            <input id="email" class="form__box" type="email" />
-                        </div>
-                        <div class="form__field">
-                            <label for="phone" class="form__label">Phone</label>
-                            <input id="phone" class="form__box" type="tel" />
-                        </div>
-
-                        <div class="form__field">
-                            <label for="id-number">Id Number</label>
-                            <input id="id-number" class="form__box" type="text" />
-                        </div>
-                        <div class="form__field">
-                            <label for="post-code" class="form__label">Post Code</label>
-                            <input id="post-code" class="form__box" type="text" />
-                        </div>
-
-                        <div class="form__field form__field--full">
-                            <label for="address" class="form__label form__field--full">Address</label>
-                            <input id="address" class="form__box" type="text" />
-                        </div>
-
-                        <div class="form__field">
-                            <label for="city" class="form__label">City</label>
-                            <input id="city" class="form__box" type="text" />
-                        </div>
-                        <div class="form__field">
-                            <label class="form__label" for="country">Country</label>
-                            <input id="country" class="form__box" type="text" />
-                        </div>
-
-                        <fieldset class="payment__methods">
-                            <legend class="form__label">Payment method</legend>
-                            <label><input type="radio" name="payment" value="card" checked /> Credit card (fake)</label>
-                            <label><input type="radio" name="payment" value="transfer" /> Bank transfer (fake)</label>
-                            <label><input type="radio" name="payment" value="dealer" /> Pay at the dealer</label>
-                        </fieldset>
-
-                        <div class="form__field form__field--full">
-                            <label class="form__label" for="notes">Notes (optional)</label>
-                            <textarea id="notes" name="notes" class="form__box" rows="4"></textarea>
-                        </div>
-
-                        <div class="cart__buttons">
-                            <div>
-                                <a href="store.html" class="btn btn-white">back to the store</a>
-                            </div>
-                            <button type="submit" class="btn btn-red">continue to review</button>
-                        </div>
-                    </form>
-
-                    <div class="order__summary">
-                        <h4>Order summary</h4>
-                        <div class="order__cal">
-                            <dl>
-                                <div class="summary__row">
-                                    <dt class="form__label">Subtotal</dt>
-                                    <dd class="specs__value">€10,200</dd>
-                                </div>
-                                <div class="summary__row">
-                                    <dt class="form__label">Discount</dt>
-                                    <dd class="specs__value">−€0</dd>
-                                </div>
-                                <div class="summary__row">
-                                    <dt class="form__label">Shipping</dt>
-                                    <dd class="specs__value">Free</dd>
-                                </div>
-                                <div class="summary__row summary__row-total">
-                                    <dt class="form__label">Total</dt>
-                                    <dd class="specs__value">€10,200</dd>
-                                </div>
-                            </dl>
-                        </div>
-                        <p>
-                            Free shipping above €8,000. Taxes included. Nothing is really
-                            charged.
-                        </p>
-                    </div>
-                </div>
-
+      <section class="cart">
+        <div class="cart__block block">
+          <div class="cart__head">
+            <span class="eyebrow red-text">step 2</span>
+            <div class="cart__head-bottom">
+              <h2 class="heading-h1">checkout</h2>
             </div>
-        </section>
+          </div>
+
+          <div class="cart__layout">
+            <form
+              id="checkout__form"
+              class="checkout__grid form__group"
+              action="#"
+              method="post"
+            >
+              <div class="form__field">
+                <label for="name" class="form__label">Name</label>
+                <input id="name" name="name" class="form__box" type="text" />
+              </div>
+              <div class="form__field">
+                <label for="last-name" class="form__label">Last Name</label>
+                <input
+                  id="last-name"
+                  name="last-name"
+                  class="form__box"
+                  type="text"
+                />
+              </div>
+
+              <div class="form__field">
+                <label for="email" class="form__label">Email</label>
+                <input id="email" class="form__box" type="email" />
+              </div>
+              <div class="form__field">
+                <label for="phone" class="form__label">Phone</label>
+                <input id="phone" class="form__box" type="tel" />
+              </div>
+
+              <div class="form__field">
+                <label for="id-number">Id Number</label>
+                <input id="id-number" class="form__box" type="text" />
+              </div>
+              <div class="form__field">
+                <label for="post-code" class="form__label">Post Code</label>
+                <input id="post-code" class="form__box" type="text" />
+              </div>
+
+              <div class="form__field form__field--full">
+                <label for="address" class="form__label form__field--full"
+                  >Address</label
+                >
+                <input id="address" class="form__box" type="text" />
+              </div>
+
+              <div class="form__field">
+                <label for="city" class="form__label">City</label>
+                <input id="city" class="form__box" type="text" />
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="country">Country</label>
+                <input id="country" class="form__box" type="text" />
+              </div>
+
+              <fieldset class="payment__methods">
+                <legend class="form__label">Payment method</legend>
+                <label
+                  ><input type="radio" name="payment" value="card" checked />
+                  Credit card (fake)</label
+                >
+                <label
+                  ><input type="radio" name="payment" value="transfer" /> Bank
+                  transfer (fake)</label
+                >
+                <label
+                  ><input type="radio" name="payment" value="dealer" /> Pay at
+                  the dealer</label
+                >
+              </fieldset>
+
+              <div class="form__field form__field--full">
+                <label class="form__label" for="notes">Notes (optional)</label>
+                <textarea
+                  id="notes"
+                  name="notes"
+                  class="form__box"
+                  rows="4"
+                ></textarea>
+              </div>
+
+              <div class="cart__buttons">
+                <div>
+                  <a href="store.html" class="btn btn-white"
+                    >back to the store</a
+                  >
+                </div>
+                <button type="submit" class="btn btn-red">
+                  continue to review
+                </button>
+              </div>
+            </form>
+
+            <div class="order__summary">
+              <h4>Your Order</h4>
+              <div class="order__cal">
+                <dl>
+                  <div class="summary__row">
+                    <dt class="form__label">1 x Yamaha</dt>
+                    <dd class="specs__value">€10,200</dd>
+                  </div>
+                  <div class="summary__row summary__row-total">
+                    <dt class="form__label">Total</dt>
+                    <dd class="specs__value">€10,200</dd>
+                  </div>
+                </dl>
+              </div>
+              <p>
+                Free shipping above €8,000. Taxes included. Nothing is really
+                charged.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer class="footer">
-        <div class="block footer__block">
-            <div class="footer__column footer__column-left">
-                <a href="index.html">
-                    <img src="media/motobugsfull-light.svg" alt="Motobug logo" class="footer__logo" />
-                </a>
-                <p>
-                    A fictional store built as a practice ground for software testers.
-                    Nothing is sold. No payment is real.
-                </p>
-            </div>
-            <div class="footer__column footer__column-center">
-                <span class="eyebrow red-text">links</span>
-                <ul>
-                    <li><a href="#">About this site</a></li>
-                    <li><a href="#">Store</a></li>
-                    <li><a href="#">Cart</a></li>
-                </ul>
-            </div>
-            <div class="footer__column footer__column-right">
-                <span class="eyebrow red-text">Contact</span>
-                <ul>
-                    <li>
-                        <a href="https://www.linkedin.com/in/daniel-melendez-breto-testing/"><i
-                                class="ri-linkedin-box-fill"></i> Daniel Melendez</a>
-                    </li>
-                    <li>
-                        <a href="mailto:danmelendez1986@gmail.com"><i
-                                class="ri-mail-send-fill"></i>danmelendez1986@gmail.com</a>
-                    </li>
-                    <li>
-                        <a href="https://github.com/DanMelend5"><i class="ri-github-fill"></i>DanMelend5</a>
-                    </li>
-                </ul>
-            </div>
+      <div class="block footer__block">
+        <div class="footer__column footer__column-left">
+          <a href="index.html">
+            <img
+              src="media/motobugsfull-light.svg"
+              alt="Motobug logo"
+              class="footer__logo"
+            />
+          </a>
+          <p>
+            A fictional store built as a practice ground for software testers.
+            Nothing is sold. No payment is real.
+          </p>
         </div>
+        <div class="footer__column footer__column-center">
+          <span class="eyebrow red-text">links</span>
+          <ul>
+            <li><a href="#">About this site</a></li>
+            <li><a href="#">Store</a></li>
+            <li><a href="#">Cart</a></li>
+          </ul>
+        </div>
+        <div class="footer__column footer__column-right">
+          <span class="eyebrow red-text">Contact</span>
+          <ul>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/daniel-melendez-breto-testing/"
+                ><i class="ri-linkedin-box-fill"></i> Daniel Melendez</a
+              >
+            </li>
+            <li>
+              <a href="mailto:danmelendez1986@gmail.com"
+                ><i class="ri-mail-send-fill"></i>danmelendez1986@gmail.com</a
+              >
+            </li>
+            <li>
+              <a href="https://github.com/DanMelend5"
+                ><i class="ri-github-fill"></i>DanMelend5</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
     </footer>
-</body>
-
+  </body>
 </html>

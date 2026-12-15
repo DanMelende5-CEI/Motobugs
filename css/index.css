@@ -26,7 +26,7 @@
   --font-h2: 800 clamp(2rem, 5vw, 3rem) "Barlow Condensed", serif;
   --font-h3: 700 clamp(1.75rem, 5vw, 2.25rem) "Barlow Condensed", serif;
   --font-h4: 700 clamp(1.5rem, 5vw, 1.75rem) "Barlow Condensed", serif;
-  --font-h5: 600 clamp(1.25rem, 5vw, 24px) "Barlow Condensed", serif;
+  --font-h5: 600 clamp(1.25rem, 5vw, 1.5rem) "Barlow Condensed", serif;
   --font-p: 500 clamp(0.875rem, 5vw, 1rem) "Open sans", sans-serif;
   --font-eyebrow: 700 clamp(0.75rem, 5vw, 0.875rem) "Open sans", sans-serif;
   --font-link: 700 clamp(0.875rem, 5vw, 1rem) "Open sans", sans-serif;
@@ -34,6 +34,8 @@
   /* Flex */
   --flex: 1 1 21.875rem;
   --flex-lg: 2 1 45rem;
+
+   --flex-md: 1 2 20rem;
 
   /* borders */
   --black-border: 0.125rem solid var(--color-black);
@@ -198,7 +200,7 @@ section {
   padding: var(--size-xs) var(--size-md);
   background-color: var(--color-black);
   color: var(--color-white);
-  border: 2px solid transparent;
+  border: .125rem solid transparent;
   justify-content: center;
   text-transform: uppercase;
   width: fit-content;
@@ -208,25 +210,25 @@ section {
 
   &.btn-lg-dark {
     padding: var(--size-md) var(--size-sm);
-    border: 2px solid var(--color-white);
+    border: .125rem solid var(--color-white);
   }
 
   &.btn-add-cart {
     padding: var(--size-md) var(--size-sm);
-    border: 2px solid transparent;
+    border: .125rem solid transparent;
     width: 100%;
   }
 
   &.btn-lg-red {
     padding: var(--size-md) var(--size-sm);
-    border: 2px solid transparent;
+    border: .125rem solid transparent;
     background-color: var(--color-red);
     color: var(--color-white);
   }
 
   &.btn-lg-white {
     padding: var(--size-md) var(--size-sm);
-    border: 2px solid transparent;
+    border: .125rem solid transparent;
     background-color: var(--color-white);
     color: var(--color-black);
   }
@@ -234,10 +236,10 @@ section {
   &.btn-red {
     background-color: var(--color-red);
     color: var(--color-white);
-    border: 2px solid transparent;
+    border: .125rem solid transparent;
 
     &.btn-bug {
-      border: 2px solid var(--color-red);
+      border: .125rem solid var(--color-red);
       box-shadow: 0 var(--size-xs) 0 var(--color-shadow);
     }
   }
@@ -245,7 +247,7 @@ section {
   &.btn-white {
     background-color: var(--color-white);
     color: var(--color-black);
-    border: 2px solid var(--color-black);
+    border: .125rem solid var(--color-black);
   }
 
   &.product__add-btn {
@@ -412,7 +414,7 @@ section {
 }
 
 .footer__logo {
-  width: 180px;
+  width: 11.25rem;
   height: auto;
 }
 
@@ -429,7 +431,7 @@ section {
   gap: var(--size-sm);
 
   &.footer__column-left {
-    flex: 1 2 180px;
+    flex: 1 2 11.25rem;
     color: var(--color-grey);
   }
 
@@ -479,8 +481,9 @@ section {
   display: flex;
   flex-direction: column;
   gap: var(--size-md);
-  flex: var(--flex);
+  flex: var(--flex-md);
   justify-content: space-evenly;
+  flex-wrap: wrap;
 }
 
 .hero__btn {
@@ -492,6 +495,7 @@ section {
   display: flex;
   flex-direction: column;
   flex: var(--flex);
+  flex-wrap: wrap;
 }
 
 .hero__overlay {
@@ -553,7 +557,7 @@ section {
 }
 
 .about__text-right {
-  flex: 1 2 300px;
+  flex: var(--flex);
   align-content: center;
 }
 
@@ -573,7 +577,7 @@ section {
 
 .process__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(11.25rem, 1fr));
   gap: var(--size-lg);
 }
 
@@ -605,7 +609,7 @@ section {
 
 .taxonomy__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(11.25rem, 1fr));
   gap: var(--size-lg);
 }
 
@@ -619,7 +623,7 @@ section {
 
 .taxonomy__grid__severity {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(3.125rem, 1fr));
   border-top: var(--black-border);
   border-left: var(--black-border);
   border-bottom: var(--black-border);
@@ -677,7 +681,7 @@ section {
   display: flex;
   flex-direction: column;
   gap: var(--size-md);
-  flex: 1 2 300px;
+  flex: var(--flex-md);
   align-content: center;
 }
 
@@ -751,7 +755,7 @@ section {
 
 .products__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(15.625rem, 1fr));
   gap: var(--size-lg);
 
   & li {
