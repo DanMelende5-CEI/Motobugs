@@ -35,7 +35,7 @@
   --flex: 1 1 21.875rem;
   --flex-lg: 2 1 45rem;
 
-   --flex-md: 1 2 20rem;
+  --flex-md: 1 2 20rem;
 
   /* borders */
   --black-border: 0.125rem solid var(--color-black);
@@ -200,7 +200,7 @@ button {
   padding: var(--size-xs) var(--size-md);
   background-color: var(--color-black);
   color: var(--color-white);
-  border: .125rem solid transparent;
+  border: 0.125rem solid transparent;
   justify-content: center;
   text-transform: uppercase;
   width: fit-content;
@@ -210,25 +210,25 @@ button {
 
   &.btn--lg-dark {
     padding: var(--size-md) var(--size-sm);
-    border: .125rem solid var(--color-white);
+    border: 0.125rem solid var(--color-white);
   }
 
   &.btn--add-cart {
     padding: var(--size-md) var(--size-sm);
-    border: .125rem solid transparent;
+    border: 0.125rem solid transparent;
     width: 100%;
   }
 
   &.btn--lg-red {
     padding: var(--size-md) var(--size-sm);
-    border: .125rem solid transparent;
+    border: 0.125rem solid transparent;
     background-color: var(--color-red);
     color: var(--color-white);
   }
 
   &.btn--lg-white {
     padding: var(--size-md) var(--size-sm);
-    border: .125rem solid transparent;
+    border: 0.125rem solid transparent;
     background-color: var(--color-white);
     color: var(--color-black);
   }
@@ -236,10 +236,10 @@ button {
   &.btn--red {
     background-color: var(--color-red);
     color: var(--color-white);
-    border: .125rem solid transparent;
+    border: 0.125rem solid transparent;
 
     &.btn--bug {
-      border: .125rem solid var(--color-red);
+      border: 0.125rem solid var(--color-red);
       box-shadow: 0 var(--size-xs) 0 var(--color-shadow);
     }
   }
@@ -247,7 +247,7 @@ button {
   &.btn--white {
     background-color: var(--color-white);
     color: var(--color-black);
-    border: .125rem solid var(--color-black);
+    border: 0.125rem solid var(--color-black);
   }
 
   &.product__add-btn {
@@ -303,14 +303,13 @@ button {
   height: var(--field-height);
   border: var(--black-border);
   background-color: var(--color-white);
-  flex-shrink: 0;
 }
 
 .qty__btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: var(--field-height);
+  width: var(--size-xl);
   font: var(--font-h5);
   color: var(--color-black);
 
@@ -320,7 +319,7 @@ button {
 }
 
 .qty__input {
-  width: var(--field-height);
+  width: var(--size-xl);
 
   border: none;
   border-left: var(--black-border);
@@ -365,7 +364,7 @@ button {
   color: var(--color-white);
   justify-content: center;
   border-bottom: 0.1875rem solid var(--color-red);
-  padding: var(--size-sm) ;
+  padding: var(--size-sm);
   max-width: none;
   flex-wrap: wrap;
 }
@@ -511,9 +510,7 @@ button {
 
   position: relative;
   bottom: 1.875rem;
-  right: .9375rem;
-
-  
+  right: 0.9375rem;
 }
 
 /**************************** slider *******************************/
@@ -990,13 +987,7 @@ button {
   display: grid;
   grid-template-columns: 3fr 1fr auto 1fr auto;
   column-gap: var(--size-md);
-
-  @media (max-width: 250px) {
-    display: none;
-  }
 }
-
-
 
 .cart__row {
   grid-column: 1 / -1;
@@ -1009,6 +1000,43 @@ button {
   &:first-child {
     padding-top: 0;
     border-bottom: var(--black-border);
+  }
+
+}
+
+
+  @media (max-width: 48rem){
+   .cart__row {
+    grid-template-columns: 1fr; /* replaces subgrid on mobile */
+    grid-template-areas:
+      "product  product"
+      "price    subtotal"
+      "qty      remove";
+    row-gap: var(--size-sm);
+
+    &:first-child {
+      display: none; /* hide the BIKE / UNIT / QTY header row */
+    }
+  }
+
+  .cart__img {
+    grid-area: product;
+  
+  }
+  .cart__price {
+    grid-area: price;
+  }
+  .qty {
+    grid-area: qty;
+    justify-self: start;
+  }
+  .cart__subtotal {
+    grid-area: subtotal;
+    justify-self: end;
+  }
+  .btn {
+    grid-area: remove;
+    justify-self: end;
   }
 }
 
