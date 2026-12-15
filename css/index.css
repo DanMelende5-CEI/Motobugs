@@ -504,12 +504,14 @@ button {
   align-items: center;
   background-color: var(--color-red);
   padding: var(--size-xs);
-  max-width: fit-content;
+  max-width: 25%;
   gap: var(--size-sm);
 
   position: relative;
   bottom: 1.875rem;
-  right: 1.875rem;
+  right: .9375rem;
+
+  
 }
 
 /**************************** slider *******************************/
