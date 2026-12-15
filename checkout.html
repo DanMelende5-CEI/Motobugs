@@ -56,28 +56,28 @@
         <nav>
           <ul class="header__nav">
             <li>
-              <a href="store.html" class="btn btn-white">store</a>
+              <a href="store.html" class="btn btn--white">store</a>
             </li>
             <li><a href="store.html" class="btn">favorites</a></li>
-            <li><a href="store.html" class="btn btn-red">cart</a></li>
+            <li><a href="store.html" class="btn btn--red">cart</a></li>
           </ul>
         </nav>
       </div>
     </header>
     <main>
-      <section class="cart">
-        <div class="cart__block block">
-          <div class="cart__head">
+      <section class="section page checkout">
+        <div class="page__block block">
+          <div class="page__head">
             <span class="eyebrow red-text">step 2</span>
-            <div class="cart__head-bottom">
+            <div class="page__head-bottom">
               <h2 class="heading-h1">checkout</h2>
             </div>
           </div>
 
-          <div class="cart__layout">
+          <div class="page__layout">
             <form
-              id="checkout__form"
-              class="checkout__grid form__group"
+              id="checkout-form"
+              class="checkout__grid form"
               action="#"
               method="post"
             >
@@ -114,7 +114,7 @@
               </div>
 
               <div class="form__field form__field--full">
-                <label for="address" class="form__label form__field--full"
+                <label for="address" class="form__label"
                   >Address</label
                 >
                 <input id="address" class="form__box" type="text" />
@@ -129,7 +129,7 @@
                 <input id="country" class="form__box" type="text" />
               </div>
 
-              <fieldset class="payment__methods">
+              <fieldset class="checkout__payment">
                 <legend class="form__label">Payment method</legend>
                 <label
                   ><input type="radio" name="payment" value="card" checked />
@@ -155,32 +155,30 @@
                 ></textarea>
               </div>
 
-              <div class="cart__buttons">
+              <div class="page__buttons">
                 <div>
-                  <a href="store.html" class="btn btn-white"
+                  <a href="store.html" class="btn btn--white"
                     >back to the store</a
                   >
                 </div>
-                <button type="submit" class="btn btn-red">
+                <button type="submit" class="btn btn--red">
                   continue to review
                 </button>
               </div>
             </form>
 
-            <div class="order__summary">
+            <div class="order-summary">
               <h4>Your Order</h4>
-              <div class="order__cal">
                 <dl>
-                  <div class="summary__row">
-                    <dt class="form__label">1 x Yamaha</dt>
-                    <dd class="specs__value">€10,200</dd>
+                  <div class="order-summary__row">
+                    <dt class="eyebrow light-text">1 x Yamaha</dt>
+                    <dd class="order-summary__value">€10,200</dd>
                   </div>
-                  <div class="summary__row summary__row-total">
-                    <dt class="form__label">Total</dt>
-                    <dd class="specs__value">€10,200</dd>
+                  <div class="order-summary__row order-summary__row--total">
+                    <dt class="eyebrow light-text">Total</dt>
+                    <dd class="order-summary__value">€10,200</dd>
                   </div>
                 </dl>
-              </div>
               <p>
                 Free shipping above €8,000. Taxes included. Nothing is really
                 charged.
@@ -193,7 +191,7 @@
 
     <footer class="footer">
       <div class="block footer__block">
-        <div class="footer__column footer__column-left">
+        <div class="footer__column footer__column--left">
           <a href="index.html">
             <img
               src="media/motobugsfull-light.svg"
@@ -206,7 +204,7 @@
             Nothing is sold. No payment is real.
           </p>
         </div>
-        <div class="footer__column footer__column-center">
+        <div class="footer__column footer__column--center">
           <span class="eyebrow red-text">links</span>
           <ul>
             <li><a href="#">About this site</a></li>
@@ -214,7 +212,7 @@
             <li><a href="#">Cart</a></li>
           </ul>
         </div>
-        <div class="footer__column footer__column-right">
+        <div class="footer__column footer__column--right">
           <span class="eyebrow red-text">Contact</span>
           <ul>
             <li>

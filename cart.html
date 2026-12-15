@@ -46,34 +46,34 @@
             <nav>
                 <ul class="header__nav">
                     <li>
-                        <a href="store.html" class="btn btn-white">store</a>
+                        <a href="store.html" class="btn btn--white">store</a>
                     </li>
                     <li><a href="store.html" class="btn">favorites</a></li>
-                    <li><a href="store.html" class="btn btn-red">cart</a></li>
+                    <li><a href="store.html" class="btn btn--red">cart</a></li>
                 </ul>
             </nav>
         </div>
     </header>
     <main>
-        <section class="cart">
-            <div class="cart__block block">
-                <div class="cart__head">
+        <section class="section page cart">
+            <div class="page__block block">
+                <div class="page__head">
                     <span class="eyebrow red-text">step 1</span>
-                    <div class="cart__head-bottom">
+                    <div class="page__head-bottom">
                         <h2 class="heading-h1">
                             Your cart
                         </h2>
                         <span class="light-text">(0 items)</span>
                     </div>
                 </div>
-                <div class="cart__layout">
+                <div class="page__layout">
                     <div class="cart__summary">
                         <div class="cart__grid">
                             <div class="cart__row">
-                                <div class=" form__label"> Bike</div>
-                                <div class="form__label">Unit </div>
-                                <div class="form__label">Qty </div>
-                                <div class="form__label">Subtotal </div>
+                                <div class="eyebrow light-text"> Bike</div>
+                                <div class="eyebrow light-text">Unit </div>
+                                <div class="eyebrow light-text">Qty </div>
+                                <div class="eyebrow light-text">Subtotal </div>
                                 <div></div>
                             </div>
                             <div class="cart__row" data-id="1">
@@ -82,7 +82,7 @@
                                     <a href="product.html">Yamaha MT </a>
                                 </div>
 
-                                <div class="">€10,200 </div>
+                                <div>€10,200 </div>
 
                                 <div class="qty">
                                     <button type="button" class="qty__btn qty__btn--minus"
@@ -97,17 +97,17 @@
                                 </div>
 
                                 <div class="cart__subtotal"> €10,200</div>
-                                <button type="button" class="btn btn-white">Remove</button>
+                                <button type="button" class="btn btn--white">Remove</button>
                             </div>
 
                         </div>
 
 
 
-                        <form id="discount__form" class="form__group" action="#" method="post">
+                        <form id="discount-form" class="form" action="#" method="post">
                             <div class="form__field">
-                                <label class="form__label" for="Discount">Discount Code</label>
-                                <input id="Discount" class="form__box" type="text" placeholder="Try MOTOBUG" />
+                                <label class="eyebrow light-text" for="discount">Discount Code</label>
+                                <input id="discount" class="form__box" type="text" placeholder="Try MOTOBUG" />
                             </div>
 
                             <button type="button" class="btn">Apply</button>
@@ -116,37 +116,35 @@
                     </div>
 
 
-                    <div class="order__summary">
+                    <div class="order-summary">
                         <h4>Order summary</h4>
-                        <div class="order__cal">
                             <dl>
-                                <div class="summary__row">
-                                    <dt class="form__label">Subtotal</dt>
-                                    <dd class="specs__value">€10,200</dd>
+                                <div class="order-summary__row">
+                                    <dt class="eyebrow light-text">Subtotal</dt>
+                                    <dd class="order-summary__value">€10,200</dd>
                                 </div>
-                                <div class="summary__row">
-                                    <dt class="form__label">Discount </dt>
-                                    <dd class="specs__value"> −€0</dd>
+                                <div class="order-summary__row">
+                                    <dt class="eyebrow light-text">Discount </dt>
+                                    <dd class="order-summary__value"> −€0</dd>
                                 </div>
-                                <div class="summary__row">
-                                    <dt class="form__label">Shipping</dt>
-                                    <dd class="specs__value">Free</dd>
+                                <div class="order-summary__row">
+                                    <dt class="eyebrow light-text">Shipping</dt>
+                                    <dd class="order-summary__value">Free</dd>
                                 </div>
-                                <div class="summary__row summary__row-total">
-                                    <dt class="form__label">Total</dt>
-                                    <dd class="specs__value">€10,200</dd>
+                                <div class="order-summary__row order-summary__row--total">
+                                    <dt class="eyebrow light-text">Total</dt>
+                                    <dd class="order-summary__value">€10,200</dd>
                                 </div>
                             </dl>
-                        </div>
                         <p>Free shipping above €8,000. Taxes included. Nothing is really charged.</p>
                     </div>
                 </div>
-                <div class="cart__buttons">
-                    <div class="cart__buttons--left">
-                        <a href="store.html" class="btn btn-white">continue shopping</a>
-                        <a href="empty-cart.html" class="btn btn-white">clear cart</a>
+                <div class="page__buttons">
+                    <div class="page__buttons-left">
+                        <a href="store.html" class="btn btn--white">continue shopping</a>
+                        <a href="empty-cart.html" class="btn btn--white">clear cart</a>
                     </div>
-                    <a href="checkout.html" class="btn btn-red">Proceed to checkout</a>
+                    <a href="checkout.html" class="btn btn--red">Proceed to checkout</a>
                 </div>
 
             </div>
@@ -157,7 +155,7 @@
 
     <footer class="footer">
         <div class="block footer__block">
-            <div class="footer__column footer__column-left">
+            <div class="footer__column footer__column--left">
                 <a href="index.html">
                     <img src="media/motobugsfull-light.svg" alt="Motobug logo" class="footer__logo" />
                 </a>
@@ -166,7 +164,7 @@
                     Nothing is sold. No payment is real.
                 </p>
             </div>
-            <div class="footer__column footer__column-center">
+            <div class="footer__column footer__column--center">
                 <span class="eyebrow red-text">links</span>
                 <ul>
                     <li><a href="#">About this site</a></li>
@@ -174,7 +172,7 @@
                     <li><a href="#">Cart</a></li>
                 </ul>
             </div>
-            <div class="footer__column footer__column-right">
+            <div class="footer__column footer__column--right">
                 <span class="eyebrow red-text">Contact</span>
                 <ul>
                     <li>

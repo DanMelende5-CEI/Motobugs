@@ -46,10 +46,10 @@
             <nav>
                 <ul class="header__nav">
                     <li>
-                        <a href="store.html" class="btn btn-white">store</a>
+                        <a href="store.html" class="btn btn--white">store</a>
                     </li>
                     <li><a href="store.html" class="btn">favorites</a></li>
-                    <li><a href="cart.html" class="btn btn-red">cart</a></li>
+                    <li><a href="cart.html" class="btn btn--red">cart</a></li>
                 </ul>
             </nav>
         </div>
@@ -57,29 +57,29 @@
     <main>
 
         <!--STORE HERO-->
-        <section class="section-dark">
-            <div class="store__hero__block block">
+        <section class="section section--dark">
+            <div class="store__hero block">
                 <span class="eyebrow red-text">Used bikes · 16 listings</span>
                 <h2 class="heading-h1">
                     Find your <span class="heading-h1 red-text">next ride</span>
                 </h2>
-                <a href="#process" class="btn btn-lg-red">get your bike </a>
+                <a href="#process" class="btn btn--lg-red">get your bike </a>
             </div>
         </section>
 
         <!--Filters-->
-        <section>
+        <section class="section">
             <div class="store__block block">
                 <div class="store__head">
                     <span class="eyebrow red-text">Inventory</span>
                     <h2>Bikes</h2>
                 </div>
                 
-                    <form id="product__filters__form" class="form__group" action="#" method="post">
+                    <form id="filters-form" class="form" action="#" method="post">
                         <div class="form__field">
-                            <label class="form__label" for="Type">Type</label>
+                            <label class="form__label" for="type">Type</label>
 
-                            <select name="type" id="Type" class="form__box">
+                            <select name="type" id="type" class="form__box">
                                 <option value="All types" selected>All types</option>
                                 <option value="Enduro">Enduro</option>
                                 <option value="Naked">Naked</option>
@@ -108,14 +108,14 @@
                         </div>
 
                         <div class="form__field">
-                            <label class="form__label" for="Max_Price">Max price (€)</label>
-                            <input id="Max_Price" class="form__box" type="number" placeholder="e.g 9000" />
+                            <label class="form__label" for="max-price">Max price (€)</label>
+                            <input id="max-price" class="form__box" type="number" placeholder="e.g 9000" />
                         </div>
 
                         <div class="form__field">
-                            <label for="Type" class="form__label">Sort by</label>
+                            <label for="type" class="form__label">Sort by</label>
 
-                            <select name="type" id="Sort" class="form__box">
+                            <select name="type" id="sort" class="form__box">
                                 <option value="All types" selected>Color</option>
                                 <option value="Condition">Condition</option>
                                 <option value="Licence">Licence</option>
@@ -123,15 +123,15 @@
                             </select>
                         </div>
 
-                        <span class="found__bikes"> 16 bikes found </span>
-                        <button type="button" class="btn btn-white">clear filters</button>
+                        <span class="store__count"> 16 bikes found </span>
+                        <button type="button" class="btn btn--white">clear filters</button>
                     </form>
                 </div>
             
         </section>
 
         <!-- Products-->
-        <section>
+        <section class="section">
             <div class="products__block block">
                 <ul class="products__grid">
                     <li>
@@ -162,7 +162,7 @@
                             <span class="product__price heading-h4">€6,490</span>
                             <span> or €119/month </span>
 
-                            <button class="btn btn-add-cart" data-id="1">
+                            <button class="btn btn--add-cart" data-id="1">
                                 add to cart
                             </button>
                         </article>
@@ -196,7 +196,7 @@
                             <span class="product__price heading-h4">€6,490</span>
                             <span> or €119/month </span>
 
-                            <button class="btn btn-add-cart" data-id="1">
+                            <button class="btn btn--add-cart" data-id="1">
                                 add to cart
                             </button>
                         </article>
@@ -230,7 +230,7 @@
                             <span class="product__price heading-h4">€6,490</span>
                             <span> or €119/month </span>
 
-                            <button class="btn btn-add-cart" data-id="1">
+                            <button class="btn btn--add-cart" data-id="1">
                                 add to cart
                             </button>
                         </article>
@@ -260,7 +260,7 @@
                             <span class="product__price heading-h4">€6,490</span>
                             <span> or €119/month </span>
 
-                            <button class="btn btn-add-cart" data-id="1">
+                            <button class="btn btn--add-cart" data-id="1">
                                 add to cart
                             </button>
                         </article>
@@ -272,7 +272,7 @@
 
     <footer class="footer">
         <div class="block footer__block">
-            <div class="footer__column footer__column-left">
+            <div class="footer__column footer__column--left">
                 <a href="index.html">
                     <img src="media/motobugsfull-light.svg" alt="Motobug logo" class="footer__logo" />
                 </a>
@@ -281,7 +281,7 @@
                     Nothing is sold. No payment is real.
                 </p>
             </div>
-            <div class="footer__column footer__column-center">
+            <div class="footer__column footer__column--center">
                 <span class="eyebrow red-text">links</span>
                 <ul>
                     <li><a href="#">About this site</a></li>
@@ -289,7 +289,7 @@
                     <li><a href="#">Cart</a></li>
                 </ul>
             </div>
-            <div class="footer__column footer__column-right">
+            <div class="footer__column footer__column--right">
                 <span class="eyebrow red-text">Contact</span>
                 <ul>
                     <li>
