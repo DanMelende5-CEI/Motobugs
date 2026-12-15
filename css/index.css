@@ -405,6 +405,12 @@ button {
   max-width: 24rem;
 }
 
+
+
+.header__popup{
+  display: none;
+
+}
 /********************************** FOOTER  ***********************************/
 
 .footer {
