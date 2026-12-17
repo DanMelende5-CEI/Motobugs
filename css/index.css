@@ -398,6 +398,19 @@ button {
   display: flex;
   gap: var(--size-lg);
   align-items: center;
+
+  @media (max-width: 768px) {
+    display: none;
+  }
+}
+
+
+.hamburger-menu {
+  display: none;
+
+  @media (max-width: 768px) {
+    display: inline-block;
+  }
 }
 
 .header__search {
@@ -405,12 +418,49 @@ button {
   max-width: 24rem;
 }
 
-
-
-.header__popup{
+.hamburger-menu {
   display: none;
 
+  @media (max-width: 768px) {
+    display: inline-block;
+  }
 }
+
+/***************** popup ******************/
+
+#popup-menu{
+
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  background-color: var(--color-white);
+  display: none;
+  align-items: center;
+  padding: var(--size-lg);
+  z-index: 10;
+
+  &.active{
+    display: flex;
+  }
+}
+
+.popup-menu__nav{
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-md)
+}
+
+.close-popup{
+  position :absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 2rem;
+
+}
+
+
 /********************************** FOOTER  ***********************************/
 
 .footer {
@@ -511,12 +561,12 @@ button {
   align-items: center;
   background-color: var(--color-red);
   padding: var(--size-xs);
-  max-width: 25%;
-  gap: var(--size-sm);
+  max-width: 21%;
+  gap: var(--size-xs);
 
   position: relative;
   bottom: 1.875rem;
-  right: 0.9375rem;
+  right: .625rem;
 }
 
 /**************************** slider *******************************/
@@ -1013,7 +1063,7 @@ button {
 
   @media (max-width: 48rem){
    .cart__row {
-    grid-template-columns: 1fr; /* replaces subgrid on mobile */
+    grid-template-columns: 1fr; 
     grid-template-areas:
       "product  product"
       "price    subtotal"
@@ -1021,7 +1071,7 @@ button {
     row-gap: var(--size-sm);
 
     &:first-child {
-      display: none; /* hide the BIKE / UNIT / QTY header row */
+      display: none; 
     }
   }
 

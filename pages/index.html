@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/index.css" />
+  <link rel="shortcut icon" href="../media/motobug.svg" type="image/x-icon" />
+  <script defer src="../js/index.js"></script>
+
+
+  <title>MotoBugs</title>
+  <meta name="title" content="Motobugs" />
+  <meta name="description"
+    content="A fictional store built as a practice ground for software testers. Nothing is sold. No payment is real." />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="../media/motobug.jpg" />
+  <meta property="og:title" content="MotoBugs" />
+  <meta property="og:description"
+    content="A fictional store built as a practice ground for software testers. Nothing is sold. No payment is real." />
+  <meta property="og:image" content="media/mototest.png" />
+
+  <!-- X (Twitter) -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="../media/motobug.jpg" />
+  <meta property="twitter:title" content="Motobugs" />
+  <meta property="twitter:description"
+    content="A fictional store built as a practice ground for software testers. Nothing is sold. No payment is real." />
+  <meta property="twitter:image" content="media/mototest.png" />
+
+  <!-- Meta Tags Generated with https://metatags.io -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/index.css" />
+  <link rel="shortcut icon" href="../media/motobug.svg" type="image/x-icon" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__top">
+      <span> Fictional store for testers / Get the bike, find the bug </span>
+    </div>
+    <div class="header__bottom">
+      <a href="index.html">
+        <img src="../media/motobugsfull.svg" alt="Motobug logo" class="header__logo" />
+      </a>
+      <nav>
+        <ul class="header__nav">
+          <li>
+            <a href="store.html" class="btn">Enter the store</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Header pop -->
+
+      <button id="trigger-menu" class="hamburger-menu" href="#popup-menu">
+        <i class="ri-menu-line"></i>
+      </button>
+
+      <div id="popup-menu">
+        <button class="close-popup" id="close-menu" href="#">
+          <i class="ri-close-line"></i>
+        </button>
+        <ul class="popup-menu__nav">
+          <li><a href="store.html">Enter the store</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!--HERO-->
+    <section class="section section--dark">
+      <div class="hero__block block">
+        <div class="hero__block-left">
+          <span class="eyebrow red-text">Practice environment</span>
+          <h1>
+            Welcome to <span class="heading-h1 red-text">MotoBugs</span>
+          </h1>
+          <p>
+            A motorbike store with 16 hidden bugs. Explore it like a customer,
+            spot what is wrong and report it. Can you find them all?
+          </p>
+          <div class="hero__btn">
+            <a href="store.html" class="btn btn--lg-red">enter the store </a>
+            <a href="#process" class="btn btn--lg-dark">how it works </a>
+          </div>
+        </div>
+        <div class="hero__block-right">
+          <picture>
+            <source srcset="../media/motobug.afiv" type="image/avif" media="(min-width: 1040)" />
+            <source srcset="../media/motobug.webp" type="image/webp" media="(min-width: 1040)" />
+            <img src="../media/motobug.jpg" alt="" />
+          </picture>
+          <div class="hero__overlay">
+            <span class="heading-h2">16</span>
+            <span class="eyebrow">bugs to find</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section slider">
+      <ul class="slider__list">
+        <li>
+          <span class="heading-h4">16 hidden bugs  /  Find them all</span>
+        </li>
+        <li>
+          <span class="heading-h4">16 hidden bugs  /  Find them all</span>
+        </li>
+        <li>
+          <span class="heading-h4">16 hidden bugs  /  Find them all</span>
+        </li>
+        <li>
+          <span class="heading-h4">16 hidden bugs  /  Find them all</span>
+        </li>
+        <li>
+          <span class="heading-h4">16 hidden bugs  /  Find them all</span>
+        </li>
+        <li>
+          <span class="heading-h4">16 hidden bugs  /  Find them all</span>
+        </li>
+        <li>
+          <span class="heading-h4">16 hidden bugs  /  Find them all</span>
+        </li>
+        <li>
+          <span class="heading-h4">16 hidden bugs  /  Find them all</span>
+        </li>
+        <li>
+          <span class="heading-h4">16 hidden bugs  /  Find them all</span>
+        </li>
+        <li>
+          <span class="heading-h4">16 hidden bugs  /  Find them all</span>
+        </li>
+        <li>
+          <span class="heading-h4">16 hidden bugs  /  Find them all</span>
+        </li>
+        <li>
+          <span class="heading-h4">16 hidden bugs  /  Find them all</span>
+        </li>
+      </ul>
+    </section>
+
+    <!--ABOUT-->
+
+    <section class="section">
+      <div class="block about__block">
+        <span class="eyebrow red-text">About</span>
+        <div class="about__text">
+          <div class="about__text-left">
+            <h2>What is this site?</h2>
+          </div>
+          <div class="about__text-right">
+            <p>
+              MotoBugs is a practice environment for software testers. It
+              looks like a normal online store, but
+              <span class="red-text"> every bug in it is intentional</span>.
+              Nothing is sold, nobody ships anything, and no payment is real:
+              use any fake data you like.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Process-->
+
+    <section id="process" class="section section--grey">
+      <div class="block process__block">
+        <div class="process__head">
+          <span class="eyebrow red-text">Process</span>
+          <h2>How it works</h2>
+        </div>
+
+        <div class="process__grid">
+          <div class="process__card">
+            <span class="heading-h2 red-text">01</span>
+            <span>Explore the store like a real customer.</span>
+          </div>
+          <div class="process__card">
+            <span class="heading-h2 red-text">02</span>
+            <span>Spot something wrong.</span>
+          </div>
+          <div class="process__card">
+            <span class="heading-h2 red-text">03</span>
+            <span>Register it in the bug tracker.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--taxonomy-->
+
+    <section class="section taxonomy">
+      <div class="block taxonomy__block">
+        <div class="taxonomy__head">
+          <span class="eyebrow red-text">Taxonomy</span>
+          <div class="taxonomy__head-bottom">
+            <h2>Types of bugs</h2>
+            <span class="light-text">16 bugs in total, 4 per type.</span>
+          </div>
+        </div>
+
+        <ul class="taxonomy__grid">
+          <li class="taxonomy__card">
+            <span class="heading-h2 red-text">01</span>
+            <span class="heading-h5">Functional</span>
+            <p>Something that does not behave as expected.</p>
+            <p class="light-text">e.g. A "Save" button that saves nothing.</p>
+          </li>
+          <li class="taxonomy__card">
+            <span class="heading-h2 red-text">02</span>
+            <span class="heading-h5">Crash</span>
+            <p>Something that breaks the page.</p>
+            <p class="light-text">
+              e.g. A blank white screen after clicking a link.
+            </p>
+          </li>
+          <li class="taxonomy__card">
+            <span class="heading-h2 red-text">03</span>
+            <span class="heading-h5">Performance</span>
+            <p>Something slow or heavy.</p>
+            <p class="light-text">
+              e.g. A page that takes ten seconds to open.
+            </p>
+          </li>
+          <li class="taxonomy__card">
+            <span class="heading-h2 red-text">04</span>
+            <span class="heading-h5">Visual</span>
+            <p>Something that looks wrong.</p>
+            <p class="light-text">e.g. A logo that is cut in half.</p>
+          </li>
+        </ul>
+
+        <div class="severity">
+          <div class="severity__card">
+            <div class="severity__bar severity__bar--low"></div>
+            <span class="eyebrow">severity</span>
+            <span class="heading-h5">low</span>
+            <p class="light-text">
+              Something that does not behave as expected.
+            </p>
+          </div>
+          <div class="severity__card">
+            <div class="severity__bar severity__bar--medium"></div>
+            <span class="eyebrow">severity</span>
+            <span class="heading-h5">medium</span>
+            <p class="light-text">A feature is wrong; a workaround exists.</p>
+          </div>
+          <div class="severity__card">
+            <div class="severity__bar severity__bar--high"></div>
+            <span class="eyebrow">severity</span>
+            <span class="heading-h5">high</span>
+            <p class="light-text">A key task fails or gives wrong money.</p>
+          </div>
+          <div class="severity__card">
+            <div class="severity__bar severity__bar--critical"></div>
+            <span class="eyebrow">severity</span>
+            <span class="heading-h5">critical</span>
+            <p class="light-text">
+              The page dies or the store cannot be used.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Reporting-->
+
+    <section class="section section--grey">
+      <div class="block reporting__block">
+        <span class="eyebrow red-text">Reporting</span>
+        <div class="reporting__text">
+          <div class="reporting__text-left">
+            <h2>How to report a bug</h2>
+          </div>
+          <div class="reporting__text-right">
+            <p>
+              Open the Bug tracker button at the bottom right. Pick the page
+              and the type, set a severity, and write what you did, what you
+              expected and what actually happened.
+            </p>
+            <p class="light-text">
+              If your report matches a real bug, it unlocks. The official
+              report then shows its title, type, severity, page, steps to
+              reproduce, expected and actual result, so you can compare notes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--CTA-->
+
+    <section class="section section--red">
+      <div class="block cta__block">
+        <span class="heading-h1">Ready to break things?</span>
+        <a href="store.html" class="btn btn--lg-white">enter the store </a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="block footer__block">
+      <div class="footer__column footer__column--left">
+        <a href="index.html">
+          <img src="../media/motobugsfull-light.svg" alt="Motobug logo" class="footer__logo" />
+        </a>
+        <p>
+          A fictional store built as a practice ground for software testers.
+          Nothing is sold. No payment is real.
+        </p>
+      </div>
+      <div class="footer__column footer__column--center">
+        <span class="eyebrow red-text">links</span>
+        <ul>
+          <li><a href="#">About this site</a></li>
+          <li><a href="#">Store</a></li>
+          <li><a href="#">Cart</a></li>
+        </ul>
+      </div>
+      <div class="footer__column footer__column--right">
+        <span class="eyebrow red-text">Contact</span>
+        <ul>
+          <li>
+            <a href="https://www.linkedin.com/in/daniel-melendez-breto-testing/"><i class="ri-linkedin-box-fill"></i>
+              Daniel Melendez</a>
+          </li>
+          <li>
+            <a href="mailto:danmelendez1986@gmail.com"><i class="ri-mail-send-fill"></i>danmelendez1986@gmail.com</a>
+          </li>
+          <li>
+            <a href="https://github.com/DanMelend5"><i class="ri-github-fill"></i>DanMelend5</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
