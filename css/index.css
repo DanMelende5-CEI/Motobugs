@@ -391,7 +391,14 @@ button {
 .header__logo {
   width: 16rem;
   height: auto;
-  flex-shrink: 0;
+  flex: 1;
+ 
+
+
+   @media (max-width: 48rem) {
+     width: 10rem;
+      height: auto;
+  }
 }
 
 .header__nav {
@@ -399,7 +406,7 @@ button {
   gap: var(--size-lg);
   align-items: center;
 
-  @media (max-width: 768px) {
+  @media (max-width: 48rem) {
     display: none;
   }
 }
@@ -408,7 +415,7 @@ button {
 .hamburger-menu {
   display: none;
 
-  @media (max-width: 768px) {
+  @media (max-width: 48rem) {
     display: inline-block;
   }
 }
@@ -418,13 +425,7 @@ button {
   max-width: 24rem;
 }
 
-.hamburger-menu {
-  display: none;
 
-  @media (max-width: 768px) {
-    display: inline-block;
-  }
-}
 
 /***************** popup ******************/
 
@@ -681,18 +682,21 @@ button {
 .severity {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(11.25rem, 1fr));
-  border-top: var(--black-border);
-  border-left: var(--black-border);
-  border-bottom: var(--black-border);
+  
+  gap: var(--size-xs);
 }
 
 .severity__card {
   display: flex;
   flex-direction: column;
   gap: var(--size-xs);
-  border-right: var(--black-border);
+
   padding: var(--size-md);
+
+  border: var(--black-border);
 }
+ 
+
 
 .severity__bar {
   height: var(--size-xs);
