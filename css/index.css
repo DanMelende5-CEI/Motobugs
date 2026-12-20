@@ -389,15 +389,14 @@ button {
 }
 
 .header__logo {
-  width: 16rem;
+  display: flex;
+  width: 256px;
+
   height: auto;
-  flex: 1;
- 
 
-
-   @media (max-width: 48rem) {
-     width: 10rem;
-      height: auto;
+  @media (max-width: 48rem) {
+    max-width: 10rem;
+    height: auto;
   }
 }
 
@@ -411,7 +410,6 @@ button {
   }
 }
 
-
 .hamburger-menu {
   display: none;
 
@@ -420,17 +418,35 @@ button {
   }
 }
 
-.header__search {
+.search__icon {
+  display: none;
+
+  @media (max-width: 48rem) {
+    display: inline-block;
+  }
+}
+
+.search__box {
   flex: 1;
   max-width: 24rem;
+
+  @media (max-width: 48rem) {
+    display: none;
+  }
+}
+
+.popup-menu__nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-md);
 }
 
 
 
-/***************** popup ******************/
 
-#popup-menu{
+/***************** popup menu ******************/
 
+#popup-menu {
   position: fixed;
   width: 100vw;
   height: 100vh;
@@ -438,29 +454,40 @@ button {
   left: 0;
   background-color: var(--color-white);
   display: none;
-  align-items: center;
-  padding: var(--size-lg);
+    padding: var(--size-lg);
+  z-index: 10;
+  &.active {
+    display: flex;
+  }
+  
+}
+
+
+#popup-search {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  background-color: var(--color-white);
+  display: none;
+    padding: var(--size-lg);
   z-index: 10;
 
-  &.active{
+  flex-direction: column;
+
+  gap: var(--size-md);
+  &.active {
     display: flex;
   }
 }
 
-.popup-menu__nav{
-  display: flex;
-  flex-direction: column;
-  gap: var(--size-md)
-}
-
-.close-popup{
-  position :absolute;
-  top: 1rem;
+.close-popup {
+  position: absolute;
+  top: rem;
   right: 1rem;
-  font-size: 2rem;
-
+  font-size: var(--size-lg);
 }
-
 
 /********************************** FOOTER  ***********************************/
 
@@ -567,7 +594,7 @@ button {
 
   position: relative;
   bottom: 1.875rem;
-  right: .625rem;
+  right: 0.625rem;
 }
 
 /**************************** slider *******************************/
@@ -682,21 +709,17 @@ button {
 .severity {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(11.25rem, 1fr));
-  
-  gap: var(--size-xs);
 }
 
 .severity__card {
   display: flex;
   flex-direction: column;
   gap: var(--size-xs);
-
+  margin: 0 -0.125rem -0.125rem 0;
   padding: var(--size-md);
 
   border: var(--black-border);
 }
- 
-
 
 .severity__bar {
   height: var(--size-xs);
@@ -1061,13 +1084,11 @@ button {
     padding-top: 0;
     border-bottom: var(--black-border);
   }
-
 }
 
-
-  @media (max-width: 48rem){
-   .cart__row {
-    grid-template-columns: 1fr; 
+@media (max-width: 48rem) {
+  .cart__row {
+    grid-template-columns: 1fr;
     grid-template-areas:
       "product  product"
       "price    subtotal"
@@ -1075,13 +1096,12 @@ button {
     row-gap: var(--size-sm);
 
     &:first-child {
-      display: none; 
+      display: none;
     }
   }
 
   .cart__img {
     grid-area: product;
-  
   }
   .cart__price {
     grid-area: price;
