@@ -1,12 +1,5 @@
 // products.js
 
-/*
-const photo = (name) => ({
-  avif: `media/${name}.avif`,
-  webp: `media/${name}.webp`,
-  jpg: `media/${name}.jpg`,
-});
-*/
 // Array that holds every bike. Each bike is one object.
 
 export const products = [

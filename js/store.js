@@ -1,42 +1,19 @@
 import { products } from "./products.js";
+import { PRICE_FORMAT, KM_FORMAT, calcMonthlyFee } from "./format.js";
+
 
 const PRODUCT_GALLERY = document.getElementById("products-grid");
-
-//PriceFormat es una sugerencia hecha por claude y MDN
-
-const PRICE_FORMAT = new Intl.NumberFormat("en-GB", {
-    style: "currency",
-    currency: "EUR",
-    maximumFractionDigits: 0
-});
-
-
-const KM_FORMAT = new Intl.NumberFormat("en-GB", {
-    style: "unit",
-    unit: "kilometer",
-    unitDisplay: "short"
-});
-
-
-let calcMonthlyFee = price => price / 12;
-
 
 products.forEach((product) => {
 
     let monthlyFee = calcMonthlyFee(product.price);
-
-    console.log(product.price)
-
-    console.log(monthlyFee);
-
-
     let productCard = document.createElement("li");
 
     productCard.innerHTML = `
     
             <article class="product__card">
                 <div class="product__media">
-                    <a class="product__link" href="product.html?id=${product.id}">
+                    <a class="product__link" href="product.html?id=${product.id}>
                         <picture>
                             <source srcset="${product.image}.avif" type="image/avif" media="(min-width: 12.5rem)" />
                             <source srcset="${product.image}.webp" type="image/webp" media="(min-width: 12.5rem)" />
