@@ -37,35 +37,38 @@
 <body>
   <header class="header">
     <div class="header__top">
-      <span> Fictional store for testers / Get the bike, find the bug </span>
+      <span> Fictional store for testers / get the bike, find the bug </span>
     </div>
     <div class="header__bottom">
-      <a href="index.html">
-        <img src="media/motobugsfull.svg" alt="Motobug logo" class="header__logo" />
-      </a>
+      <div class="header__bottom-left">
+        <a href="index.html">
+          <img class="header__logo" src="media/motobugsfull.svg" alt="Motobug logo" />
+        </a>
+      </div>
+
       <nav>
         <ul class="header__nav">
-          <li>
-            <a href="store.html" class="btn">Enter the store</a>
-          </li>
+          <li><a href="store.html" class="btn">Enter the store</a></li>
         </ul>
-      </nav>
-
-      <!-- Header pop -->
-
-      <button id="trigger-menu" class="hamburger-menu" href="#popup-menu">
-        <i class="ri-menu-line"></i>
-      </button>
-
-      <div id="popup-menu">
-        <button class="close-popup" id="close-menu" href="#">
-          <i class="ri-close-line"></i>
+        <button id="trigger-menu" class="hamburger-menu" href="#popup-menu">
+          <i class="ri-menu-line"></i>
         </button>
-        <ul class="popup-menu__nav">
-          <li><a href="store.html">Enter the store</a></li>
-        </ul>
-      </div>
+
+        <!-- Hamburger Menu -->
+
+        <div id="popup-menu" class="popup">
+          <button class="close-popup" id="close-menu" href="#">
+            <i class="ri-close-line"></i>
+          </button>
+          <ul class="popup-menu__nav">
+            <li><a href="store.html" class="btn">Enter the Store</a></li>
+
+          </ul>
+        </div>
+      </nav>
     </div>
+
+
   </header>
 
   <main>

@@ -33,37 +33,102 @@
   <!-- Meta Tags Generated with https://metatags.io -->
 </head>
   <body>
-    <header class="header">
-      <div class="header__top">
-        <span> Fictional store for testers / get the bike, find the bug </span>
-      </div>
-      <div class="header__bottom">
-        <div class="header__bottom-left">
-          <a href="index.html">
-            <img
-              class="header__logo"
-              src="media/motobugsfull.svg"
-              alt="Motobug logo"
-            />
-          </a>
-          <form action="#" method="post" class="header__search">
-            <input
-              class="form__box"
-              type="search"
-              placeholder="Search bikes, brands…"
-            />
-          </form>
+      <header class="header">
+        <div class="header__top">
+            <span> Fictional store for testers / get the bike, find the bug </span>
         </div>
-        <nav>
-          <ul class="header__nav">
-            <li>
-              <a href="store.html" class="btn btn--white">store</a>
-            </li>
-            <li><a href="store.html" class="btn">favorites</a></li>
-            <li><a href="store.html" class="btn btn--red">cart</a></li>
-          </ul>
-        </nav>
-      </div>
+        <div class="header__bottom">
+            <div class="header__bottom-left">
+                <a href="index.html">
+                    <img class="header__logo" src="media/motobugsfull.svg" alt="Motobug logo" />
+                </a>
+                <form action="#" method="post" class="search__box">
+                    <input class="form__box" type="search" placeholder="Search bikes, brands…" />
+                </form>
+            </div>
+
+            <div>
+                <button id="trigger-search" class="search__icon" href="">
+                    <i class="ri-search-line"></i>
+                </button>
+
+                <div id="popup-search" class="popup">
+                    <button class="close-popup" id="close-search" href="#popup-search">
+                        <i class="ri-close-line"></i>
+                    </button>
+                    <form action="#" method="post" >
+                        <input class="form__box" type="search" placeholder="Search bikes, brands…" />
+                    </form>
+
+                     <article class="product__card">
+                            <div class="product__media">
+                                <a class="product__link" href="product.html?id=1">
+                                    <picture>
+                                        <source srcset="
+                        media/yamaha-mt07-2021.avif
+                        " type="image/avif" media="(min-width: 12.5rem)" />
+                                        <source srcset="
+                        media/yamaha-mt07-2021.webp
+                        " type="image/webp" media="(min-width: 12.5rem)" />
+                                        <img class="product__img"
+                                            src="media/yamaha-mt07-2021.jpg"
+                                            alt="Yamaha MT-07" />
+                                    </picture>
+                                </a>
+                                <button class="product__fav" data-id="1" aria-label="Add to favorites">
+                                    <i class="ri-heart-line"></i>
+                                </button>
+                            </div>
+
+                            <h5 class="product__title"><a href="#">Yamaha MT-07</a></h5>
+
+                                                        <span class="product__price heading-h4">€6,490</span>
+                            
+                            <button class="btn btn--add-cart" data-id="1">
+                                add to cart
+                            </button>
+                        </article>
+                </div>
+            </div>
+            <nav>
+                <ul class="header__nav">
+                    <li>
+                        <a href="store.html" class="btn btn--white">store</a>
+                    </li>
+                    <li><a href="store.html" class="btn">favorites</a></li>
+                    <li><a href="cart.html" class="btn btn--red">cart</a></li>
+                </ul>
+                 <button id="trigger-menu" class="hamburger-menu" href="#popup-menu">
+                    <i class="ri-menu-line"></i>
+                </button>
+                <!-- Hamburger Menu -->
+            
+               
+
+                <div id="popup-menu" class="popup">
+                    <button class="close-popup" id="close-menu" href="#">
+                        <i class="ri-close-line"></i>
+                    </button>
+                    <ul class="popup-menu__nav">
+                        <li>
+                            <a href="store.html" class="btn btn--white">store</a>
+                        </li>
+                        <li><a href="store.html" class="btn">favorites</a></li>
+                        <li><a href="cart.html" class="btn btn--red">cart</a></li>
+                    </ul>
+                </div>
+            
+
+
+            </nav>
+
+            <!-- Search Box Pop Up-->
+            
+
+            
+        </div>
+
+
     </header>
     <main>
       <section class="section page checkout">
