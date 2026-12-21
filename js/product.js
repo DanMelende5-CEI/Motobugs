@@ -1,20 +1,15 @@
 // productos.js
-// Data file for the motorbike store. It only holds data and tiny helper functions.
-// Load it with a normal script tag BEFORE your other scripts:
-// <script src="productos.js"></script>
-// All values below are fictional sample data, including prices and kilometers.
 
-// Helper: every photo exists in three formats inside the media folder.
-// Give it the file name WITHOUT the extension and it returns the three paths,
-// ready for a <picture> element: <source> avif, <source> webp and <img> jpg.
+/*
 const photo = (name) => ({
   avif: `media/${name}.avif`,
   webp: `media/${name}.webp`,
   jpg: `media/${name}.jpg`,
 });
-
+*/
 // Array that holds every bike. Each bike is one object.
-const productos = [
+
+export const products = [
   // ---------- 1 - Yamaha MT-07 (the first object has a comment on every line) ----------
   {
     id: 1, // unique number, used in the address: product.html?id=1
@@ -31,15 +26,11 @@ const productos = [
     color: "Blue", // color, shown in the specs table
     condition: "Good", // condition of the bike, shown in the specs table
     stock: 3, // units available; the product page can show "Only 3 left"
-    image: photo("2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03"), // main photo: used on the card in the store grid
-    gallery: [
-      photo("2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03"),
-      photo("2025-Yamaha-MT07AS-EU-Icon_Blue-Studio-002-03"),
-      photo("2025-Yamaha-MT07AS-EU-Tech_Black-Studio-002-03"),
-    ], // every photo of this bike, for the product page gallery
+    image: "media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03", // main photo: used on the card in the store grid
     description: "Lightweight and punchy twin, one of the most popular naked bikes for riders moving up to a bigger machine. One owner and full service history." // text shown on the product page
   },
 
+  /* 
   // ---------- 2 - Triumph Street Triple 765 RS ----------
   {
     id: 2,
@@ -373,4 +364,6 @@ const productos = [
     gallery: [photo("HQV_SVARTPILEN-401-2025"), photo("husqvarna_svartpilen_401")],
     description: "A light street scrambler with wide handlebars and chunky tires. Agile in the city and fun on dirt roads."
   }
-];
+]; 
+
+*/

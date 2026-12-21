@@ -10,6 +10,7 @@
     <link rel="shortcut icon" href="media/motobug.svg" type="image/x-icon" />
 
     <script defer src="js/index.js"></script>
+    <script src="js/store.js" type="module"></script>
     <title>MotoBugs</title>
     <meta name="title" content="Motobugs" />
     <meta name="description"
@@ -48,45 +49,13 @@
                     <input class="form__box" type="search" placeholder="Search bikes, brands…" />
                 </form>
             </div>
-            <nav>
-                <ul class="header__nav">
-                    <li>
-                        <a href="store.html" class="btn btn--white">store</a>
-                    </li>
-                    <li><a href="store.html" class="btn">favorites</a></li>
-                    <li><a href="cart.html" class="btn btn--red">cart</a></li>
-                </ul>
-                 <button id="trigger-menu" class="hamburger-menu" href="#popup-menu">
-                    <i class="ri-menu-line"></i>
-                </button>
-                <!-- Hamburger Menu -->
-            
-               
 
-                <div id="popup-menu">
-                    <button class="close-popup" id="close-menu" href="#">
-                        <i class="ri-close-line"></i>
-                    </button>
-                    <ul class="popup-menu__nav">
-                        <li>
-                            <a href="store.html" class="btn btn--white">store</a>
-                        </li>
-                        <li><a href="store.html" class="btn">favorites</a></li>
-                        <li><a href="cart.html" class="btn btn--red">cart</a></li>
-                    </ul>
-                </div>
-            
-
-
-            </nav>
-
-            <!-- Search Box-->
             <div>
                 <button id="trigger-search" class="search__icon" href="">
                     <i class="ri-search-line"></i>
                 </button>
 
-                <div id="popup-search">
+                <div id="popup-search" class="popup">
                     <button class="close-popup" id="close-search" href="#popup-search">
                         <i class="ri-close-line"></i>
                     </button>
@@ -124,6 +93,40 @@
                         </article>
                 </div>
             </div>
+            <nav>
+                <ul class="header__nav">
+                    <li>
+                        <a href="store.html" class="btn btn--white">store</a>
+                    </li>
+                    <li><a href="store.html" class="btn">favorites</a></li>
+                    <li><a href="cart.html" class="btn btn--red">cart</a></li>
+                </ul>
+                 <button id="trigger-menu" class="hamburger-menu" href="#popup-menu">
+                    <i class="ri-menu-line"></i>
+                </button>
+                <!-- Hamburger Menu -->
+            
+               
+
+                <div id="popup-menu" class="popup">
+                    <button class="close-popup" id="close-menu" href="#">
+                        <i class="ri-close-line"></i>
+                    </button>
+                    <ul class="popup-menu__nav">
+                        <li>
+                            <a href="store.html" class="btn btn--white">store</a>
+                        </li>
+                        <li><a href="store.html" class="btn">favorites</a></li>
+                        <li><a href="cart.html" class="btn btn--red">cart</a></li>
+                    </ul>
+                </div>
+            
+
+
+            </nav>
+
+            <!-- Search Box Pop Up-->
+            
 
             
         </div>
@@ -211,138 +214,8 @@
         <!-- Products-->
         <section class="section">
             <div class="products__block block">
-                <ul class="products__grid">
-                    <li>
-                        <article class="product__card">
-                            <div class="product__media">
-                                <a class="product__link" href="product.html?id=1">
-                                    <picture>
-                                        <source srcset="
-                        media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.avif
-                        " type="image/avif" media="(min-width: 12.5rem)" />
-                                        <source srcset="
-                        media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.webp
-                        " type="image/webp" media="(min-width: 12.5rem)" />
-                                        <img class="product__img"
-                                            src="media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.jpg"
-                                            alt="Yamaha MT-07" />
-                                    </picture>
-                                </a>
-                                <button class="product__fav" data-id="1" aria-label="Add to favorites">
-                                    <i class="ri-heart-line"></i>
-                                </button>
-                            </div>
-
-                            <h5 class="product__title"><a href="#">Yamaha MT-07</a></h5>
-
-                            <span class="product__meta">2021 · 18,500 km · A2</span>
-
-                            <span class="product__price heading-h4">€6,490</span>
-                            <span> or €119/month </span>
-
-                            <button class="btn btn--add-cart" data-id="1">
-                                add to cart
-                            </button>
-                        </article>
-                    </li>
-
-                    <li>
-                        <article class="product__card">
-                            <div class="product__media">
-                                <a class="product__link" href="product.html?id=1">
-                                    <picture>
-                                        <source srcset="
-                        media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.avif
-                        " type="image/avif" media="(min-width: 12.5rem)" />
-                                        <source srcset="
-                        media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.webp
-                        " type="image/webp" media="(min-width: 12.5rem)" />
-                                        <img class="product__img"
-                                            src="media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.jpg"
-                                            alt="Yamaha MT-07" />
-                                    </picture>
-                                </a>
-                                <button class="product__fav" data-id="1" aria-label="Add to favorites">
-                                    <i class="ri-heart-line"></i>
-                                </button>
-                            </div>
-
-                            <h5 class="product__title"><a href="#">Yamaha MT-07</a></h5>
-
-                            <span class="product__meta">2021 · 18,500 km · A2</span>
-
-                            <span class="product__price heading-h4">€6,490</span>
-                            <span> or €119/month </span>
-
-                            <button class="btn btn--add-cart" data-id="1">
-                                add to cart
-                            </button>
-                        </article>
-                    </li>
-
-                    <li>
-                        <article class="product__card">
-                            <div class="product__media">
-                                <a class="product__link" href="product.html?id=1">
-                                    <picture>
-                                        <source srcset="
-                          media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.avif
-                        " type="image/avif" media="(min-width: 12.5rem)" />
-                                        <source srcset="
-                          media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.webp
-                        " type="image/webp" media="(min-width: 12.5rem)" />
-                                        <img class="product__img"
-                                            src="media/2025-Yamaha-MT07AS-EU-Ice_Storm-Studio-002-03.jpg"
-                                            alt="Yamaha MT-07" />
-                                    </picture>
-                                </a>
-                                <button class="product__fav" data-id="1" aria-label="Add to favorites">
-                                    <i class="ri-heart-line"></i>
-                                </button>
-                            </div>
-
-                            <h5 class="product__title"><a href="#">Yamaha MT-07</a></h5>
-
-                            <span class="product__meta">2021 · 18,500 km · A2</span>
-
-                            <span class="product__price heading-h4">€6,490</span>
-                            <span> or €119/month </span>
-
-                            <button class="btn btn--add-cart" data-id="1">
-                                add to cart
-                            </button>
-                        </article>
-                    </li>
-
-                    <li>
-                        <article class="product__card">
-                            <div class="product__media">
-                                <a class="product__link" href="product.html?id=1">
-                                    <picture>
-                                        <img class="product__img"
-                                            src="media/005-639008828498344655-triumph-street-triple-765-rs.webp"
-                                            alt="Yamaha MT-07" />
-                                    </picture>
-                                </a>
-                                <button class="product__fav" data-id="1" aria-label="Add to favorites">
-                                    <i class="ri-heart-line"></i>
-                                </button>
-                            </div>
-
-                            <h5 class="product__title">
-                                <a href="#">BMW R 1250 GS Adventure Edición 40 Aniversario</a>
-                            </h5>
-
-                            <span class="product__meta">2021 · 18,500 km · A2</span>
-
-                            <span class="product__price heading-h4">€6,490</span>
-                            <span> or €119/month </span>
-
-                            <button class="btn btn--add-cart" data-id="1">
-                                add to cart
-                            </button>
-                        </article>
-                    </li>
+                <ul id="products-grid" class="products__grid">
+                   
                 </ul>
             </div>
         </section>

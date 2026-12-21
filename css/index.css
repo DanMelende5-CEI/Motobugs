@@ -446,7 +446,7 @@ button {
 
 /***************** popup menu ******************/
 
-#popup-menu {
+.popup {
   position: fixed;
   width: 100vw;
   height: 100vh;
@@ -454,6 +454,8 @@ button {
   left: 0;
   background-color: var(--color-white);
   display: none;
+  gap: var(--size-md);
+  flex-direction: column;
     padding: var(--size-lg);
   z-index: 10;
   &.active {
@@ -463,24 +465,7 @@ button {
 }
 
 
-#popup-search {
-  position: fixed;
-  width: 100vw;
-  height: 100vh;
-  top: 0;
-  left: 0;
-  background-color: var(--color-white);
-  display: none;
-    padding: var(--size-lg);
-  z-index: 10;
 
-  flex-direction: column;
-
-  gap: var(--size-md);
-  &.active {
-    display: flex;
-  }
-}
 
 .close-popup {
   position: absolute;

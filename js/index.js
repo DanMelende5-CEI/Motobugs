@@ -32,3 +32,7 @@ POP_SEARCH.classList.add('active')
 CLOSE_SEARCH.addEventListener('click', () => {
     POP_SEARCH.classList.remove('active')
 });
+
+
+
+/**/
