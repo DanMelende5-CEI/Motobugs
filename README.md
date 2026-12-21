@@ -19,17 +19,26 @@ Sobre la estructura del proyecto:
 
 ```
 MotoBugs/
-├── index.html         Portada (landing)
-├── store.html         Tienda / catálogo
-├── product.html       Ficha de producto
-├── cart.html          Carrito
-├── empty-cart.html    Carrito vacío
-├── checkout.html      Checkout (datos y pago)
-├── css/
-│   └── index.css      Hoja de estilos única
-├── js/                Scripts (en desarrollo)
-└── media/             Imágenes (.avif / .webp / .jpg) y logos .svg
-```
+|   cart.html         -> Carrito.
+|   checkout.html     -> Proceso de pago.
+|   empty-cart.html   -> Carrito sin producto.
+|   index.html        -> Página de bienvenida y explicación de MotoBugs.
+|   product.html      -> Página unica del producto.
+|   README.md
+|   store.html        -> Página con galeria de productos.
+|   
++---css
+|       index.css     
+|       
++---js
+|       format.js     -> Se formatea precio y kilometraje.
+|       index.js      -> Maneja interacciones del menu de hamburguesa y search box.
+|       products.js   -> Array de las motos de la tienda.
+|       single-product.js -> Maneja las interacciones de la página de product.html
+|       store.js      -> Maneja las interacciones de la página de store.html
+|       
+\---media       
+        ```
 
 ## Páginas maquetadas
 
@@ -95,6 +104,40 @@ MotoBugs/
 - **Código de descuento:** el placeholder es "Try MOTOBUG" en lugar de "Try MOTO10".
 - **Refactor de nombres a BEM** en todo el proyecto: modificadores con `--`, un solo nivel de elemento y bloques reutilizables (`page`, `form`, `order-summary`).
 
+
+
+
+
+## Javascript:
+
+
+Se crearon varios archivos js: 
+
+
+index.js maneja la interacción de los popup de searchbox y hamburger menu.
+
+
+products.js es un array que contiene la data de motos que se pueden encontrar en la tienda
+
+
+format.js es un módulo que contiene constantes para formatear kilometrajes y moneda en la tienda.
+
+
+single-product.js va a manejar el resto de la información y specs de cada moto. Actualmente solo muestra una imagen diferente por moto, pero ya se esta implementando que cargue el resto de la información.
+
+
+
+
+##  Sobre el uso de la IA
+
+
+Se ha utilizado la ayuda de la principalmente para refactorizar nombre de variables, clases y nombre de las imágenes.
+
+
+también para la creación y solución del responsive del Cart y el checkout.
+
+
+En cuanto al JS se consultó principalmente en el single-product para manejar la interacción entre las páginas de Store y Cart.
 
 
 ## Autor
