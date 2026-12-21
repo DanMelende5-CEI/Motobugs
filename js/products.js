@@ -1,4 +1,4 @@
-// productos.js
+// products.js
 
 /*
 const photo = (name) => ({
@@ -30,7 +30,7 @@ export const products = [
     description: "Lightweight and punchy twin, one of the most popular naked bikes for riders moving up to a bigger machine. One owner and full service history." // text shown on the product page
   },
 
-  /* 
+  
   // ---------- 2 - Triumph Street Triple 765 RS ----------
   {
     id: 2,
@@ -47,11 +47,7 @@ export const products = [
     color: "Grey",
     condition: "Good",
     stock: 1,
-    image: photo("005-639008828498344655-triumph-street-triple-765-rs"),
-    gallery: [
-      photo("005-639008828498344655-triumph-street-triple-765-rs"),
-      photo("006-639008828499501835-triumph-street-triple-765-rs"),
-    ],
+    image: "media/005-639008828498344655-triumph-street-triple-765-rs",
     description: "A sharp three-cylinder naked with top-spec suspension and brakes. Quick, precise and full of character on every road."
   },
 
@@ -71,8 +67,7 @@ export const products = [
     color: "Green",
     condition: "Like new",
     stock: 1,
-    image: photo("kawasaki650"),
-    gallery: [photo("kawasaki650")],
+    image: "media/kawasaki650",
     description: "Easy to ride, light and agile in the city. Recently serviced, with new tires and a very clean bodywork."
   },
 
@@ -92,11 +87,8 @@ export const products = [
     color: "Black",
     condition: "Good",
     stock: 1,
-    image: photo("2018-Yamaha-YZF-R6-EU-Tech-Black-Studio-002"),
-    gallery: [
-      photo("2018-Yamaha-YZF-R6-EU-Tech-Black-Studio-002"),
-      photo("2022-Yamaha-YZF600R6RCOMP-EU-Tech_Black"),
-    ],
+    image: "media/2018-Yamaha-YZF-R6-EU-Tech-Black-Studio-002",
+  
     description: "A race-bred supersport with a high-revving four-cylinder engine. Precise, light and made for track days."
   },
 
@@ -116,8 +108,8 @@ export const products = [
     color: "Orange",
     condition: "Good",
     stock: 1,
-    image: photo("890-DUKE-R"),
-    gallery: [photo("890-DUKE-R"), photo("ktm-890-duke-r-frame")],
+    image: "media/890-DUKE-R",
+  
     description: "Aggressive parallel twin with a very light chassis and adjustable suspension. Pure fun on twisty roads."
   },
 
@@ -137,8 +129,7 @@ export const products = [
     color: "Red",
     condition: "Good",
     stock: 1,
-    image: photo("DucatiPanigalV4S"),
-    gallery: [photo("DucatiPanigalV4S"), photo("lateral-panigale-v4")],
+    image: "media/DucatiPanigalV4S",
     description: "Italian superbike with a V4 engine and race-inspired electronics. For experienced riders who want maximum performance."
   },
 
@@ -158,11 +149,7 @@ export const products = [
     color: "Yellow",
     condition: "Good",
     stock: 1,
-    image: photo("BMW-R1250GS-Adventure-2019"),
-    gallery: [
-      photo("BMW-R1250GS-Adventure-2019"),
-      photo("_data_cat_img_kit_r_1250_gs_lc_rad_23_jpg_rw_900"),
-    ],
+    image: "media/BMW-R1250GS-Adventure-2019",
     description: "The reference adventure touring bike. Includes panniers, heated grips and a full service record. Ready for any long trip."
   },
 
@@ -182,8 +169,8 @@ export const products = [
     color: "Grey",
     condition: "Good",
     stock: 2,
-    image: photo("SuzukiV-Strom650"),
-    gallery: [photo("SuzukiV-Strom650"), photo("SuzukiV-Strom650-black")],
+    image: "media/SuzukiV-Strom650",
+    
     description: "A reliable and comfortable all-rounder with a tall windscreen. Great value for commuting and touring."
   },
 
@@ -203,11 +190,7 @@ export const products = [
     color: "Sand",
     condition: "Good",
     stock: 1,
-    image: photo("uni-africa-relaunch-africa-uni-desert-sand"),
-    gallery: [
-      photo("uni-africa-relaunch-africa-uni-desert-sand"),
-      photo("uni-africa-relaunch-africa-uni-rally-graphite"),
-    ],
+    image: "media/uni-africa-relaunch-africa-uni-desert-sand",
     description: "A big adventure twin with a large fuel tank and long-travel suspension. Just as happy on gravel tracks as on the motorway."
   },
 
@@ -227,8 +210,7 @@ export const products = [
     color: "Mint green",
     condition: "Like new",
     stock: 2,
-    image: photo("vespa-gts300-hpe-verdementa-vespacolombia-loscoches-2-e1712645411350.png"),
-    gallery: [photo("vespa-gts300-hpe-verdementa-vespacolombia-loscoches-2-e1712645411350.png")],
+    image: "media/vespa-gts300",
     description: "The classic Italian scooter with its steel body and timeless style, now with enough power for the ring road."
   },
 
@@ -248,8 +230,8 @@ export const products = [
     color: "Grey",
     condition: "Good",
     stock: 3,
-    image: photo("honda-forza-125"),
-    gallery: [photo("honda-forza-125"), photo("honda-forza-125-black")],
+    image: "media/honda-forza-125",
+  
     description: "A comfortable maxi-scooter with an adjustable windscreen and room for a full-face helmet under the seat."
   },
 
@@ -269,11 +251,8 @@ export const products = [
     color: "Matte grey",
     condition: "Like new",
     stock: 2,
-    image: photo("2026-Yamaha-G125YM-EU-Crystal_Graphite-Studio-002-03"),
-    gallery: [
-      photo("2026-Yamaha-G125YM-EU-Crystal_Graphite-Studio-002-03"),
-      photo("2026-Yamaha-G125YM-EU-Icon_Blue-360-Degrees-001-03"),
-    ],
+    image: "media/2026-Yamaha-G125YM-EU-Crystal_Graphite-Studio-002-03",
+    
     description: "A modern urban scooter with large wheels for stability and a digital dashboard. Barely used."
   },
 
@@ -293,12 +272,8 @@ export const products = [
     color: "Black and red",
     condition: "Good",
     stock: 2,
-    image: photo("Royal-Enfield-Interceptor-650-black-red"),
-    gallery: [
-      photo("Royal-Enfield-Interceptor-650-black-red"),
-      photo("Royal-Enfield-Interceptor-650-metal-green"),
-      photo("Royal-Enfield-Interceptor-650-metal-white"),
-    ],
+    image: "media/Royal-Enfield-Interceptor-650-black-red",
+ 
     description: "A classic roadster with a smooth parallel twin and a retro look. Relaxed, simple and easy to love."
   },
 
@@ -318,8 +293,7 @@ export const products = [
     color: "Matt graphite",
     condition: "Like new",
     stock: 1,
-    image: photo("bonneville_bobber_my25_matt_graphite-matt_baja_orange_rhs_537px"),
-    gallery: [photo("bonneville_bobber_my25_matt_graphite-matt_baja_orange_rhs_537px")],
+    image: "media/bonneville_bobber_my25_matt_graphite-matt_baja_orange_rhs_537px",
     description: "A minimalist bobber with a floating single seat and a torquey twin engine. Built for relaxed rides with style."
   },
 
@@ -339,8 +313,8 @@ export const products = [
     color: "Black",
     condition: "Good",
     stock: 1,
-    image: photo("harley-davidson-iron-883"),
-    gallery: [photo("harley-davidson-iron-883"), photo("004-637123572829856651")],
+    image: "media/harley-davidson-iron-883",
+
     description: "A dark, stripped-back cruiser with the classic V-twin sound. Low seat and easy handling in town."
   },
 
@@ -360,10 +334,9 @@ export const products = [
     color: "Silver",
     condition: "Like new",
     stock: 2,
-    image: photo("HQV_SVARTPILEN-401-2025"),
-    gallery: [photo("HQV_SVARTPILEN-401-2025"), photo("husqvarna_svartpilen_401")],
+    image: "media/HQV_SVARTPILEN-401-2025",
+   
     description: "A light street scrambler with wide handlebars and chunky tires. Agile in the city and fun on dirt roads."
   }
 ]; 
 
-*/

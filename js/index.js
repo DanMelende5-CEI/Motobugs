@@ -16,6 +16,8 @@ CLOSE_POP.addEventListener('click', () => {
     POP_MENU.classList.remove('active')
 });
 
+
+
 /* Search box */
 const  TRIGGER_SEARCH = document.getElementById('trigger-search');
 const POP_SEARCH = document.getElementById('popup-search');

@@ -877,6 +877,7 @@ button {
   display: block;
   height: auto;
   aspect-ratio: 4/3;
+  
 }
 
 /********************************** PRODUCT PAGE ***********************************/
@@ -1057,7 +1058,9 @@ button {
   column-gap: var(--size-md);
 }
 
-.cart__row {
+
+/* Cart Row y su responsive ha sido hecho con Claude */
+.cart__row {                    
   grid-column: 1 / -1;
   display: grid;
   grid-template-columns: subgrid;
@@ -1170,6 +1173,7 @@ button {
 
 /************ checkout form **************/
 
+/* Seccion hecha con IA */
 .checkout__grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
