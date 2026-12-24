@@ -1,6 +1,8 @@
 import { products } from "./products.js";
 import { PRICE_FORMAT, KM_FORMAT, calcMonthlyFee } from "./format.js";
-import { createCard } from "./cards.js";
+import { createProductCard } from "./cards.js";
+
+//Variables
 
 const PRODUCT_IMAGE = document.getElementById("product-img");
 const PRODUCT_INFO = document.getElementById("product-info");
@@ -13,6 +15,8 @@ const DOWN_PAYMENT = document.getElementById("down-payment");
 const INSTALLMENTS = document.getElementById("installments");
 const MONTHLY_FEE = document.getElementById("monthly-fee");
 const TOTAL_PAY = document.getElementById("total-pay");
+const RELATED_GRID = document.getElementById("related-grid");
+const BREADCRUMB_CURRENT = document.getElementById("breadcrumb-current");
 
 const INTEREST_RATE = 0.1; // 10%
 
@@ -49,6 +53,8 @@ const createProductInfo = () => {
     <span class="product__price heading-h4">${PRICE_FORMAT.format(product.price)}</span>
     <span class="product__meta light-text">or ${PRICE_FORMAT.format(monthlyFee)} /month (12 months, 0% interest)</span>
   `;
+
+  BREADCRUMB_CURRENT.textContent = product.name;
 };
 
 // crea los specs
@@ -147,6 +153,21 @@ const calcFinanceSimulator = () => {
 
 
 // hecho con claude. Maneja si no existe la moto
+
+
+
+const createRelated = () => {
+  const related = products.filter((bike) =>
+    bike.id !== product.id &&
+    (bike.brand === product.brand ||
+     bike.type === product.type)).slice(0 , 4);
+
+  related.forEach((bike) => {
+    RELATED_GRID.appendChild(createProductCard(bike));
+  });
+};
+
+// Funcion que maneja si el id de la moto no existe.
 if (product) {
   createProductImage();
   createProductInfo();
@@ -156,6 +177,7 @@ if (product) {
   DOWN_PAYMENT.addEventListener("input", calcFinanceSimulator);
   INSTALLMENTS.addEventListener("change", calcFinanceSimulator);
   calcFinanceSimulator();
+  createRelated();
 } else {
   PRODUCT_INFO.innerHTML = `
     <h2>Bike not found</h2>

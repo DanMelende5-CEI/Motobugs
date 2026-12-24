@@ -1,9 +1,9 @@
 import { PRICE_FORMAT, KM_FORMAT, calcMonthlyFee } from "./format.js";
 
-export const createCard = (product) => {
+export const createProductCard = (product) => {
   const monthlyFee = calcMonthlyFee(product.price);
-  const card = document.createElement("li");
-  card.innerHTML = `
+  const productCard = document.createElement("li");
+  productCard.innerHTML = `
     
             <article class="product__card">
                 <div class="product__media">
@@ -32,5 +32,5 @@ export const createCard = (product) => {
             </article>
             `;
 
-  return card;
+  return productCard;
 };
