@@ -14,4 +14,6 @@ export const KM_FORMAT = new Intl.NumberFormat("en-GB", {
 });
 
 
-export let calcMonthlyFee = price => price / 12;
+export const calcMonthlyFee = price => price / 12;
+
+

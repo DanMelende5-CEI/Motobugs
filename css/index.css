@@ -7,8 +7,7 @@
   --color-white: #ffffff;
   --color-light-grey: #e8e8e8;
   --color-grey: #575757;
-  --color-success: #4ade80;
-  --color-feeedback-error: #1e40af;
+  
   --color-shadow: rgba(16, 24, 40, 0.35);
 
   /* Sizes */
@@ -502,7 +501,7 @@ button {
 
   &.footer__column--left {
     flex: 1 2 11.25rem;
-    color: var(--color-grey);
+    color: var(--color-light-grey);
   }
 
   &.footer__column--center {
@@ -517,7 +516,7 @@ button {
 
   &.footer__column--right {
     flex: 1 1;
-    color: var(--color-grey);
+    color: var(--color-light-grey);
 
     & ul {
       display: flex;
@@ -528,7 +527,8 @@ button {
         display: flex;
         align-items: center;
         gap: var(--size-sm);
-      }
+        font: var(--font-p);
+            }
     }
   }
 }

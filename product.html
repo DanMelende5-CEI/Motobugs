@@ -206,10 +206,11 @@
                 <input class="form__box" id="down-payment" type="number" min="0" placeholder="0" />
               </div>
               <div class="form__field">
-                <label class="form__label" for="months">Months</label>
-                <select class="form__box" id="months" name="months">
-                  <option value="12">12</option>
-                  <option value="24" selected>24</option>
+                <label class="form__label" for="installments">Months</label>
+                <select class="form__box" id="installments" name="installments">
+                
+                  <option value="12" selected>12</option>
+                  <option value="24" >24</option>
                   <option value="36">36</option>
                   <option value="48">48</option>
                 </select>
@@ -219,11 +220,11 @@
             <form class="financing__result">
               <div class="form__field">
                 <label class="form__label">Monthly fee</label>
-                <output class="financing__value financing__value--red">€548</output>
+                <output id="monthly-fee" class="financing__value financing__value--red"></output>
               </div>
               <div class="form__field">
-                <label class="form__label">Total to pay</label>
-                <output class="financing__value">€13,152</output>
+                <label class="form__label">Total left to pay</label>
+                <output id="total-pay" class="financing__value"></output>
               </div>
             </form>
           </div>

@@ -1,5 +1,6 @@
 import { products } from "./products.js";
 import { PRICE_FORMAT, KM_FORMAT, calcMonthlyFee } from "./format.js";
+import { createCard } from "./cards.js";
 
 const PRODUCT_IMAGE = document.getElementById("product-img");
 const PRODUCT_INFO = document.getElementById("product-info");
@@ -7,10 +8,15 @@ const SPECS = document.getElementById("specs");
 const PRODUCT_DESCRIPTION = document.getElementById("product-description");
 const MINUS_BTN = document.getElementById("minus");
 const PLUS_BTN = document.getElementById("plus");
-const QUANTITY = document.getElementById('qty-input');
+const QUANTITY = document.getElementById("qty-input");
+const DOWN_PAYMENT = document.getElementById("down-payment");
+const INSTALLMENTS = document.getElementById("installments");
+const MONTHLY_FEE = document.getElementById("monthly-fee");
+const TOTAL_PAY = document.getElementById("total-pay");
+
+const INTEREST_RATE = 0.1; // 10%
+
 // codigo hecho por claude para traer las imagenes y el seguimiento de los enventos.
-
-
 
 // 1. Which bike? Read the id from the address: product.html?id=3
 const params = new URLSearchParams(window.location.search);
@@ -22,38 +28,32 @@ const product = products.find((product) => product.id === id);
 //crea la imagen del producto
 
 const createProductImage = () => {
-    const productImage = document.createElement("picture");
-    productImage.innerHTML = `
+  const productImage = document.createElement("picture");
+  productImage.innerHTML = `
     <source srcset="${product.image}.avif" type="image/avif" />
     <source srcset="${product.image}.webp" type="image/webp" />
     <img class="product__img" src="${product.image}.jpg" alt="${product.name}" />
   `;
-    PRODUCT_IMAGE.appendChild(productImage);
+  PRODUCT_IMAGE.appendChild(productImage);
 };
-
-
-
-
 
 // fin de codigo hecho por Claude
 
-
 // crea el blocque de las informacion de los productos
 const createProductInfo = () => {
-    let monthlyFee = calcMonthlyFee(product.price);
-    PRODUCT_INFO.innerHTML = `
+  let monthlyFee = calcMonthlyFee(product.price);
+  PRODUCT_INFO.innerHTML = `
     <span class="eyebrow red-text">-- Practice environment</span>
     <h2>${product.name}</h2>
     <span class="product__meta">${product.year} · ${KM_FORMAT.format(product.km)} · ${product.license}</span>
     <span class="product__price heading-h4">${PRICE_FORMAT.format(product.price)}</span>
-    <span class="product__meta light-text">or ${PRICE_FORMAT.format(monthlyFee)} /month</span>
+    <span class="product__meta light-text">or ${PRICE_FORMAT.format(monthlyFee)} /month (12 months, 0% interest)</span>
   `;
 };
 
-
 // crea los specs
 const createSpecs = () => {
-    SPECS.innerHTML = `
+  SPECS.innerHTML = `
     <h4>specs</h4>
           <dl>
             <div class="specs__row">
@@ -62,7 +62,7 @@ const createSpecs = () => {
             </div>
             <div class="specs__row">
               <dt class="eyebrow light-text">brand</dt>
-              <dd class="specs__value">${product.name}</dd>
+              <dd class="specs__value">${product.brand}</dd>
             </div>
             <div class="specs__row">
               <dt class="eyebrow light-text">type</dt>
@@ -78,7 +78,7 @@ const createSpecs = () => {
             </div>
             <div class="specs__row">
               <dt class="eyebrow light-text">Engine cc</dt>
-              <dd class="specs__value">${product.power}</dd>
+              <dd class="specs__value">${product.engineCc}</dd>
             </div>
             <div class="specs__row">
               <dt class="eyebrow light-text">condition</dt>
@@ -86,12 +86,12 @@ const createSpecs = () => {
             </div>
           </dl>
     `;
-}
+};
 
 // crea la descripcion del producto
 
 const productDescription = () => {
-    PRODUCT_DESCRIPTION.innerHTML = `
+  PRODUCT_DESCRIPTION.innerHTML = `
     <h4>description</h4>
             <p>
               ${product.description}
@@ -101,41 +101,67 @@ const productDescription = () => {
               rides available at the dealer.
             </p>
     `;
+};
 
-}
-
-
+// Funcion que maneja el incrementar productos
 const setupQuantity = () => {
-    PLUS_BTN.addEventListener('click', () => {
-        if (Number(QUANTITY.value < product.stock)) {
-            QUANTITY.value = Number(QUANTITY.value) + 1;
-        }
-    });
-        MINUS_BTN.addEventListener('click', () => {
-        if (Number(QUANTITY.value > 1)) {
-            QUANTITY.value = Number(QUANTITY.value) - 1;
-        }
-    });
+  PLUS_BTN.addEventListener("click", () => {
+    if (Number(QUANTITY.value) < product.stock) {
+      QUANTITY.value = Number(QUANTITY.value) + 1;
+    }
+  });
+  MINUS_BTN.addEventListener("click", () => {
+    if (Number(QUANTITY.value) > 1) {
+      QUANTITY.value = Number(QUANTITY.value) - 1;
+    }
+  });
+};
 
-}
+//funcion que maneja el finciacimiento
+
+// Formulas hechas con Claude
+const calcFinanceSimulator = () => {
+  let downPayment = Number(DOWN_PAYMENT.value);
+  const installments = Number(INSTALLMENTS.value);
+
+  if (downPayment > product.price) {
+    downPayment = product.price; // use the price in the maths
+    DOWN_PAYMENT.value = product.price; // and show it in the field
+  }
+
+  const financed = product.price - downPayment; // money borrowed
+  let rate = 0; // 12 months: no interest
+  if (installments > 12) {
+    rate = INTEREST_RATE; // 24, 36, 48 months: 10%
+  }
+
+  const withInterest = financed * (1 + rate); // borrowed + 10%
+  const monthly = withInterest / installments;
+  const total = withInterest;
+
+  MONTHLY_FEE.textContent = PRICE_FORMAT.format(monthly);
+  TOTAL_PAY.textContent = PRICE_FORMAT.format(total);
+};
+
 
 
 
 // hecho con claude. Maneja si no existe la moto
 if (product) {
-    createProductImage();
-    createProductInfo();
-    createSpecs();
-    productDescription();
-    setupQuantity();
+  createProductImage();
+  createProductInfo();
+  createSpecs();
+  productDescription();
+  setupQuantity();
+  DOWN_PAYMENT.addEventListener("input", calcFinanceSimulator);
+  INSTALLMENTS.addEventListener("change", calcFinanceSimulator);
+  calcFinanceSimulator();
 } else {
-    PRODUCT_INFO.innerHTML = `
+  PRODUCT_INFO.innerHTML = `
     <h2>Bike not found</h2>
     <p>This bike doesn't exist or was sold.</p>
     <a class="btn btn--red" href="store.html">Back to the store</a>
   `;
 }
 
-
 // fin de seccion hecha con claude
-
