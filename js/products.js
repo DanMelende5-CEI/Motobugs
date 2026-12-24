@@ -142,7 +142,7 @@ export const products = [
     color: "Yellow",
     condition: "Good",
     stock: 1,
-    image: "media/bmw-r1250gs-adventure-2020",
+    image: "media/bmw-r1250gs-adventure-2020-white",
     description: "The reference adventure touring bike. Includes panniers, heated grips and a full service record. Ready for any long trip."
   },
 

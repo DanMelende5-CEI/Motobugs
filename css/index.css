@@ -929,9 +929,16 @@ button {
 .product__block-right {
   display: flex;
   flex-direction: column;
-  gap: var(--size-md);
   flex: var(--flex);
   justify-content: center;
+  gap: var(--size-xl);
+}
+
+.product__info{
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-md);
+  flex-wrap: wrap ;
 }
 
 .product__block-left {

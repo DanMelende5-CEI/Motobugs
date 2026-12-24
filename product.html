@@ -161,22 +161,17 @@
         
         </div>
 
-        <div class="product__block-right">
-          
-          <span class="eyebrow red-text">-- Practice environment</span>
-          <h2>Yamaha MT-07</h2>
+        <div  class="product__block-right">
+          <div id = "product-info" class="product__info">
 
-          <span class="product__meta">2021 · 18,500 km · A2</span>
-
-          <span class="product__price heading-h4">€6,490</span>
-          <span class="product__meta light-text"> or €119/month </span>
+           </div>
           <div class="product__actions">
             <div class="qty">
-              <button type="button" class="qty__btn qty__btn--minus" aria-label="Decrease quantity">
+              <button id="minus" type="button" class="qty__btn qty__btn--minus" aria-label="Decrease quantity">
                 −
               </button>
-              <input class="qty__input" type="number" value="1" min="1" aria-label="Quantity" />
-              <button type="button" class="qty__btn qty__btn--plus" aria-label="Increase quantity">
+              <input id="qty-input" class="qty__input" type="number" value="1" min="1" aria-label="Quantity" readonly/>
+              <button id="plus" type="button" class="qty__btn qty__btn--plus" aria-label="Increase quantity">
                 +
               </button>
             </div>
@@ -195,52 +190,11 @@
       <!--Description-->
 
       <div class="product__block block">
-        <div class="specs">
-          <h4>specs</h4>
-          <dl>
-            <div class="specs__row">
-              <dt class="eyebrow light-text">Year</dt>
-              <dd class="specs__value">2021</dd>
-            </div>
-            <div class="specs__row">
-              <dt class="eyebrow light-text">brand</dt>
-              <dd class="specs__value">Yamaha</dd>
-            </div>
-            <div class="specs__row">
-              <dt class="eyebrow light-text">type</dt>
-              <dd class="specs__value">Naked</dd>
-            </div>
-            <div class="specs__row">
-              <dt class="eyebrow light-text">Fuel</dt>
-              <dd class="specs__value">petrol</dd>
-            </div>
-            <div class="specs__row">
-              <dt class="eyebrow light-text">km</dt>
-              <dd class="specs__value">18500</dd>
-            </div>
-            <div class="specs__row">
-              <dt class="eyebrow light-text">Engine cc</dt>
-              <dd class="specs__value">689</dd>
-            </div>
-            <div class="specs__row">
-              <dt class="eyebrow light-text">condition</dt>
-              <dd class="specs__value">Good</dd>
-            </div>
-          </dl>
+        <div id="specs" class="specs">
         </div>
 
         <div class="product__content">
-          <div class="product__description">
-            <h4>description</h4>
-            <p>
-              This Africa Twin is a well-kept example with full service
-              history, two keys and a fresh inspection. Fictional listing
-              for testing purposes only.
-            </p>
-            <p class="light-text">
-              Delivered with a 12-month warranty and 14-day returns. Test
-              rides available at the dealer.
-            </p>
+          <div id="product-description" class="product__description">
           </div>
 
           <div class="financing">
@@ -275,7 +229,7 @@
           </div>
         </div>
       </div>
-      </div>
+      
 
       <!--related products-->
       <div>

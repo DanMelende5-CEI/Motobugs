@@ -1,5 +1,3 @@
-
-
 //PriceFormat es una sugerencia hecha por claude y MDN
 
 export const PRICE_FORMAT = new Intl.NumberFormat("en-GB", {
