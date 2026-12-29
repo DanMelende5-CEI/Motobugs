@@ -192,6 +192,10 @@ button {
   }
 }
 
+
+.hidden{
+  display: none;
+}
 /************** buttons ***********/
 
 .btn {
@@ -339,6 +343,7 @@ button {
   display: flex;
   align-items: center;
   gap: var(--size-sm);
+
 }
 
 .product__fav-btn {
@@ -455,12 +460,20 @@ button {
   display: none;
   gap: var(--size-md);
   flex-direction: column;
-    padding: var(--size-lg);
+  padding: var(--size-lg);
+  padding-top: 4rem; /* room for the close button, so it never covers the content */
+  overflow-y: auto; /* scroll inside the popup when the bikes are taller than the screen */
   z-index: 10;
   &.active {
     display: flex;
   }
-  
+
+  /* the popups are only for mobile: never show them on desktop */
+  @media (min-width: 48.0625rem) {
+    &.active {
+      display: none;
+    }
+  }
 }
 
 
@@ -468,7 +481,7 @@ button {
 
 .close-popup {
   position: absolute;
-  top: rem;
+  top: 1rem;
   right: 1rem;
   font-size: var(--size-lg);
 }
@@ -989,6 +1002,8 @@ button {
   border: var(--black-border);
   padding: var(--size-md);
   gap: var(--size-lg);
+  
+  
 }
 
 .financing__form {

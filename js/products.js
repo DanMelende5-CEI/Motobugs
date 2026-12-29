@@ -1,5 +1,7 @@
 // products.js
 
+
+
 // Array that holds every bike. Each bike is one object.
 
 export const products = [
@@ -333,3 +335,4 @@ export const products = [
   }
 ]; 
 
+export const getProductById = (id) => products.find((p) => p.id === id);

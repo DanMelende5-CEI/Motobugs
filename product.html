@@ -9,7 +9,9 @@
   <link rel="stylesheet" href="css/index.css" />
   <link rel="shortcut icon" href="media/motobug.svg" type="image/x-icon" />
 
-  <script defer src="js/index.js"></script>
+ //Scripts
+<script type="module" src="js/index.js"></script>
+
 <script type="module" src="js/single-product.js"></script>
 
   <title>MotoBugs</title>
@@ -37,7 +39,7 @@
 </head>
 
 <body>
-     <header class="header">
+      <header class="header">
         <div class="header__top">
             <span> Fictional store for testers / get the bike, find the bug </span>
         </div>
@@ -60,54 +62,28 @@
                     <button class="close-popup" id="close-search" href="#popup-search">
                         <i class="ri-close-line"></i>
                     </button>
-                    <form action="#" method="post" >
+                    <form action="#" method="post">
                         <input class="form__box" type="search" placeholder="Search bikes, brands…" />
                     </form>
+                    <ul id="popup-search-bikes" class="products__grid">
 
-                     <article class="product__card">
-                            <div class="product__media">
-                                <a class="product__link" href="product.html?id=1">
-                                    <picture>
-                                        <source srcset="
-                        media/yamaha-mt07-2021.avif
-                        " type="image/avif" media="(min-width: 12.5rem)" />
-                                        <source srcset="
-                        media/yamaha-mt07-2021.webp
-                        " type="image/webp" media="(min-width: 12.5rem)" />
-                                        <img class="product__img"
-                                            src="media/yamaha-mt07-2021.jpg"
-                                            alt="Yamaha MT-07" />
-                                    </picture>
-                                </a>
-                                <button class="product__fav" data-id="1" aria-label="Add to favorites">
-                                    <i class="ri-heart-line"></i>
-                                </button>
-                            </div>
-
-                            <h5 class="product__title"><a href="#">Yamaha MT-07</a></h5>
-
-                                                        <span class="product__price heading-h4">€6,490</span>
-                            
-                            <button class="btn btn--add-cart" data-id="1">
-                                add to cart
-                            </button>
-                        </article>
+                    </ul>
                 </div>
             </div>
             <nav>
-                <ul class="header__nav">
+                <ul  id="popup-menu-bikes" class="header__nav">
                     <li>
                         <a href="store.html" class="btn btn--white">store</a>
                     </li>
                     <li><a href="store.html" class="btn">favorites</a></li>
                     <li><a href="cart.html" class="btn btn--red">cart</a></li>
                 </ul>
-                 <button id="trigger-menu" class="hamburger-menu" href="#popup-menu">
+                <button id="trigger-menu" class="hamburger-menu" href="#popup-menu">
                     <i class="ri-menu-line"></i>
                 </button>
                 <!-- Hamburger Menu -->
-            
-               
+
+
 
                 <div id="popup-menu" class="popup">
                     <button class="close-popup" id="close-menu" href="#">
@@ -121,15 +97,11 @@
                         <li><a href="cart.html" class="btn btn--red">cart</a></li>
                     </ul>
                 </div>
-            
+
 
 
             </nav>
 
-            <!-- Search Box Pop Up-->
-            
-
-            
         </div>
 
 
@@ -165,7 +137,7 @@
           <div id = "product-info" class="product__info">
 
            </div>
-          <div class="product__actions">
+          <div id="product-actions" class="product__actions">
             <div class="qty">
               <button id="minus" type="button" class="qty__btn qty__btn--minus" aria-label="Decrease quantity">
                 −
@@ -197,7 +169,7 @@
           <div id="product-description" class="product__description">
           </div>
 
-          <div class="financing">
+          <div id="financing" class="financing">
             <h4>Financing simulator</h4>
 
             <form class="form">

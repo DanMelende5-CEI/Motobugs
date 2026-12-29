@@ -9,7 +9,13 @@
   <link rel="stylesheet" href="css/index.css" />
   <link rel="shortcut icon" href="media/motobug.svg" type="image/x-icon" />
 
-  <script defer src="js/index.js"></script>
+  //Scripts
+  <script type="module" src="js/index.js"></script>
+  
+
+
+//metatags
+
   <title>MotoBugs</title>
   <meta name="title" content="Motobugs" />
   <meta name="description"
@@ -61,34 +67,7 @@
                         <input class="form__box" type="search" placeholder="Search bikes, brands…" />
                     </form>
 
-                     <article class="product__card">
-                            <div class="product__media">
-                                <a class="product__link" href="product.html?id=1">
-                                    <picture>
-                                        <source srcset="
-                        media/yamaha-mt07-2021.avif
-                        " type="image/avif" media="(min-width: 12.5rem)" />
-                                        <source srcset="
-                        media/yamaha-mt07-2021.webp
-                        " type="image/webp" media="(min-width: 12.5rem)" />
-                                        <img class="product__img"
-                                            src="media/yamaha-mt07-2021.jpg"
-                                            alt="Yamaha MT-07" />
-                                    </picture>
-                                </a>
-                                <button class="product__fav" data-id="1" aria-label="Add to favorites">
-                                    <i class="ri-heart-line"></i>
-                                </button>
-                            </div>
-
-                            <h5 class="product__title"><a href="#">Yamaha MT-07</a></h5>
-
-                                                        <span class="product__price heading-h4">€6,490</span>
-                            
-                            <button class="btn btn--add-cart" data-id="1">
-                                add to cart
-                            </button>
-                        </article>
+                    <ul id="popup-search-bikes" class="products__grid"></ul>
                 </div>
             </div>
             <nav>
@@ -117,6 +96,7 @@
                         <li><a href="store.html" class="btn">favorites</a></li>
                         <li><a href="cart.html" class="btn btn--red">cart</a></li>
                     </ul>
+                    <ul id="popup-menu-bikes" class="products__grid"></ul>
                 </div>
             
 

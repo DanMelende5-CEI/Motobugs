@@ -1,6 +1,9 @@
-import { products } from "./products.js";
+import { products, getProductById } from "./products.js";
 import { PRICE_FORMAT, KM_FORMAT, calcMonthlyFee } from "./format.js";
 import { createProductCard } from "./cards.js";
+import { addToCart } from "./cart.js";
+
+
 
 //Variables
 
@@ -17,6 +20,8 @@ const MONTHLY_FEE = document.getElementById("monthly-fee");
 const TOTAL_PAY = document.getElementById("total-pay");
 const RELATED_GRID = document.getElementById("related-grid");
 const BREADCRUMB_CURRENT = document.getElementById("breadcrumb-current");
+const FINANCING = document.getElementById("financing");
+const PRODUCT_ACTIONS = document.getElementById("product-actions");
 
 const INTEREST_RATE = 0.1; // 10%
 
@@ -26,8 +31,10 @@ const INTEREST_RATE = 0.1; // 10%
 const params = new URLSearchParams(window.location.search);
 const id = Number(params.get("id"));
 
-// 2. Find that bike in the array
-const product = products.find((product) => product.id === id);
+// 2. Find that bike in the array  esta funcion se va a exportar a distintos modulos para manejar el carrito
+
+
+const product = getProductById(id);
 
 //crea la imagen del producto
 
@@ -123,7 +130,8 @@ const setupQuantity = () => {
   });
 };
 
-//funcion que maneja el finciacimiento
+
+//funcion que maneja el financiamiento
 
 // Formulas hechas con Claude
 const calcFinanceSimulator = () => {
@@ -152,7 +160,7 @@ const calcFinanceSimulator = () => {
 
 
 
-// hecho con claude. Maneja si no existe la moto
+// hecho con claude. Maneja si no existe la moto y productos relacionados
 
 
 
@@ -184,6 +192,13 @@ if (product) {
     <p>This bike doesn't exist or was sold.</p>
     <a class="btn btn--red" href="store.html">Back to the store</a>
   `;
+  FINANCING.classList.remove('financing');
+  FINANCING.classList.add('hidden');
+  PRODUCT_ACTIONS.classList.remove('product__actions');
+  PRODUCT_ACTIONS.classList.add('hidden');
+
+
 }
+
 
 // fin de seccion hecha con claude

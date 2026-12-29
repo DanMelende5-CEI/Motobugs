@@ -1,14 +1,20 @@
+import { products } from "./products.js";
+import { createProductCard } from "./cards.js";
+
 /******************* POP UPs ****************************/
 
 /* popup menu */
 const  TRIGGER_MENU = document.getElementById('trigger-menu');
 const POP_MENU = document.getElementById('popup-menu');
 const CLOSE_POP = document.getElementById('close-menu');
-
+const POPUP_SEARCH_BIKES = document.getElementById("popup-search-bikes");
+const POPUP_MENU_BIKES = document.getElementById("popup-menu-bikes");
 
 
 TRIGGER_MENU.addEventListener('click', () => {
 POP_MENU.classList.add('active')
+
+
 });
 
 
@@ -25,16 +31,32 @@ const CLOSE_SEARCH = document.getElementById('close-search');
 
 
 
-TRIGGER_SEARCH.addEventListener('click', () => {
-    console.log('Se activa')
-POP_SEARCH.classList.add('active')
-});
+// The home page has no search popup, so only add the listeners if it exists
+if (TRIGGER_SEARCH) {
+  TRIGGER_SEARCH.addEventListener('click', () => {
+    POP_SEARCH.classList.add('active')
+  });
 
-
-CLOSE_SEARCH.addEventListener('click', () => {
+  CLOSE_SEARCH.addEventListener('click', () => {
     POP_SEARCH.classList.remove('active')
-});
+  });
+}
 
+// Seccion hecha con claude para manejar los cards en el popup
 
+const getRandomBikes = (amount) => {
+  const mixed = [...products].sort(() => Math.random() - 0.5);
+  return mixed.slice(0, amount);
+};
+
+const showRandomBikes = (list) => {
+  if (!list) return; // this page has no bike list (the home page), so do nothing
+  getRandomBikes(2).forEach((bike) => {
+    list.appendChild(createProductCard(bike));
+  });
+};
+
+showRandomBikes(POPUP_SEARCH_BIKES);
+showRandomBikes(POPUP_MENU_BIKES);
 
 /**/
