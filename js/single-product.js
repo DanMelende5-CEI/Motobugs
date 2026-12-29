@@ -22,6 +22,9 @@ const RELATED_GRID = document.getElementById("related-grid");
 const BREADCRUMB_CURRENT = document.getElementById("breadcrumb-current");
 const FINANCING = document.getElementById("financing");
 const PRODUCT_ACTIONS = document.getElementById("product-actions");
+const PRODUCT_ADD_BTN = document.getElementById("product-add-btn");
+const PRODUCT_ADD_FAV = document.getElementById("product-add-fav");
+
 
 const INTEREST_RATE = 0.1; // 10%
 
@@ -130,6 +133,15 @@ const setupQuantity = () => {
   });
 };
 
+const productAddBtn = () =>{
+  PRODUCT_ADD_BTN.addEventListener("click", (e) => {
+        e.preventDefault();
+        addToCart(product.id, Number(QUANTITY.value));
+       PRODUCT_ADD_BTN.textContent = "Added to cart"
+        console.log(PRODUCT_ADD_BTN);
+    });
+}
+
 
 //funcion que maneja el financiamiento
 
@@ -186,6 +198,7 @@ if (product) {
   INSTALLMENTS.addEventListener("change", calcFinanceSimulator);
   calcFinanceSimulator();
   createRelated();
+  productAddBtn();
 } else {
   PRODUCT_INFO.innerHTML = `
     <h2>Bike not found</h2>

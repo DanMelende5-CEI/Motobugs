@@ -37,7 +37,7 @@
   <!-- Meta Tags Generated with https://metatags.io -->
 </head>
   <body>
-       <header class="header">
+      <header class="header">
         <div class="header__top">
             <span> Fictional store for testers / get the bike, find the bug </span>
         </div>
@@ -51,6 +51,7 @@
                 </form>
             </div>
 
+            <!--POPUP search-->
             <div>
                 <button id="trigger-search" class="search__icon" href="">
                     <i class="ri-search-line"></i>
@@ -60,29 +61,30 @@
                     <button class="close-popup" id="close-search" href="#popup-search">
                         <i class="ri-close-line"></i>
                     </button>
-                    <form action="#" method="post">
+                    <form action="#" method="post" >
                         <input class="form__box" type="search" placeholder="Search bikes, brands…" />
                     </form>
-                    <ul id="popup-search-bikes" class="products__grid">
 
-                    </ul>
+                  <ul id="popup-search-bikes" class="products__grid"></ul>
                 </div>
             </div>
+
+            <!-- NAV desktop-->
             <nav>
-                <ul  id="popup-menu-bikes" class="header__nav">
+                <ul class="header__nav">
                     <li>
                         <a href="store.html" class="btn btn--white">store</a>
                     </li>
                     <li><a href="store.html" class="btn">favorites</a></li>
                     <li><a href="cart.html" class="btn btn--red">cart</a></li>
                 </ul>
-                <button id="trigger-menu" class="hamburger-menu" href="#popup-menu">
+                 <button id="trigger-menu" class="hamburger-menu" href="#popup-menu">
                     <i class="ri-menu-line"></i>
                 </button>
-                <!-- Hamburger Menu -->
 
 
-
+                <!-- Popup Menu -->
+            
                 <div id="popup-menu" class="popup">
                     <button class="close-popup" id="close-menu" href="#">
                         <i class="ri-close-line"></i>
@@ -94,12 +96,13 @@
                         <li><a href="store.html" class="btn">favorites</a></li>
                         <li><a href="cart.html" class="btn btn--red">cart</a></li>
                     </ul>
+                    <ul id="popup-menu-bikes" class="products__grid"></ul>
                 </div>
+            
 
 
-
-            </nav>
-
+            </nav>          
+        
         </div>
 
 
