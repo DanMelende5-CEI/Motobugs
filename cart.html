@@ -9,12 +9,13 @@
   <link rel="stylesheet" href="css/index.css" />
   <link rel="shortcut icon" href="media/motobug.svg" type="image/x-icon" />
 
-  //Scripts
+  <!--Scripts-->
   <script type="module" src="js/index.js"></script>
-  
+   <script type="module" src="js/cart-page.js"></script>
+ 
 
 
-//metatags
+<!--metatags-->
 
   <title>MotoBugs</title>
   <meta name="title" content="Motobugs" />
@@ -120,43 +121,12 @@
                         <h1>
                             Your cart
                         </h1>
-                        <span class="light-text">(0 items)</span>
+                        <span id="cart-count" class="light-text">(0 items)</span>
                     </div>
                 </div>
                 <div class="page__layout">
                     <div class="cart__summary">
-                        <div class="cart__grid">
-                            <div class="cart__row">
-                                <div class="eyebrow light-text"> Bike</div>
-                                <div class="eyebrow light-text">Unit </div>
-                                <div class="eyebrow light-text">Qty </div>
-                                <div class="eyebrow light-text">Subtotal </div>
-                                <div></div>
-                            </div>
-                            <div class="cart__row" data-id="1">
-                                <div class="cart__img" > <img
-                                        src="media/yamaha-mt07-2021.jpg" alt="" />
-                                    <a href="product.html">Yamaha MT </a>
-                                </div>
-
-                                <div class="unit__price">€10,200 </div>
-
-                                <div class="qty">
-                                    <button type="button" class="qty__btn qty__btn--minus"
-                                        aria-label="Decrease quantity">
-                                        −
-                                    </button>
-                                    <input class="qty__input" type="number" value="1" min="1" aria-label="Quantity" />
-                                    <button type="button" class="qty__btn qty__btn--plus"
-                                        aria-label="Increase quantity">
-                                        +
-                                    </button>
-                                </div>
-
-                                <div class="cart__subtotal"> €10,200</div>
-                                <button type="button" class="btn btn--white">Remove</button>
-                            </div>
-
+                        <div id = "cart-grid" class="cart__grid">
                         </div>
 
 
@@ -167,13 +137,13 @@
                                 <input id="discount" class="form__box" type="text" placeholder="Try MOTOBUG" />
                             </div>
 
-                            <button type="button" class="btn">Apply</button>
+                            <button type="submit" class="btn">Apply</button>
                         </form>
 
                     </div>
 
 
-                    <div class="order-summary">
+                    <div id="order-summary" class="order-summary">
                         <h4>Order summary</h4>
                             <dl>
                                 <div class="order-summary__row">
@@ -199,7 +169,7 @@
                 <div class="page__buttons">
                     <div class="page__buttons-left">
                         <a href="store.html" class="btn btn--white">continue shopping</a>
-                        <a href="empty-cart.html" class="btn btn--white">clear cart</a>
+                        <button type="button" id="clear-cart" class="btn btn--white">clear cart</button>
                     </div>
                     <a href="checkout.html" class="btn btn--red">Proceed to checkout</a>
                 </div>

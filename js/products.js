@@ -41,7 +41,7 @@ export const products = [
     fuel: "Petrol",
     color: "Grey",
     condition: "Good",
-    stock: 1,
+    stock: 2,
     image: "media/triumph-street-triple-765-rs-2021",
     description: "A sharp three-cylinder naked with top-spec suspension and brakes. Quick, precise and full of character on every road."
   },
@@ -81,7 +81,7 @@ export const products = [
     fuel: "Petrol",
     color: "Black",
     condition: "Good",
-    stock: 1,
+    stock: 2,
     image: "media/yamaha-yzf-r6-2018",
   
     description: "A race-bred supersport with a high-revving four-cylinder engine. Precise, light and made for track days."
@@ -102,7 +102,7 @@ export const products = [
     fuel: "Petrol",
     color: "Orange",
     condition: "Good",
-    stock: 1,
+    stock: 4,
     image: "media/ktm-890-duke-r-2021",
   
     description: "Aggressive parallel twin with a very light chassis and adjustable suspension. Pure fun on twisty roads."
@@ -143,7 +143,7 @@ export const products = [
     fuel: "Petrol",
     color: "Yellow",
     condition: "Good",
-    stock: 1,
+    stock: 4,
     image: "media/bmw-r1250gs-adventure-2020-white",
     description: "The reference adventure touring bike. Includes panniers, heated grips and a full service record. Ready for any long trip."
   },
@@ -204,7 +204,7 @@ export const products = [
     fuel: "Petrol",
     color: "Mint green",
     condition: "Like new",
-    stock: 2,
+    stock: 3,
     image: "media/vespa-gts-300-2022",
     description: "The classic Italian scooter with its steel body and timeless style, now with enough power for the ring road."
   },

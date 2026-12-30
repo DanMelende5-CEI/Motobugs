@@ -1,7 +1,9 @@
 import { products, getProductById } from "./products.js";
 import { PRICE_FORMAT, KM_FORMAT, calcMonthlyFee } from "./format.js";
 import { createProductCard } from "./cards.js";
-import { addToCart } from "./cart.js";
+import { addToCart } from "./add-cart.js";
+import { setupQuantity } from "./quantity.js";
+
 
 
 
@@ -61,8 +63,9 @@ const createProductInfo = () => {
     <h2>${product.name}</h2>
     <span class="product__meta">${product.year} · ${KM_FORMAT.format(product.km)} · ${product.license}</span>
     <span class="product__price heading-h4">${PRICE_FORMAT.format(product.price)}</span>
-    <span class="product__meta light-text">or ${PRICE_FORMAT.format(monthlyFee)} /month (12 months, 0% interest)</span>
-  `;
+    <span class="product__meta eyebrow light-text">or ${PRICE_FORMAT.format(monthlyFee)} /month (12 months, 0% interest)</span>
+    <span class="">in stock: ${product.stock}</span>
+    `;
 
   BREADCRUMB_CURRENT.textContent = product.name;
 };
@@ -120,24 +123,13 @@ const productDescription = () => {
 };
 
 // Funcion que maneja el incrementar productos
-const setupQuantity = () => {
-  PLUS_BTN.addEventListener("click", () => {
-    if (Number(QUANTITY.value) < product.stock) {
-      QUANTITY.value = Number(QUANTITY.value) + 1;
-    }
-  });
-  MINUS_BTN.addEventListener("click", () => {
-    if (Number(QUANTITY.value) > 1) {
-      QUANTITY.value = Number(QUANTITY.value) - 1;
-    }
-  });
-};
 
-const productAddBtn = () =>{
+
+const productAddCartBtn = () =>{
   PRODUCT_ADD_BTN.addEventListener("click", (e) => {
         e.preventDefault();
         addToCart(product.id, Number(QUANTITY.value));
-       PRODUCT_ADD_BTN.textContent = "Added to cart"
+       PRODUCT_ADD_BTN.textContent = "Added to the cart"
         console.log(PRODUCT_ADD_BTN);
     });
 }
@@ -193,12 +185,12 @@ if (product) {
   createProductInfo();
   createSpecs();
   productDescription();
-  setupQuantity();
+  setupQuantity(MINUS_BTN, PLUS_BTN, QUANTITY, product.stock);
   DOWN_PAYMENT.addEventListener("input", calcFinanceSimulator);
   INSTALLMENTS.addEventListener("change", calcFinanceSimulator);
   calcFinanceSimulator();
   createRelated();
-  productAddBtn();
+  productAddCartBtn();
 } else {
   PRODUCT_INFO.innerHTML = `
     <h2>Bike not found</h2>

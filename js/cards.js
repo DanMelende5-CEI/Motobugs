@@ -1,5 +1,5 @@
 import { PRICE_FORMAT, KM_FORMAT, calcMonthlyFee } from "./format.js";
-import { addToCart } from "./cart.js";
+import { addToCart } from "./add-cart.js";
 
 export const createProductCard = (product) => {
     const monthlyFee = calcMonthlyFee(product.price);
@@ -20,7 +20,9 @@ export const createProductCard = (product) => {
             </a>
         </div>
 
-        <h5 class="product__title"><a href="product.html?id=${product.id}">${product.name}</a></h5>
+        <h5 class="product__title">
+        <a href="product.html?id=${product.id}">${product.name}</a>
+        </h5>
         <button class="product__fav" data-id="${product.id}" aria-label="Add to favorites">
             <i class="ri-heart-line"></i>
         </button>
@@ -37,7 +39,8 @@ export const createProductCard = (product) => {
     addButton.addEventListener("click", (e) => {
         e.preventDefault();
         addToCart(product.id);
-        console.log(addButton);
+        addButton.textContent = "Added to the cart"
+        
     });
 
     article.appendChild(addButton);

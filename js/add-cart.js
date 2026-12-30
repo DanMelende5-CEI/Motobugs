@@ -1,5 +1,7 @@
 import { getProductById } from "./products.js";
 
+// Codigo hecho con la ayuda de claude Maneja el guardado del carrito en Local Storore y se llama desde single-product y cards.
+
 const CART_KEY = "motobugs-cart";
 
 // read the cart: an array like [{ id: 1, qty: 2 }]
@@ -22,14 +24,17 @@ export const addToCart = (id, qty = 1) => {
 
 export const setQty = (id, qty) => {
   const cart = getCart();
-  const product = getProductById(id);
   const item = cart.find((i) => i.id === id);
-  item.qty = Math.min(Math.max(qty, 1), product.stock);
+  item.qty = qty;
   saveCart(cart);
 };
+
 
 export const removeFromCart = (id) => {
   saveCart(getCart().filter((i) => i.id !== id));
 };
 
 export const clearCart = () => localStorage.removeItem(CART_KEY);
+
+
+// fin de codigo hecho con claude
