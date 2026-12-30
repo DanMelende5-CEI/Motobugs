@@ -18,7 +18,7 @@
   --size-md: 1rem;
   --size-sm: 0.75rem;
   --size-xs: 0.5rem;
-  --size-block: 75rem;
+  --size-block: 77.5rem;
 
   /* Fonts */
   --font-h1: 800 clamp(3rem, 5vw, 4rem) "Barlow Condensed", sans-serif;

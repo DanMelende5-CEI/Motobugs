@@ -132,10 +132,10 @@
 
                 <form id="filters-form" class="form" action="#" method="post">
                     <div class="form__field">
-                        <label class="form__label" for="type">Type</label>
+                        <label class="form__label" for="type-filter">Type</label>
 
-                        <select name="type" id="type" class="form__box">
-                            <option value="All types" selected>All types</option>
+                        <select name="type-filter" id="type-filter" class="form__box">
+                            <option value="all" selected>All types</option>
                             <option value="Enduro">Enduro</option>
                             <option value="Naked">Naked</option>
                             <option value="Sport">Sport</option>
@@ -146,8 +146,8 @@
                     </div>
 
                     <div class="form__field">
-                        <label class="form__label" for="brands">Brands</label>
-                        <select name="brands" id="brands" class="form__box">
+                        <label class="form__label" for="brands-filter">Brands</label>
+                        <select name="brands-filter" id="brands-filter" class="form__box">
                             <option value="all" selected>All brands</option>
                             <option value="BMW">BMW</option>
                             <option value="Ducati">Ducati</option>
@@ -170,18 +170,19 @@
                     </div>
 
                     <div class="form__field">
-                        <label for="type" class="form__label">Sort by</label>
+                        <label  for="sort" class="form__label">Sort by</label>
 
-                        <select name="type" id="sort" class="form__box">
-                            <option value="All types" selected>Color</option>
-                            <option value="Condition">Condition</option>
-                            <option value="Licence">Licence</option>
-                            <option value="Fuel">Fuel</option>
-                        </select>
+                       <select name="sort-filter" id="sort-filter" class="form__box">
+  <option value="default" selected>Featured</option>
+  <option value="price-asc">Price: low to high</option>
+  <option value="price-desc">Price: high to low</option>
+  <option value="year-desc">Year: newest first</option>
+  <option value="km-asc">Km: lowest first</option>
+</select>
                     </div>
 
-                    <span class="store__count"> 16 bikes found </span>
-                    <button type="button" class="btn btn--white">clear filters</button>
+                    <span id="bikes-found" class="store__count"> 16 bikes found </span>
+                    <button id="clear-filters-btn" type="button" class="btn btn--white">clear filters</button>
                 </form>
             </div>
 
