@@ -1,4 +1,4 @@
-import { getCart, setQty, clearCart, removeFromCart } from "./add-cart.js";
+import { getCart, setQty, clearCart, removeFromCart, saveCart} from "./add-cart.js";
 import { getProductById } from "./products.js";
 import { PRICE_FORMAT } from "./format.js";
 import { setupQuantity } from "./quantity.js";
@@ -88,7 +88,7 @@ const createCartGrid = () => {
   });
 };
 
-const createOrderSummary = () => {
+export const createOrderSummary = () => {
   let subtotal = 0;
 
   getCart().forEach((item) => {
@@ -149,6 +149,10 @@ CLEAR_CART.addEventListener("click", () => {
 DISCOUNT_FORM.addEventListener("submit", (e) => {
   e.preventDefault(); // don't reload the page
   discountApplied = DISCOUNT_INPUT.value === DISCOUNT_CODE;
+  if(discountApplied){
+saveCart(discountApplied);
+  }
+  
   console.log("hola")
   createOrderSummary();
 });

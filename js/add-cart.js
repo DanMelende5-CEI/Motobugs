@@ -7,7 +7,7 @@ const CART_KEY = "motobugs-cart";
 // read the cart: an array like [{ id: 1, qty: 2 }]
 export const getCart = () => JSON.parse(localStorage.getItem(CART_KEY)) || [];
 
-const saveCart = (cart) => localStorage.setItem(CART_KEY, JSON.stringify(cart));
+export const saveCart = (cart) => localStorage.setItem(CART_KEY, JSON.stringify(cart));
 
 export const addToCart = (id, qty = 1) => {
   const cart = getCart();

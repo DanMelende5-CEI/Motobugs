@@ -11,7 +11,7 @@
   <!--Scripts-->
 
   <script type="module" src="js/index.js"></script>
-
+  <script type="module" src="js/checkout.js"></script>
   <!--metags-->
   <title>MotoBugs</title>
   <meta name="title" content="Motobugs" />
@@ -203,6 +203,9 @@
                   <a href="store.html" class="btn btn--white"
                     >back to the store</a
                   >
+                  <a href="cart.html" class="btn btn--white"
+                    >back to the Cart</a
+                  >
                 </div>
                 <button type="submit" class="btn btn--red">
                   continue to review
@@ -210,22 +213,8 @@
               </div>
             </form>
 
-            <div class="order-summary">
-              <h4>Your Order</h4>
-                <dl>
-                  <div class="order-summary__row">
-                    <dt class="eyebrow light-text">1 x Yamaha</dt>
-                    <dd class="order-summary__value">€10,200</dd>
-                  </div>
-                  <div class="order-summary__row order-summary__row--total">
-                    <dt class="eyebrow light-text">Total</dt>
-                    <dd class="order-summary__value">€10,200</dd>
-                  </div>
-                </dl>
-              <p>
-                Free shipping above €8,000. Taxes included. Nothing is really
-                charged.
-              </p>
+            <div id="checkout-summary" class="order-summary">
+             
             </div>
           </div>
         </div>
