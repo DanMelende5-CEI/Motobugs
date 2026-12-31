@@ -3,7 +3,7 @@
 [Motobugs](https://motobugs.vercel.app/) es un sitio web que simula ser un e-commerce funcional pero que en realidad tiene bugs o defectos deliberados como parte fundamental de su diseño. Su principal objetivo es entrenar a personas que estudian para ser testers de software y así mejorar sus habilidades de identificar defectos. También, la idea es que sea una página que permita la automatización de pruebas para que los qa manual puedan utilizarla para practicar la automatización. 
 
 
-Sobre la estructura del proyecto: 
+Actualmente, no existe ningun bug plantado ya que se ha trabajado en que la pagina este funcional y que no existan bugs inesperados
 
 ## Tecnologías
 
@@ -12,33 +12,44 @@ Sobre la estructura del proyecto:
   - variables CSS (`:root`), anidamiento nativo, Flexbox y Grid (incluido `subgrid`);
   - `clamp()` para la tipografía y `:has()` para estados sin JavaScript;
   - nomenclatura **BEM**.
-- **JavaScript** vanilla (en desarrollo), sin librerías.
-- Recursos externos: Google Fonts (Barlow Condensed, Open Sans) y Remix Icon (iconos).
+- **JavaScript** vanilla con módulos ES, sin librerías. El carrito se guarda en `localStorage`.
+- Recursos externos: Google Fonts (Barlow Condensed, Open Sans). Los iconos de Remix Icon están incluidos como sprite SVG (`<symbol>` + `<use>`) en cada página.
 
 ## Estructura del proyecto
 
 ```
 MotoBugs/
-|   cart.html         -> Carrito.
-|   checkout.html     -> Proceso de pago.
-|   empty-cart.html   -> Carrito sin producto.
-|   index.html        -> Página de bienvenida y explicación de MotoBugs.
-|   product.html      -> Página unica del producto.
+|   index.html          -> Portada: bienvenida y explicación de MotoBugs.
+|   store.html          -> Tienda: filtros, buscador y galería de motos.
+|   product.html        -> Ficha de producto (?id=), financiación y relacionados.
+|   cart.html           -> Carrito (paso 1): filas, cantidades, descuento y resumen.
+|   empty-cart.html     -> Carrito vacío.
+|   checkout.html       -> Checkout (paso 2): formulario y resumen del pedido.
 |   README.md
-|   store.html        -> Página con galeria de productos.
-|   
+|
 +---css
-|       index.css     
-|       
+|       index.css       -> Estilos de todo el sitio (variables, utilidades, componentes y páginas).
+|
 +---js
-|       format.js     -> Se formatea precio y kilometraje.
-|       index.js      -> Maneja interacciones del menu de hamburguesa y search box.
-|       products.js   -> Array de las motos de la tienda.
-|       single-product.js -> Maneja las interacciones de la página de product.html
-|       store.js      -> Maneja las interacciones de la página de store.html
-|       
-\---media       
-        ```
+|       products.js     -> Array con las 16 motos y getProductById().
+|       format.js       -> Formato de precio y kilometraje, y cálculo de la cuota mensual.
+|       add-cart.js     -> Carrito en localStorage: añadir, cambiar cantidad, eliminar, vaciar y contador del header.
+|       cards.js        -> createProductCard(): crea la tarjeta de producto y su botón "Add to cart".
+|       quantity.js     -> setupQuantity(): botones − / + reutilizados en producto y carrito.
+|       index.js        -> Común a todas las páginas: menú hamburguesa, popup de búsqueda, motos aleatorias y contador del carrito.
+|       store-page.js   -> store.html: muestra las motos, filtros, orden y búsqueda (?search=).
+|       product-page.js -> product.html: imagen, datos, ficha técnica, descripción, financiación y relacionados.
+|       cart-page.js    -> cart.html: filas del carrito, resumen del pedido, descuento MOTOBUG y vaciar carrito.
+|       checkout.js     -> checkout.html: resumen del pedido.
+|
+\---media
+        motobug.svg / .jpg / .webp / .avif   -> Favicon e ilustración de la portada.
+        motobugsfull.svg                     -> Logo del header.
+        motobugsfull-light.svg               -> Logo del footer.
+        marca-modelo-año.{avif,webp,jpg}     -> Fotos de las 16 motos en tres formatos.
+```
+
+Cada página carga `js/index.js` y, si lo necesita, su propio script (`store-page.js`, `product-page.js`, `cart-page.js` o `checkout.js`). Todos son módulos ES (`type="module"`) con `defer`.
 
 ## Páginas maquetadas
 
@@ -67,7 +78,7 @@ MotoBugs/
 |---|---|
 | `.block` | Contenedor centrado con ancho máximo y padding lateral |
 | `.section` + `--grey`, `--dark`, `--red` | Sección con padding vertical y color de fondo |
-| `.heading-h1` … `.heading-h5` | Aplicar el estilo de un título a cualquier elemento |
+| `.heading-xl`, `-lg`, `-md`, `-sm`, `-xs` | Aplicar el estilo de un título a cualquier elemento |
 | `.eyebrow` | Texto pequeño en mayúsculas sobre los títulos |
 | `.red-text`, `.light-text` | Color rojo / gris |
 
@@ -108,36 +119,24 @@ MotoBugs/
 
 
 
-## Javascript:
+## JavaScript
 
+El código está dividido en módulos ES: unos son compartidos (`products.js`, `format.js`, `add-cart.js`, `cards.js` y `quantity.js`) y el resto son específicos de cada página. Cada archivo está descrito en la sección *Estructura del proyecto*.
 
-Se crearon varios archivos js: 
-
-
-index.js maneja la interacción de los popup de searchbox y hamburger menu.
-
-
-products.js es un array que contiene la data de motos que se pueden encontrar en la tienda
-
-
-format.js es un módulo que contiene constantes para formatear kilometrajes y moneda en la tienda.
-
-
-single-product.js va a manejar el resto de la información y specs de cada moto. Actualmente solo muestra una imagen diferente por moto, pero ya se esta implementando que cargue el resto de la información.
-
-
-
+- El carrito se guarda en `localStorage` con la clave `motobugs-cart`, como una lista de `{ id, qty }`.
+- La ficha de producto lee el `id` de la URL (`product.html?id=1`) y la tienda lee la búsqueda (`store.html?search=yamaha`) con `URLSearchParams`.
+- El HTML dinámico se crea con `createElement` y plantillas, y los elementos se seleccionan con `getElementById`.
 
 ##  Sobre el uso de la IA
 
 
-Se ha utilizado la ayuda de la principalmente para refactorizar nombre de variables, clases y nombre de las imágenes.
-
-
-también para la creación y solución del responsive del Cart y el checkout.
+Se ha utilizado Claude Code en sus modelos Opus 5.5  principalmente para refactorizar nombre de variables, clases y nombre de las imágenes y refactors para la optimizacion de performance. También para la creación y solución del responsive del Cart y el checkout.
 
 
 En cuanto al JS se consultó principalmente en el single-product para manejar la interacción entre las páginas de Store y Cart.
+
+
+El uso principal de la ia fue como herramienta de aprendizaje. Que explicara como hacer y yo tratar de replicarlo a mi manera, en especial en interacciones muy complejas como el la funcionalidad completa del carrito. 
 
 
 ## Autor
