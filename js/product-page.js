@@ -60,9 +60,9 @@ const createProductInfo = () => {
   let monthlyFee = calcMonthlyFee(product.price);
   PRODUCT_INFO.innerHTML = `
     <span class="eyebrow red-text">-- Practice environment</span>
-    <h2>${product.name}</h2>
+    <h1 class="heading-lg">${product.name}</h1>
     <span class="product__meta">${product.year} · ${KM_FORMAT.format(product.km)} · ${product.license}</span>
-    <span class="product__price heading-h4">${PRICE_FORMAT.format(product.price)}</span>
+    <span class="product__price heading-sm">${PRICE_FORMAT.format(product.price)}</span>
     <span class="product__meta eyebrow light-text">or ${PRICE_FORMAT.format(monthlyFee)} /month (12 months, 0% interest)</span>
     <span class="">in stock: ${product.stock}</span>
     `;
@@ -73,7 +73,7 @@ const createProductInfo = () => {
 // crea los specs
 const createSpecs = () => {
   SPECS.innerHTML = `
-    <h4>specs</h4>
+    <h2 class="heading-sm">specs</h2>
           <dl>
             <div class="specs__row">
               <dt class="eyebrow light-text">Year</dt>
@@ -111,7 +111,7 @@ const createSpecs = () => {
 
 const productDescription = () => {
   PRODUCT_DESCRIPTION.innerHTML = `
-    <h4>description</h4>
+    <h2 class="heading-sm">description</h2>
             <p>
               ${product.description}
             </p>
@@ -193,9 +193,9 @@ if (product) {
   productAddCartBtn();
 } else {
   PRODUCT_INFO.innerHTML = `
-    <h2>Bike not found</h2>
+    <h1 class="heading-lg">Bike not found</h1>
     <p>This bike doesn't exist or was sold.</p>
-    <a class="btn btn--red" href="store.html">Back to the store</a>
+    <a class="btn btn--red" href="store.html" title="Back to the store">Back to the store</a>
   `;
   FINANCING.classList.remove('financing');
   FINANCING.classList.add('hidden');

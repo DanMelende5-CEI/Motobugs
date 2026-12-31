@@ -36,7 +36,7 @@ if (subtotal > 8000) {
 
 const total = subtotal + shipping;
     CHECKOUT_SUMMARY.innerHTML = `
-                <h4>Your Order</h4>
+                <h2 class="heading-sm">Your Order</h2>
                 <dl>
                   ${checkoutProduct}
                    <div class="order-summary__row">

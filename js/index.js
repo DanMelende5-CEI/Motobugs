@@ -12,16 +12,17 @@ const POPUP_SEARCH_BIKES = document.getElementById("popup-search-bikes");
 const POPUP_MENU_BIKES = document.getElementById("popup-menu-bikes");
 
 
-TRIGGER_MENU.addEventListener('click', () => {
-POP_MENU.classList.add('active')
+// handlers: named functions, so each listener says what it does
+const openMenu = () => {
+  POP_MENU.classList.add('active');
+};
 
+const closeMenu = () => {
+  POP_MENU.classList.remove('active');
+};
 
-});
-
-
-CLOSE_POP.addEventListener('click', () => {
-    POP_MENU.classList.remove('active')
-});
+TRIGGER_MENU.addEventListener('click', openMenu);
+CLOSE_POP.addEventListener('click', closeMenu);
 
 
 
@@ -32,14 +33,17 @@ const CLOSE_SEARCH = document.getElementById('close-search');
 
 
 
-if (TRIGGER_SEARCH) {
-  TRIGGER_SEARCH.addEventListener('click', () => {
-    POP_SEARCH.classList.add('active')
-  });
+const openSearch = () => {
+  POP_SEARCH.classList.add('active');
+};
 
-  CLOSE_SEARCH.addEventListener('click', () => {
-    POP_SEARCH.classList.remove('active')
-  });
+const closeSearch = () => {
+  POP_SEARCH.classList.remove('active');
+};
+
+if (TRIGGER_SEARCH) {
+  TRIGGER_SEARCH.addEventListener('click', openSearch);
+  CLOSE_SEARCH.addEventListener('click', closeSearch);
 }
 
 // Seccion hecha con claude para manejar los cards en el popup y el cart badge

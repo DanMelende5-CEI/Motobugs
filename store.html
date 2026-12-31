@@ -5,16 +5,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Open+Sans:wght@500;700&amp;display=swap" />
     <link rel="stylesheet" href="css/index.css" />
     <link rel="shortcut icon" href="media/motobug.svg" type="image/x-icon" />
 
     <!--SCRIPTS-->
-    <script src="js/store-page.js" type="module"></script>
-    <script type="module" src="js/index.js"></script>
+    <script defer src="js/store-page.js" type="module"></script>
+    <script defer type="module" src="js/index.js"></script>
 
 
-    <title>MotoBugs</title>
+    <title>MotoBugs | Store</title>
     <meta name="title" content="Motobugs" />
     <meta name="description"
         content="A fictional store built as a practice ground for software testers. Nothing is sold. No payment is real." />
@@ -39,6 +41,17 @@
 </head>
 
 <body>
+  <!-- Icons (Remix Icon) as symbols, used with <use href="#icon-..."> -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-search" viewBox="0 0 24 24"><path d="M18.031 16.6168L22.3137 20.8995L20.8995 22.3137L16.6168 18.031C15.0769 19.263 13.124 20 11 20C6.032 20 2 15.968 2 11C2 6.032 6.032 2 11 2C15.968 2 20 6.032 20 11C20 13.124 19.263 15.0769 18.031 16.6168ZM16.0247 15.8748C17.2475 14.6146 18 12.8956 18 11C18 7.1325 14.8675 4 11 4C7.1325 4 4 7.1325 4 11C4 14.8675 7.1325 18 11 18C12.8956 18 14.6146 17.2475 15.8748 16.0247L16.0247 15.8748Z" /></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="M11.9997 10.5865L16.9495 5.63672L18.3637 7.05093L13.4139 12.0007L18.3637 16.9504L16.9495 18.3646L11.9997 13.4149L7.04996 18.3646L5.63574 16.9504L10.5855 12.0007L5.63574 7.05093L7.04996 5.63672L11.9997 10.5865Z" /></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M3 4H21V6H3V4ZM3 11H21V13H3V11ZM3 18H21V20H3V18Z" /></symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24"><path d="M12.001 2C6.47598 2 2.00098 6.475 2.00098 12C2.00098 16.425 4.86348 20.1625 8.83848 21.4875C9.33848 21.575 9.52598 21.275 9.52598 21.0125C9.52598 20.775 9.51348 19.9875 9.51348 19.15C7.00098 19.6125 6.35098 18.5375 6.15098 17.975C6.03848 17.6875 5.55098 16.8 5.12598 16.5625C4.77598 16.375 4.27598 15.9125 5.11348 15.9C5.90098 15.8875 6.46348 16.625 6.65098 16.925C7.55098 18.4375 8.98848 18.0125 9.56348 17.75C9.65098 17.1 9.91348 16.6625 10.201 16.4125C7.97598 16.1625 5.65098 15.3 5.65098 11.475C5.65098 10.3875 6.03848 9.4875 6.67598 8.7875C6.57598 8.5375 6.22598 7.5125 6.77598 6.1375C6.77598 6.1375 7.61348 5.875 9.52598 7.1625C10.326 6.9375 11.176 6.825 12.026 6.825C12.876 6.825 13.726 6.9375 14.526 7.1625C16.4385 5.8625 17.276 6.1375 17.276 6.1375C17.826 7.5125 17.476 8.5375 17.376 8.7875C18.0135 9.4875 18.401 10.375 18.401 11.475C18.401 15.3125 16.0635 16.1625 13.8385 16.4125C14.201 16.725 14.5135 17.325 14.5135 18.2625C14.5135 19.6 14.501 20.675 14.501 21.0125C14.501 21.275 14.6885 21.5875 15.1885 21.4875C19.259 20.1133 21.9999 16.2963 22.001 12C22.001 6.475 17.526 2 12.001 2Z" /></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M12.001 4.52853C14.35 2.42 17.98 2.49 20.2426 4.75736C22.5053 7.02472 22.583 10.637 20.4786 12.993L11.9999 21.485L3.52138 12.993C1.41705 10.637 1.49571 7.01901 3.75736 4.75736C6.02157 2.49315 9.64519 2.41687 12.001 4.52853ZM18.827 6.1701C17.3279 4.66794 14.9076 4.60701 13.337 6.01687L12.0019 7.21524L10.6661 6.01781C9.09098 4.60597 6.67506 4.66808 5.17157 6.17157C3.68183 7.66131 3.60704 10.0473 4.97993 11.6232L11.9999 18.6543L19.0201 11.6232C20.3935 10.0467 20.319 7.66525 18.827 6.1701Z" /></symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M18.3362 18.339H15.6707V14.1622C15.6707 13.1662 15.6505 11.8845 14.2817 11.8845C12.892 11.8845 12.6797 12.9683 12.6797 14.0887V18.339H10.0142V9.75H12.5747V10.9207H12.6092C12.967 10.2457 13.837 9.53325 15.1367 9.53325C17.8375 9.53325 18.337 11.3108 18.337 13.6245V18.339H18.3362ZM7.00373 8.57475C6.14573 8.57475 5.45648 7.88025 5.45648 7.026C5.45648 6.1725 6.14648 5.47875 7.00373 5.47875C7.85873 5.47875 8.55173 6.1725 8.55173 7.026C8.55173 7.88025 7.85798 8.57475 7.00373 8.57475ZM8.34023 18.339H5.66723V9.75H8.34023V18.339ZM19.6697 3H4.32923C3.59498 3 3.00098 3.5805 3.00098 4.29675V19.7033C3.00098 20.4202 3.59498 21 4.32923 21H19.6675C20.401 21 21.001 20.4202 21.001 19.7033V4.29675C21.001 3.5805 20.401 3 19.6675 3H19.6697Z" /></symbol>
+    <symbol id="icon-mail-send" viewBox="0 0 24 24"><path d="M2 5.5V3.9934C2 3.44476 2.45531 3 2.9918 3H21.0082C21.556 3 22 3.44495 22 3.9934V20.0066C22 20.5552 21.5447 21 21.0082 21H2.9918C2.44405 21 2 20.5551 2 20.0066V19H20V7.3L12 14.5L2 5.5ZM0 10H5V12H0V10ZM0 15H8V17H0V15Z" /></symbol>
+  </svg>
+
     <header class="header">
         <div class="header__top">
             <span> Fictional store for testers / get the bike, find the bug </span>
@@ -48,10 +61,11 @@
             <!--Dektop-->
 
             <div class="header__bottom-left">
-                <a href="index.html">
+                <a href="index.html" title="Go to the MotoBugs home page">
                     <img class="header__logo" src="media/motobugsfull.svg" alt="Motobug logo" />
                 </a>
                 <form action="store.html" method="get" class="search__box">
+                    <label for="search-input" class="visually-hidden">Search bikes</label>
                     <input id="search-input" class="form__box" type="search" name="search"
                         placeholder="Search bikes, brands…" />
                 </form>
@@ -59,16 +73,17 @@
 
             <!--POPUP search-->
             <div>
-                <button id="trigger-search" class="search__icon" href="">
-                    <i class="ri-search-line"></i>
+                <button id="trigger-search" class="search__icon" title="Open search">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>
                 </button>
 
                 <div id="popup-search" class="popup">
-                    <button class="close-popup" id="close-search" href="#popup-search">
-                        <i class="ri-close-line"></i>
+                    <button class="close-popup" id="close-search" title="Close search">
+                        <svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg>
                     </button>
-                    <form action="store.html" method="get" class="search__box">
-                        <input id="popup-search-input" type="search" name="search"
+                    <form action="store.html" method="get">
+                        <label for="popup-search-input" class="visually-hidden">Search bikes</label>
+                        <input id="popup-search-input" class="form__box" type="search" name="search"
                             placeholder="Search bikes, brands…" />
                     </form>
 
@@ -80,34 +95,34 @@
             <nav>
                 <ul class="header__nav">
                     <li>
-                        <a href="store.html" class="btn btn--white">store</a>
+                        <a href="store.html" class="btn btn--white" title="Store">store</a>
                     </li>
-                    <li><a href="store.html" class="btn">favorites</a></li>
+                    <li><a href="store.html" class="btn" title="Favorites">favorites</a></li>
                     <li>
 
-                        <a href="cart.html" class="btn btn--red btn__header ">cart<span class="cart__badge"
+                        <a href="cart.html" class="btn btn--red btn--header" title="Cart">cart<span class="cart__badge"
                                 id="cart-badge"></span></a>
 
 
                     </li>
                 </ul>
-                <button id="trigger-menu" class="hamburger-menu" href="#popup-menu">
-                    <i class="ri-menu-line"></i>
+                <button id="trigger-menu" class="hamburger-menu" title="Open menu">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-menu"></use></svg>
                 </button>
 
 
                 <!-- Popup Menu -->
 
                 <div id="popup-menu" class="popup">
-                    <button class="close-popup" id="close-menu" href="#">
-                        <i class="ri-close-line"></i>
+                    <button class="close-popup" id="close-menu" title="Close menu">
+                        <svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg>
                     </button>
                     <ul class="popup-menu__nav">
                         <li>
-                            <a href="store.html" class="btn btn--white">store</a>
+                            <a href="store.html" class="btn btn--white" title="Store">store</a>
                         </li>
-                        <li><a href="store.html" class="btn">favorites</a></li>
-                        <li><a href="cart.html" class="btn btn--red btn__header ">cart<span class="cart__badge"
+                        <li><a href="store.html" class="btn" title="Favorites">favorites</a></li>
+                        <li><a href="cart.html" class="btn btn--red btn--header" title="Cart">cart<span class="cart__badge"
                                     id="popup-cart-badge"></span></a></li>
                     </ul>
                     <ul id="popup-menu-bikes" class="products__grid"></ul>
@@ -127,10 +142,10 @@
         <section class="section section--dark">
             <div class="store__hero block">
                 <span class="eyebrow red-text">Used bikes · 16 listings</span>
-                <h2 class="heading-h1">
-                    Find your <span class="heading-h1 red-text">next ride</span>
-                </h2>
-                <a href="#products-grid" class="btn btn--lg-red">get your bike </a>
+                <h1 class="heading-xl">
+                    Find your <span class="heading-xl red-text">next ride</span>
+                </h1>
+                <a href="#products-grid" class="btn btn--lg-red" title="Get your bike">get your bike </a>
             </div>
         </section>
 
@@ -182,7 +197,7 @@
                     </div>
 
                     <div class="form__field">
-                        <label for="sort" class="form__label">Sort by</label>
+                        <label for="sort-filter" class="form__label">Sort by</label>
 
                         <select name="sort-filter" id="sort-filter" class="form__box">
                             <option value="default" selected>Featured</option>
@@ -194,7 +209,7 @@
                     </div>
 
                     <span id="bikes-found" class="store__count"> 16 bikes found </span>
-                    <button id="clear-filters-btn" type="button" class="btn btn--white">clear filters</button>
+                    <button id="clear-filters-btn" type="button" class="btn btn--white" title="Clear filters">clear filters</button>
                 </form>
             </div>
 
@@ -202,6 +217,7 @@
 
         <!-- Products-->
         <section class="section">
+            <h2 class="visually-hidden">Bike list</h2>
             <div class="products__block block">
                 <ul id="products-grid" class="products__grid">
 
@@ -213,8 +229,8 @@
     <footer class="footer">
         <div class="block footer__block">
             <div class="footer__column footer__column--left">
-                <a href="index.html">
-                    <img src="media/motobugsfull-light.svg" alt="Motobug logo" class="footer__logo" />
+                <a href="index.html" title="Go to the MotoBugs home page">
+                    <img src="media/motobugsfull-light.svg" alt="Motobug logo" class="footer__logo" loading="lazy" />
                 </a>
                 <p>
                     A fictional store built as a practice ground for software testers.
@@ -224,24 +240,22 @@
             <div class="footer__column footer__column--center">
                 <span class="eyebrow red-text">links</span>
                 <ul>
-                    <li><a href="#">About this site</a></li>
-                    <li><a href="#">Store</a></li>
-                    <li><a href="#">Cart</a></li>
+                    <li><a href="index.html" title="About this site">About this site</a></li>
+                    <li><a href="store.html" title="Store">Store</a></li>
+                    <li><a href="cart.html" title="Cart">Cart</a></li>
                 </ul>
             </div>
             <div class="footer__column footer__column--right">
                 <span class="eyebrow red-text">Contact</span>
                 <ul>
                     <li>
-                        <a href="https://www.linkedin.com/in/daniel-melendez-breto-testing/"><i
-                                class="ri-linkedin-box-fill"></i> Daniel Melendez</a>
+                        <a href="https://www.linkedin.com/in/daniel-melendez-breto-testing/" target="_blank" rel="noreferrer" title="Daniel Melendez on LinkedIn"><svg class="icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg> Daniel Melendez</a>
                     </li>
                     <li>
-                        <a href="mailto:danmelendez1986@gmail.com"><i
-                                class="ri-mail-send-fill"></i>danmelendez1986@gmail.com</a>
+                        <a href="mailto:danmelendez1986@gmail.com" title="Send an email"><svg class="icon" aria-hidden="true"><use href="#icon-mail-send"></use></svg>danmelendez1986@gmail.com</a>
                     </li>
                     <li>
-                        <a href="https://github.com/DanMelend5"><i class="ri-github-fill"></i>DanMelend5</a>
+                        <a href="https://github.com/DanMelend5" target="_blank" rel="noreferrer" title="DanMelend5 on GitHub"><svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>DanMelend5</a>
                     </li>
                 </ul>
             </div>

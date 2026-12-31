@@ -30,21 +30,21 @@ const createCartRow = (item, product) => `
       <picture>
         <source srcset="${product.image}.avif" type="image/avif" />
         <source srcset="${product.image}.webp" type="image/webp" />
-        <img src="${product.image}.jpg" alt="${product.name}" />
+        <img src="${product.image}.jpg" alt="${product.name}" loading="lazy" />
       </picture>
-      <a href="product.html?id=${product.id}">${product.name}</a>
+      <a href="product.html?id=${product.id}" title="See ${product.name}">${product.name}</a>
     </div>
 
     <div class="unit__price">${PRICE_FORMAT.format(product.price)}</div>
 
     <div class="qty">
-      <button id="minus-${product.id}" type="button" class="qty__btn qty__btn--minus" aria-label="Decrease quantity">−</button>
+      <button id="minus-${product.id}" type="button" class="qty__btn qty__btn--minus" aria-label="Decrease quantity" title="Decrease quantity">−</button>
       <input id="qty-${product.id}" class="qty__input" type="number" value="${item.qty}" aria-label="Quantity" readonly />
-      <button id="plus-${product.id}" type="button" class="qty__btn qty__btn--plus" aria-label="Increase quantity">+</button>
+      <button id="plus-${product.id}" type="button" class="qty__btn qty__btn--plus" aria-label="Increase quantity" title="Increase quantity">+</button>
     </div>
 
     <div id="subtotal-${product.id}" class="cart__subtotal">${PRICE_FORMAT.format(product.price * item.qty)}</div>
-    <button id="remove-btn-${product.id}" type="button" class="btn btn--white">Remove</button>
+    <button id="remove-btn-${product.id}" type="button" class="btn btn--white" title="Remove ${product.name} from the cart">Remove</button>
   </div>
 `;
 
@@ -108,7 +108,7 @@ if (discountApplied) {
   const total = subtotal - discount + shipping
 
   ORDER_SUMMARY.innerHTML = `
-    <h4>Order summary</h4>
+    <h2 class="heading-sm">Order summary</h2>
                             <dl>
                                 <div class="order-summary__row">
                                     <dt class="eyebrow light-text">Subtotal</dt>
@@ -141,10 +141,12 @@ if (getCart().length === 0) {
 }
 
 // el boton clear cart rempleza la pagina por empty cart
-CLEAR_CART.addEventListener("click", () => {
+const handleClearCart = () => {
   clearCart();
   window.location.replace(EMPTY_CART_PAGE);
-});
+};
+
+CLEAR_CART.addEventListener("click", handleClearCart);
 
 DISCOUNT_FORM.addEventListener("submit", (e) => {
   e.preventDefault(); // don't reload the page

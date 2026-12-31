@@ -56,7 +56,7 @@ const applyFilters = () => {
     result = [...result].sort((a, b) => b.year - a.year);
   }
   if (SORT_FILTER.value === "km-asc") {
-    result = [...result].sort((a, b) => b.km - a.km);
+    result = [...result].sort((a, b) => a.km - b.km); // lowest km first
   }
   if (searchText !== "") {
   const text = searchText.trim().toLowerCase();
@@ -79,13 +79,15 @@ TYPE_FILTER.addEventListener("change", applyFilters);
 BRANDS_FILTER.addEventListener("change", applyFilters);
 SORT_FILTER.addEventListener("change", applyFilters);
 MAX_PRICE.addEventListener("input", applyFilters);
-CLEAR_FILTERS_BTN.addEventListener("click", () => {
+const clearFilters = () => {
   MAX_PRICE.value = "";
   BRANDS_FILTER.value = "all";
   TYPE_FILTER.value = "all";
   SORT_FILTER.value = "default";
   searchText = "";
- SEARCH_INPUT.value = "";
-POPUP_SEARCH_INPUT.value = "";
+  SEARCH_INPUT.value = "";
+  POPUP_SEARCH_INPUT.value = "";
   applyFilters();
-});
+};
+
+CLEAR_FILTERS_BTN.addEventListener("click", clearFilters);
