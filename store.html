@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="css/index.css" />
     <link rel="shortcut icon" href="media/motobug.svg" type="image/x-icon" />
 
-<!--SCRIPTS-->
+    <!--SCRIPTS-->
     <script src="js/store-page.js" type="module"></script>
     <script type="module" src="js/index.js"></script>
 
@@ -39,17 +39,21 @@
 </head>
 
 <body>
-   <header class="header">
+    <header class="header">
         <div class="header__top">
             <span> Fictional store for testers / get the bike, find the bug </span>
         </div>
         <div class="header__bottom">
+
+            <!--Dektop-->
+
             <div class="header__bottom-left">
                 <a href="index.html">
                     <img class="header__logo" src="media/motobugsfull.svg" alt="Motobug logo" />
                 </a>
-                <form action="#" method="post" class="search__box">
-                    <input class="form__box" type="search" placeholder="Search bikes, brands…" />
+                <form action="store.html" method="get" class="search__box">
+                    <input id="search-input" class="form__box" type="search" name="search"
+                        placeholder="Search bikes, brands…" />
                 </form>
             </div>
 
@@ -63,11 +67,12 @@
                     <button class="close-popup" id="close-search" href="#popup-search">
                         <i class="ri-close-line"></i>
                     </button>
-                    <form action="#" method="post" >
-                        <input class="form__box" type="search" placeholder="Search bikes, brands…" />
+                    <form action="store.html" method="get" class="search__box">
+                        <input id="popup-search-input" type="search" name="search"
+                            placeholder="Search bikes, brands…" />
                     </form>
 
-                  <ul id="popup-search-bikes" class="products__grid"></ul>
+                    <ul id="popup-search-bikes" class="products__grid"></ul>
                 </div>
             </div>
 
@@ -78,15 +83,21 @@
                         <a href="store.html" class="btn btn--white">store</a>
                     </li>
                     <li><a href="store.html" class="btn">favorites</a></li>
-                    <li><a href="cart.html" class="btn btn--red">cart</a></li>
+                    <li>
+
+                        <a href="cart.html" class="btn btn--red btn__header ">cart<span class="cart__badge"
+                                id="cart-badge"></span></a>
+
+
+                    </li>
                 </ul>
-                 <button id="trigger-menu" class="hamburger-menu" href="#popup-menu">
+                <button id="trigger-menu" class="hamburger-menu" href="#popup-menu">
                     <i class="ri-menu-line"></i>
                 </button>
 
 
                 <!-- Popup Menu -->
-            
+
                 <div id="popup-menu" class="popup">
                     <button class="close-popup" id="close-menu" href="#">
                         <i class="ri-close-line"></i>
@@ -96,15 +107,16 @@
                             <a href="store.html" class="btn btn--white">store</a>
                         </li>
                         <li><a href="store.html" class="btn">favorites</a></li>
-                        <li><a href="cart.html" class="btn btn--red">cart</a></li>
+                        <li><a href="cart.html" class="btn btn--red btn__header ">cart<span class="cart__badge"
+                                    id="popup-cart-badge"></span></a></li>
                     </ul>
                     <ul id="popup-menu-bikes" class="products__grid"></ul>
                 </div>
-            
 
 
-            </nav>          
-        
+
+            </nav>
+
         </div>
 
 
@@ -170,15 +182,15 @@
                     </div>
 
                     <div class="form__field">
-                        <label  for="sort" class="form__label">Sort by</label>
+                        <label for="sort" class="form__label">Sort by</label>
 
-                       <select name="sort-filter" id="sort-filter" class="form__box">
-  <option value="default" selected>Featured</option>
-  <option value="price-asc">Price: low to high</option>
-  <option value="price-desc">Price: high to low</option>
-  <option value="year-desc">Year: newest first</option>
-  <option value="km-asc">Km: lowest first</option>
-</select>
+                        <select name="sort-filter" id="sort-filter" class="form__box">
+                            <option value="default" selected>Featured</option>
+                            <option value="price-asc">Price: low to high</option>
+                            <option value="price-desc">Price: high to low</option>
+                            <option value="year-desc">Year: newest first</option>
+                            <option value="km-asc">Km: lowest first</option>
+                        </select>
                     </div>
 
                     <span id="bikes-found" class="store__count"> 16 bikes found </span>

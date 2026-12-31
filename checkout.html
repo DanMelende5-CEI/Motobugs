@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -36,236 +37,211 @@
 
   <!-- Meta Tags Generated with https://metatags.io -->
 </head>
-  <body>
-      <header class="header">
-        <div class="header__top">
-            <span> Fictional store for testers / get the bike, find the bug </span>
-        </div>
-        <div class="header__bottom">
-            <div class="header__bottom-left">
-                <a href="index.html">
-                    <img class="header__logo" src="media/motobugsfull.svg" alt="Motobug logo" />
-                </a>
-                <form action="#" method="post" class="search__box">
-                    <input class="form__box" type="search" placeholder="Search bikes, brands…" />
-                </form>
-            </div>
 
-            <!--POPUP search-->
-            <div>
-                <button id="trigger-search" class="search__icon" href="">
-                    <i class="ri-search-line"></i>
-                </button>
+<body>
+  <header class="header">
+    <div class="header__top">
+      <span> Fictional store for testers / get the bike, find the bug </span>
+    </div>
+    <div class="header__bottom">
 
-                <div id="popup-search" class="popup">
-                    <button class="close-popup" id="close-search" href="#popup-search">
-                        <i class="ri-close-line"></i>
-                    </button>
-                    <form action="#" method="post" >
-                        <input class="form__box" type="search" placeholder="Search bikes, brands…" />
-                    </form>
+      <!--Dektop-->
 
-                  <ul id="popup-search-bikes" class="products__grid"></ul>
-                </div>
-            </div>
+      <div class="header__bottom-left">
+        <a href="index.html">
+          <img class="header__logo" src="media/motobugsfull.svg" alt="Motobug logo" />
+        </a>
+        <form action="store.html" method="get" class="search__box">
+          <input id="search-input" class="form__box" type="search" name="search" placeholder="Search bikes, brands…" />
+        </form>
+      </div>
 
-            <!-- NAV desktop-->
-            <nav>
-                <ul class="header__nav">
-                    <li>
-                        <a href="store.html" class="btn btn--white">store</a>
-                    </li>
-                    <li><a href="store.html" class="btn">favorites</a></li>
-                    <li><a href="cart.html" class="btn btn--red">cart</a></li>
-                </ul>
-                 <button id="trigger-menu" class="hamburger-menu" href="#popup-menu">
-                    <i class="ri-menu-line"></i>
-                </button>
+      <!--POPUP search-->
+      <div>
+        <button id="trigger-search" class="search__icon" href="">
+          <i class="ri-search-line"></i>
+        </button>
 
+        <div id="popup-search" class="popup">
+          <button class="close-popup" id="close-search" href="#popup-search">
+            <i class="ri-close-line"></i>
+          </button>
+          <form action="store.html" method="get" class="search__box">
+            <input id="popup-search-input" type="search" name="search" placeholder="Search bikes, brands…" />
+          </form>
 
-                <!-- Popup Menu -->
-            
-                <div id="popup-menu" class="popup">
-                    <button class="close-popup" id="close-menu" href="#">
-                        <i class="ri-close-line"></i>
-                    </button>
-                    <ul class="popup-menu__nav">
-                        <li>
-                            <a href="store.html" class="btn btn--white">store</a>
-                        </li>
-                        <li><a href="store.html" class="btn">favorites</a></li>
-                        <li><a href="cart.html" class="btn btn--red">cart</a></li>
-                    </ul>
-                    <ul id="popup-menu-bikes" class="products__grid"></ul>
-                </div>
-            
-
-
-            </nav>          
-        
-        </div>
-
-
-    </header>
-    <main>
-      <section class="section page checkout">
-        <div class="page__block block">
-          <div class="page__head">
-            <span class="eyebrow red-text">step 2</span>
-            <div class="page__head-bottom">
-              <h2 class="heading-h1">checkout</h2>
-            </div>
-          </div>
-
-          <div class="page__layout">
-            <form
-              id="checkout-form"
-              class="checkout__grid form"
-              action="#"
-              method="post"
-            >
-              <div class="form__field">
-                <label for="name" class="form__label">Name</label>
-                <input id="name" name="name" class="form__box" type="text" />
-              </div>
-              <div class="form__field">
-                <label for="last-name" class="form__label">Last Name</label>
-                <input
-                  id="last-name"
-                  name="last-name"
-                  class="form__box"
-                  type="text"
-                />
-              </div>
-
-              <div class="form__field">
-                <label for="email" class="form__label">Email</label>
-                <input id="email" class="form__box" type="email" />
-              </div>
-              <div class="form__field">
-                <label for="phone" class="form__label">Phone</label>
-                <input id="phone" class="form__box" type="tel" />
-              </div>
-
-              <div class="form__field">
-                <label for="id-number">Id Number</label>
-                <input id="id-number" class="form__box" type="text" />
-              </div>
-              <div class="form__field">
-                <label for="post-code" class="form__label">Post Code</label>
-                <input id="post-code" class="form__box" type="text" />
-              </div>
-
-              <div class="form__field form__field--full">
-                <label for="address" class="form__label"
-                  >Address</label
-                >
-                <input id="address" class="form__box" type="text" />
-              </div>
-
-              <div class="form__field">
-                <label for="city" class="form__label">City</label>
-                <input id="city" class="form__box" type="text" />
-              </div>
-              <div class="form__field">
-                <label class="form__label" for="country">Country</label>
-                <input id="country" class="form__box" type="text" />
-              </div>
-
-              <fieldset class="checkout__payment">
-                <legend class="form__label">Payment method</legend>
-                <label
-                  ><input type="radio" name="payment" value="card" checked />
-                  Credit card (fake)</label
-                >
-                <label
-                  ><input type="radio" name="payment" value="transfer" /> Bank
-                  transfer (fake)</label
-                >
-                <label
-                  ><input type="radio" name="payment" value="dealer" /> Pay at
-                  the dealer</label
-                >
-              </fieldset>
-
-              <div class="form__field form__field--full">
-                <label class="form__label" for="notes">Notes (optional)</label>
-                <textarea
-                  id="notes"
-                  name="notes"
-                  class="form__box"
-                  rows="4"
-                ></textarea>
-              </div>
-
-              <div class="page__buttons">
-                <div>
-                  <a href="store.html" class="btn btn--white"
-                    >back to the store</a
-                  >
-                  <a href="cart.html" class="btn btn--white"
-                    >back to the Cart</a
-                  >
-                </div>
-                <button type="submit" class="btn btn--red">
-                  continue to review
-                </button>
-              </div>
-            </form>
-
-            <div id="checkout-summary" class="order-summary">
-             
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <div class="block footer__block">
-        <div class="footer__column footer__column--left">
-          <a href="index.html">
-            <img
-              src="media/motobugsfull-light.svg"
-              alt="Motobug logo"
-              class="footer__logo"
-            />
-          </a>
-          <p>
-            A fictional store built as a practice ground for software testers.
-            Nothing is sold. No payment is real.
-          </p>
-        </div>
-        <div class="footer__column footer__column--center">
-          <span class="eyebrow red-text">links</span>
-          <ul>
-            <li><a href="#">About this site</a></li>
-            <li><a href="#">Store</a></li>
-            <li><a href="#">Cart</a></li>
-          </ul>
-        </div>
-        <div class="footer__column footer__column--right">
-          <span class="eyebrow red-text">Contact</span>
-          <ul>
-            <li>
-              <a
-                href="https://www.linkedin.com/in/daniel-melendez-breto-testing/"
-                ><i class="ri-linkedin-box-fill"></i> Daniel Melendez</a
-              >
-            </li>
-            <li>
-              <a href="mailto:danmelendez1986@gmail.com"
-                ><i class="ri-mail-send-fill"></i>danmelendez1986@gmail.com</a
-              >
-            </li>
-            <li>
-              <a href="https://github.com/DanMelend5"
-                ><i class="ri-github-fill"></i>DanMelend5</a
-              >
-            </li>
-          </ul>
+          <ul id="popup-search-bikes" class="products__grid"></ul>
         </div>
       </div>
-    </footer>
-  </body>
+
+      <!-- NAV desktop-->
+      <nav>
+        <ul class="header__nav">
+          <li>
+            <a href="store.html" class="btn btn--white">store</a>
+          </li>
+          <li><a href="store.html" class="btn">favorites</a></li>
+          <li>
+
+            <a href="cart.html" class="btn btn--red btn__header ">cart<span class="cart__badge"
+                id="cart-badge"></span></a>
+
+
+          </li>
+        </ul>
+        <button id="trigger-menu" class="hamburger-menu" href="#popup-menu">
+          <i class="ri-menu-line"></i>
+        </button>
+
+
+        <!-- Popup Menu -->
+
+        <div id="popup-menu" class="popup">
+          <button class="close-popup" id="close-menu" href="#">
+            <i class="ri-close-line"></i>
+          </button>
+          <ul class="popup-menu__nav">
+            <li>
+              <a href="store.html" class="btn btn--white">store</a>
+            </li>
+            <li><a href="store.html" class="btn">favorites</a></li>
+            <li><a href="cart.html" class="btn btn--red btn__header ">cart<span class="cart__badge"
+                  id="popup-cart-badge"></span></a></li>
+          </ul>
+          <ul id="popup-menu-bikes" class="products__grid"></ul>
+        </div>
+
+
+
+      </nav>
+
+    </div>
+
+
+  </header>
+  <main>
+    <section class="section page checkout">
+      <div class="page__block block">
+        <div class="page__head">
+          <span class="eyebrow red-text">step 2</span>
+          <div class="page__head-bottom">
+            <h2 class="heading-h1">checkout</h2>
+          </div>
+        </div>
+
+        <div class="page__layout">
+          <form id="checkout-form" class="checkout__grid form" action="#" method="post">
+            <div class="form__field">
+              <label for="name" class="form__label">Name</label>
+              <input id="name" name="name" class="form__box" type="text" />
+            </div>
+            <div class="form__field">
+              <label for="last-name" class="form__label">Last Name</label>
+              <input id="last-name" name="last-name" class="form__box" type="text" />
+            </div>
+
+            <div class="form__field">
+              <label for="email" class="form__label">Email</label>
+              <input id="email" class="form__box" type="email" />
+            </div>
+            <div class="form__field">
+              <label for="phone" class="form__label">Phone</label>
+              <input id="phone" class="form__box" type="tel" />
+            </div>
+
+            <div class="form__field">
+              <label for="id-number">Id Number</label>
+              <input id="id-number" class="form__box" type="text" />
+            </div>
+            <div class="form__field">
+              <label for="post-code" class="form__label">Post Code</label>
+              <input id="post-code" class="form__box" type="text" />
+            </div>
+
+            <div class="form__field form__field--full">
+              <label for="address" class="form__label">Address</label>
+              <input id="address" class="form__box" type="text" />
+            </div>
+
+            <div class="form__field">
+              <label for="city" class="form__label">City</label>
+              <input id="city" class="form__box" type="text" />
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="country">Country</label>
+              <input id="country" class="form__box" type="text" />
+            </div>
+
+            <fieldset class="checkout__payment">
+              <legend class="form__label">Payment method</legend>
+              <label><input type="radio" name="payment" value="card" checked />
+                Credit card (fake)</label>
+              <label><input type="radio" name="payment" value="transfer" /> Bank
+                transfer (fake)</label>
+              <label><input type="radio" name="payment" value="dealer" /> Pay at
+                the dealer</label>
+            </fieldset>
+
+            <div class="form__field form__field--full">
+              <label class="form__label" for="notes">Notes (optional)</label>
+              <textarea id="notes" name="notes" class="form__box" rows="4"></textarea>
+            </div>
+
+            <div class="page__buttons">
+              <div>
+                <a href="store.html" class="btn btn--white">back to the store</a>
+                <a href="cart.html" class="btn btn--white">back to the Cart</a>
+              </div>
+              <button type="submit" class="btn btn--red">
+                continue to review
+              </button>
+            </div>
+          </form>
+
+          <div id="checkout-summary" class="order-summary">
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="block footer__block">
+      <div class="footer__column footer__column--left">
+        <a href="index.html">
+          <img src="media/motobugsfull-light.svg" alt="Motobug logo" class="footer__logo" />
+        </a>
+        <p>
+          A fictional store built as a practice ground for software testers.
+          Nothing is sold. No payment is real.
+        </p>
+      </div>
+      <div class="footer__column footer__column--center">
+        <span class="eyebrow red-text">links</span>
+        <ul>
+          <li><a href="#">About this site</a></li>
+          <li><a href="#">Store</a></li>
+          <li><a href="#">Cart</a></li>
+        </ul>
+      </div>
+      <div class="footer__column footer__column--right">
+        <span class="eyebrow red-text">Contact</span>
+        <ul>
+          <li>
+            <a href="https://www.linkedin.com/in/daniel-melendez-breto-testing/"><i class="ri-linkedin-box-fill"></i>
+              Daniel Melendez</a>
+          </li>
+          <li>
+            <a href="mailto:danmelendez1986@gmail.com"><i class="ri-mail-send-fill"></i>danmelendez1986@gmail.com</a>
+          </li>
+          <li>
+            <a href="https://github.com/DanMelend5"><i class="ri-github-fill"></i>DanMelend5</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+
 </html>

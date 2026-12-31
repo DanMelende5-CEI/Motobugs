@@ -8,8 +8,16 @@ const SORT_FILTER = document.getElementById("sort-filter");
 const BIKES_FOUND = document.getElementById("bikes-found");
 const MAX_PRICE = document.getElementById("max-price");
 const CLEAR_FILTERS_BTN = document.getElementById("clear-filters-btn");
+const SEARCH_INPUT = document.getElementById("search-input");
+const POPUP_SEARCH_INPUT = document.getElementById("popup-search-input");
 
 //codigo hecho con claude y adaptado por mi,
+const params = new URLSearchParams(window.location.search);
+let searchText = params.get("search");
+if (!searchText) {
+  searchText = ""; // no search in the address
+}
+
 const showProducts = (products) => {
   PRODUCT_GALLERY.innerHTML = ""; // 1. empty the grid first
   products.forEach((product) => {
@@ -50,12 +58,22 @@ const applyFilters = () => {
   if (SORT_FILTER.value === "km-asc") {
     result = [...result].sort((a, b) => b.km - a.km);
   }
+  if (searchText !== "") {
+  const text = searchText.trim().toLowerCase();
+  result = result.filter((product) =>
+    product.name.toLowerCase().includes(text) ||
+    product.brand.toLowerCase().includes(text)
+  );
+}
 
   showProducts(result);
 };
 
+SEARCH_INPUT.value = searchText;
+POPUP_SEARCH_INPUT.value = searchText;
+
 // Aqui se llaman las funciones
-showProducts(products);
+applyFilters(); // runs every filter, including the search
 
 TYPE_FILTER.addEventListener("change", applyFilters);
 BRANDS_FILTER.addEventListener("change", applyFilters);
@@ -66,5 +84,8 @@ CLEAR_FILTERS_BTN.addEventListener("click", () => {
   BRANDS_FILTER.value = "all";
   TYPE_FILTER.value = "all";
   SORT_FILTER.value = "default";
+  searchText = "";
+ SEARCH_INPUT.value = "";
+POPUP_SEARCH_INPUT.value = "";
   applyFilters();
 });

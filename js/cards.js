@@ -18,16 +18,17 @@ export const createProductCard = (product) => {
                     <img class="product__img" src="${product.image}.jpg" alt="${product.name}" />
                 </picture>
             </a>
+            <button class="product__fav" data-id="${product.id}" aria-label="Add to favorites">
+            <i class="ri-heart-line"></i>
         </div>
 
         <h5 class="product__title">
         <a href="product.html?id=${product.id}">${product.name}</a>
         </h5>
-        <button class="product__fav" data-id="${product.id}" aria-label="Add to favorites">
-            <i class="ri-heart-line"></i>
-        </button>
-        <span class="product__meta">${product.year} · ${KM_FORMAT.format(product.km)} · ${product.license}</span>
+        <div>   <span class="product__meta">${product.year} · ${KM_FORMAT.format(product.km)} · ${product.license}</span>
 
+        </button> </div>
+      
         <span class="product__price heading-h4">${PRICE_FORMAT.format(product.price)}</span>
         <span> or ${PRICE_FORMAT.format(monthlyFee)} /month </span>
     `;

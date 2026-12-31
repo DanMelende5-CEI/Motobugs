@@ -1,5 +1,6 @@
 import { products } from "./products.js";
 import { createProductCard } from "./cards.js";
+import {updateCartBadge} from "./add-cart.js"
 
 /******************* POP UPs ****************************/
 
@@ -31,7 +32,6 @@ const CLOSE_SEARCH = document.getElementById('close-search');
 
 
 
-// The home page has no search popup, so only add the listeners if it exists
 if (TRIGGER_SEARCH) {
   TRIGGER_SEARCH.addEventListener('click', () => {
     POP_SEARCH.classList.add('active')
@@ -42,7 +42,7 @@ if (TRIGGER_SEARCH) {
   });
 }
 
-// Seccion hecha con claude para manejar los cards en el popup
+// Seccion hecha con claude para manejar los cards en el popup y el cart badge
 
 const getRandomBikes = (amount) => {
   const mixed = [...products].sort(() => Math.random() - 0.5);
@@ -58,5 +58,7 @@ const showRandomBikes = (list) => {
 
 showRandomBikes(POPUP_SEARCH_BIKES);
 showRandomBikes(POPUP_MENU_BIKES);
+
+updateCartBadge();
 
 /**/

@@ -225,7 +225,7 @@ export const products = [
     color: "Grey",
     condition: "Good",
     stock: 3,
-    image: "media/honda-forza-125-2021",
+    image: "media/honda-forza-125-2021-black",
   
     description: "A comfortable maxi-scooter with an adjustable windscreen and room for a full-face helmet under the seat."
   },

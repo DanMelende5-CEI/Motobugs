@@ -210,6 +210,17 @@ button {
   align-items: center;
   gap: var(--size-xs);
   font: var(--font-link);
+  transition: opacity 0.2s; /* smooth fade on hover */
+
+  /* hover: a little transparent */
+  &:hover {
+    opacity: 0.5;
+  }
+
+  /* mobile: every button uses the full width */
+  @media (max-width: 48rem) {
+    width: 100%;
+  }
 
   &.btn--lg-dark {
     padding: var(--size-md) var(--size-sm);
@@ -220,6 +231,7 @@ button {
     padding: var(--size-md) var(--size-sm);
     border: 0.125rem solid transparent;
     width: 100%;
+    
   }
 
   &.btn--lg-red {
@@ -227,6 +239,12 @@ button {
     border: 0.125rem solid transparent;
     background-color: var(--color-red);
     color: var(--color-white);
+
+    &:active {
+      background-color: var(--color-white);
+      color: var(--color-red);
+      border: 0.125rem solid var(--color-red);
+    }
   }
 
   &.btn--lg-white {
@@ -234,6 +252,12 @@ button {
     border: 0.125rem solid transparent;
     background-color: var(--color-white);
     color: var(--color-black);
+
+    &:active {
+      background-color: var(--color-black);
+      color: var(--color-white);
+      border: 0.125rem solid var(--color-white);
+    }
   }
 
   &.btn--red {
@@ -245,18 +269,36 @@ button {
       border: 0.125rem solid var(--color-red);
       box-shadow: 0 var(--size-xs) 0 var(--color-shadow);
     }
+
+    &:active {
+      background-color: var(--color-white);
+      color: var(--color-red);
+      border: 0.125rem solid var(--color-red);
+    }
   }
 
   &.btn--white {
     background-color: var(--color-white);
     color: var(--color-black);
     border: 0.125rem solid var(--color-black);
+
+    &:active {
+      background-color: var(--color-black);
+      color: var(--color-white);
+      border: 0.125rem solid var(--color-white);
+    }
   }
 
   &.product__add-btn {
     flex: 2;
     height: var(--field-height);
     padding: var(--size-md) var(--size-sm);
+  }
+
+    &:active {
+    background-color: var(--color-white);
+    color: var(--color-black);
+    border: 0.125rem solid var(--color-black);
   }
 }
 
@@ -344,6 +386,16 @@ button {
   align-items: center;
   gap: var(--size-sm);
 
+  /* mobile: quantity + heart on the first line, add to cart full width below */
+  @media (max-width: 48rem) {
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+    & .product__add-btn {
+      order: 3;          /* move it after the heart */
+      flex-basis: 100%;  /* take a whole line */
+    }
+  }
 }
 
 .product__fav-btn {
@@ -383,6 +435,8 @@ button {
   max-width: var(--size-block);
   margin: 0 auto;
   flex-wrap: wrap;
+
+  background-color: var(--color-white) ;
 }
 
 .header__bottom-left {
@@ -444,8 +498,44 @@ button {
   flex-direction: column;
   gap: var(--size-md);
 }
+.cart__btn__container{
+  position: relative;
+  display: flex;
+  
+ 
+}
 
 
+/* seccion hecha con Claude*/
+.btn__header {
+  position: relative; /* the frame for the badge */
+}
+
+.cart__badge {
+   position: absolute;
+  top: -0.5rem;    /* half of the circle goes above the button */
+  right: -0.5rem;  /* half of it goes past the right edge */
+
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+  font-size: var(--size-sm);
+  line-height: 1;
+
+  background-color: var(--color-black);
+  color: var(--color-white);
+  
+  &.cart__badge--visible {
+  display: inline-flex; /* shown, and still centers the number */
+}
+}
+
+/* fin de la seccion hecha con Claude*/
 
 
 /***************** popup menu ******************/
@@ -572,6 +662,11 @@ button {
 .hero__btn {
   display: flex;
   gap: var(--size-sm);
+
+  /* mobile: buttons one under the other, so each one can be full width */
+  @media (max-width: 48rem) {
+    flex-direction: column;
+  }
 }
 
 .hero__block-right {
@@ -868,8 +963,8 @@ button {
   align-items: center;
 
   position: absolute;
-  top: var(--size-sm);
-  right: var(--size-sm);
+  top: var(--size-xs);
+
 }
 
 .product__media {
@@ -890,6 +985,7 @@ button {
   display: block;
   height: auto;
   aspect-ratio: 4/3;
+  object-fit: contain;
   
 }
 
@@ -1057,6 +1153,7 @@ button {
   justify-content: space-between;
   gap: var(--size-sm);
   flex-wrap: wrap;
+  width: 100%;
 }
 
 .page__buttons-left {
