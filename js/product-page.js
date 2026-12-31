@@ -48,7 +48,7 @@ const createProductImage = () => {
   productImage.innerHTML = `
     <source srcset="${product.image}.avif" type="image/avif" />
     <source srcset="${product.image}.webp" type="image/webp" />
-    <img class="product__img" src="${product.image}.jpg" alt="${product.name}" />
+    <img class="product__img" src="${product.image}.jpg" alt="${product.name}" width="800" height="600" />
   `;
   PRODUCT_IMAGE.appendChild(productImage);
 };

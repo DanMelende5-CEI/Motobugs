@@ -2,6 +2,14 @@ import { products } from "./products.js";
 import { createProductCard } from "./cards.js";
 import {updateCartBadge} from "./add-cart.js"
 
+/******************* FONTS ****************************/
+// Google Fonts starts as media="print" so it doesn't block the first paint.
+// This file loads with defer, after the page is drawn: now we turn the fonts on.
+const GOOGLE_FONTS = document.getElementById("google-fonts");
+if (GOOGLE_FONTS) {
+  GOOGLE_FONTS.media = "all";
+}
+
 /******************* POP UPs ****************************/
 
 /* popup menu */

@@ -30,7 +30,7 @@ const createCartRow = (item, product) => `
       <picture>
         <source srcset="${product.image}.avif" type="image/avif" />
         <source srcset="${product.image}.webp" type="image/webp" />
-        <img src="${product.image}.jpg" alt="${product.name}" loading="lazy" />
+        <img src="${product.image}.jpg" alt="${product.name}" width="800" height="600" loading="lazy" />
       </picture>
       <a href="product.html?id=${product.id}" title="See ${product.name}">${product.name}</a>
     </div>

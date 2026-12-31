@@ -15,7 +15,7 @@ export const createProductCard = (product) => {
                 <picture>
                     <source srcset="${product.image}.avif" type="image/avif" media="(min-width: 12.5rem)" />
                     <source srcset="${product.image}.webp" type="image/webp" media="(min-width: 12.5rem)" />
-                    <img class="product__img" src="${product.image}.jpg" alt="${product.name}" loading="lazy" />
+                    <img class="product__img" src="${product.image}.jpg" alt="${product.name}" width="800" height="600" loading="lazy" />
                 </picture>
             </a>
             <button type="button" class="product__fav" data-id="${product.id}" aria-label="Add to favorites" title="Add to favorites">

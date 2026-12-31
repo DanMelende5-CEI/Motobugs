@@ -985,12 +985,16 @@ button {
 .product__fav {
   font: var(--font-h5);
   display: flex;
-  justify-content: flex-end;
+  justify-content: center;
   align-items: center;
 
-  position: absolute;
-  top: var(--size-xs);
+  /* touch target: at least 2.75rem (44px) so it is easy to tap on mobile */
+  width: 2.75rem;
+  height: 2.75rem;
 
+  position: absolute;
+  top: 0;
+  left: 0;
 }
 
 .product__media {
