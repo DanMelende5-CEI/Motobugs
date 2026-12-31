@@ -134,7 +134,7 @@ El código está dividido en módulos ES: unos son compartidos (`products.js`, `
 ##  Sobre el uso de la IA
 
 
-Se ha utilizado Claude Code en sus modelos Opus 5.5  principalmente para refactorizar nombre de variables, clases y nombre de las imágenes y refactors para la optimizacion de performance. También para la creación y solución del responsive del Cart y el checkout.
+Se ha utilizado Claude Code en sus modelos Opus 5.5  principalmente para refactorizar nombre de variables, clases y nombre de las imágenes y refactors para la optimizacion de performance. También para la creación y solución del responsive del Cart y el checkout. Tambien se utilizo para mejorar la accesibilidad. 
 
 
 En cuanto al JS se consultó principalmente en el single-product para manejar la interacción entre las páginas de Store y Cart.
