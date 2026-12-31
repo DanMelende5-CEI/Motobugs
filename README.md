@@ -67,7 +67,11 @@ Cada página carga `js/index.js` y, si lo necesita, su propio script (`store-pag
 
 ### Base del sistema de diseño (`:root`)
 
-- **Colores:** rojo de marca, negro, blanco, grises, éxito, error y sombra.
+- **Colores:** rojo de marca, negro, blanco, grises, éxito, error y sombra. Todos los textos cumplen el contraste mínimo de 4.5:1 (WCAG AA):
+  - `--color-red` (`#e00000`): rojo para texto sobre fondos claros y fondo de los botones rojos.
+  - `--color-red-bright` (`#ff0501`): rojo para texto sobre fondos oscuros (`.section--dark` y `.footer`).
+  - `--color-light-grey` (`#f4f4f4`): fondo de `.section--grey`, lo bastante claro para que el rojo se lea.
+- **Altura de línea:** el `body` usa `line-height: 1.5` fijo, para que el diseño no salte (CLS) cuando terminan de cargar las fuentes de Google.
 - **Escala de espaciados:** de `xs` a `xxl`, más el ancho máximo del contenido (`--size-block`).
 - **Tipografías:** de `h1` a `h5`, párrafo, *eyebrow* y enlace, con tamaño fluido (`clamp`).
 - **Bordes** (negro, gris claro y discontinuo), proporciones *flex* reutilizables y altura de campo de formulario.
