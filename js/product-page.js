@@ -195,3 +195,10 @@ if (product) {
 }
 
 // fin de seccion hecha con claude
+
+// Produce una alerta para indicar que hay un bug.
+PRODUCT_ADD_FAV.addEventListener("click",  () =>{
+alert("OMG a BUG! get the insecticide!")
+
+}
+)
