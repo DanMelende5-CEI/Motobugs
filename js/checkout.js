@@ -2,13 +2,7 @@ import { getProductById } from "./products.js";
 import { PRICE_FORMAT } from "./format.js";
 import { getCart } from "./add-cart.js";
 
-
-
-
 const CHECKOUT_SUMMARY = document.getElementById("checkout-summary");
-
-
-
 
 const createCheckoutProduct = (item, product) => `
                   <div class="order-summary__row">
@@ -18,24 +12,22 @@ const createCheckoutProduct = (item, product) => `
 `;
 
 const createCheckoutSummary = () => {
-    const cart = getCart();
-    let subtotal = 0;
-    let checkoutProduct = "";
+  const cart = getCart();
+  let subtotal = 0;
+  let checkoutProduct = "";
 
+  cart.forEach((item) => {
+    const product = getProductById(item.id);
+    checkoutProduct += createCheckoutProduct(item, getProductById(item.id));
+    subtotal += product.price * item.qty;
+  });
+  let shipping = subtotal * 0.05;
+  if (subtotal > 8000) {
+    shipping = 0;
+  }
 
-
-    cart.forEach((item) => {
-        const product = getProductById(item.id);
-        checkoutProduct += createCheckoutProduct(item, getProductById(item.id));
-        subtotal += product.price * item.qty;
-    });
-    let shipping = subtotal * 0.05;
-if (subtotal > 8000) {
-  shipping = 0;
-}
-
-const total = subtotal + shipping;
-    CHECKOUT_SUMMARY.innerHTML = `
+  const total = subtotal + shipping;
+  CHECKOUT_SUMMARY.innerHTML = `
                 <h2 class="heading-sm">Your Order</h2>
                 <dl>
                   ${checkoutProduct}
@@ -54,12 +46,7 @@ const total = subtotal + shipping;
               </p>
             
    `;
-
 };
-
-
-
-
 
 if (getCart().length === 0) {
   window.location.replace("empty-cart.html");

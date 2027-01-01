@@ -1,7 +1,5 @@
 // products.js
 
-
-
 // Array that holds every bike. Each bike is one object.
 
 export const products = [
@@ -22,10 +20,10 @@ export const products = [
     condition: "Good", // condition of the bike, shown in the specs table
     stock: 3, // units available; the product page can show "Only 3 left"
     image: "media/yamaha-mt07-2021", // main photo: used on the card in the store grid
-    description: "Lightweight and punchy twin, one of the most popular naked bikes for riders moving up to a bigger machine. One owner and full service history." // text shown on the product page
+    description:
+      "Lightweight and punchy twin, one of the most popular naked bikes for riders moving up to a bigger machine. One owner and full service history.", // text shown on the product page
   },
 
-  
   // ---------- 2 - Triumph Street Triple 765 RS ----------
   {
     id: 2,
@@ -43,7 +41,8 @@ export const products = [
     condition: "Good",
     stock: 2,
     image: "media/triumph-street-triple-765-rs-2021",
-    description: "A sharp three-cylinder naked with top-spec suspension and brakes. Quick, precise and full of character on every road."
+    description:
+      "A sharp three-cylinder naked with top-spec suspension and brakes. Quick, precise and full of character on every road.",
   },
 
   // ---------- 3 - Kawasaki Z650 ----------
@@ -63,7 +62,8 @@ export const products = [
     condition: "Like new",
     stock: 1,
     image: "media/kawasaki-z650-2022",
-    description: "Easy to ride, light and agile in the city. Recently serviced, with new tires and a very clean bodywork."
+    description:
+      "Easy to ride, light and agile in the city. Recently serviced, with new tires and a very clean bodywork.",
   },
 
   // ---------- 4 - Yamaha YZF-R6 ----------
@@ -83,8 +83,9 @@ export const products = [
     condition: "Good",
     stock: 2,
     image: "media/yamaha-yzf-r6-2018",
-  
-    description: "A race-bred supersport with a high-revving four-cylinder engine. Precise, light and made for track days."
+
+    description:
+      "A race-bred supersport with a high-revving four-cylinder engine. Precise, light and made for track days.",
   },
 
   // ---------- 5 - KTM 890 Duke R ----------
@@ -104,8 +105,9 @@ export const products = [
     condition: "Good",
     stock: 4,
     image: "media/ktm-890-duke-r-2021",
-  
-    description: "Aggressive parallel twin with a very light chassis and adjustable suspension. Pure fun on twisty roads."
+
+    description:
+      "Aggressive parallel twin with a very light chassis and adjustable suspension. Pure fun on twisty roads.",
   },
 
   // ---------- 6 - Ducati Panigale V4 S ----------
@@ -125,7 +127,8 @@ export const products = [
     condition: "Good",
     stock: 1,
     image: "media/ducati-panigale-v4-s-2020",
-    description: "Italian superbike with a V4 engine and race-inspired electronics. For experienced riders who want maximum performance."
+    description:
+      "Italian superbike with a V4 engine and race-inspired electronics. For experienced riders who want maximum performance.",
   },
 
   // ---------- 7 - BMW R 1250 GS (long name on purpose, used for the visual overflow bug) ----------
@@ -145,7 +148,8 @@ export const products = [
     condition: "Good",
     stock: 4,
     image: "media/bmw-r1250gs-adventure-2020-white",
-    description: "The reference adventure touring bike. Includes panniers, heated grips and a full service record. Ready for any long trip."
+    description:
+      "The reference adventure touring bike. Includes panniers, heated grips and a full service record. Ready for any long trip.",
   },
 
   // ---------- 8 - Suzuki V-Strom 650 ----------
@@ -165,8 +169,9 @@ export const products = [
     condition: "Good",
     stock: 2,
     image: "media/suzuki-v-strom-650-2019",
-    
-    description: "A reliable and comfortable all-rounder with a tall windscreen. Great value for commuting and touring."
+
+    description:
+      "A reliable and comfortable all-rounder with a tall windscreen. Great value for commuting and touring.",
   },
 
   // ---------- 9 - Honda Africa Twin Adventure Sports ----------
@@ -186,7 +191,8 @@ export const products = [
     condition: "Good",
     stock: 1,
     image: "media/honda-africa-twin-2021",
-    description: "A big adventure twin with a large fuel tank and long-travel suspension. Just as happy on gravel tracks as on the motorway."
+    description:
+      "A big adventure twin with a large fuel tank and long-travel suspension. Just as happy on gravel tracks as on the motorway.",
   },
 
   // ---------- 10 - Vespa GTS 300 ----------
@@ -206,7 +212,8 @@ export const products = [
     condition: "Like new",
     stock: 3,
     image: "media/vespa-gts-300-2022",
-    description: "The classic Italian scooter with its steel body and timeless style, now with enough power for the ring road."
+    description:
+      "The classic Italian scooter with its steel body and timeless style, now with enough power for the ring road.",
   },
 
   // ---------- 11 - Honda Forza 125 ----------
@@ -226,8 +233,9 @@ export const products = [
     condition: "Good",
     stock: 3,
     image: "media/honda-forza-125-2021-black",
-  
-    description: "A comfortable maxi-scooter with an adjustable windscreen and room for a full-face helmet under the seat."
+
+    description:
+      "A comfortable maxi-scooter with an adjustable windscreen and room for a full-face helmet under the seat.",
   },
 
   // ---------- 12 - Yamaha NMAX 125 ----------
@@ -247,8 +255,9 @@ export const products = [
     condition: "Like new",
     stock: 2,
     image: "media/yamaha-nmax-125-2023",
-    
-    description: "A modern urban scooter with large wheels for stability and a digital dashboard. Barely used."
+
+    description:
+      "A modern urban scooter with large wheels for stability and a digital dashboard. Barely used.",
   },
 
   // ---------- 13 - Royal Enfield Interceptor 650 ----------
@@ -268,8 +277,9 @@ export const products = [
     condition: "Good",
     stock: 2,
     image: "media/royal-enfield-interceptor-650-2022",
- 
-    description: "A classic roadster with a smooth parallel twin and a retro look. Relaxed, simple and easy to love."
+
+    description:
+      "A classic roadster with a smooth parallel twin and a retro look. Relaxed, simple and easy to love.",
   },
 
   // ---------- 14 - Triumph Bonneville Bobber ----------
@@ -289,7 +299,8 @@ export const products = [
     condition: "Like new",
     stock: 1,
     image: "media/triumph-bonneville-bobber-2021",
-    description: "A minimalist bobber with a floating single seat and a torquey twin engine. Built for relaxed rides with style."
+    description:
+      "A minimalist bobber with a floating single seat and a torquey twin engine. Built for relaxed rides with style.",
   },
 
   // ---------- 15 - Harley-Davidson Iron 883 ----------
@@ -310,7 +321,8 @@ export const products = [
     stock: 1,
     image: "media/harley-davidson-iron-883-2019",
 
-    description: "A dark, stripped-back cruiser with the classic V-twin sound. Low seat and easy handling in town."
+    description:
+      "A dark, stripped-back cruiser with the classic V-twin sound. Low seat and easy handling in town.",
   },
 
   // ---------- 16 - Husqvarna Svartpilen 401 ----------
@@ -330,9 +342,10 @@ export const products = [
     condition: "Like new",
     stock: 2,
     image: "media/husqvarna-svartpilen-401-2024",
-   
-    description: "A light street scrambler with wide handlebars and chunky tires. Agile in the city and fun on dirt roads."
-  }
-]; 
+
+    description:
+      "A light street scrambler with wide handlebars and chunky tires. Agile in the city and fun on dirt roads.",
+  },
+];
 
 export const getProductById = (id) => products.find((p) => p.id === id);

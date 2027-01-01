@@ -52,19 +52,20 @@ const applyFilters = () => {
     result = [...result].sort((a, b) => b.price - a.price);
   }
 
-   if (SORT_FILTER.value === "year-desc") {
+  if (SORT_FILTER.value === "year-desc") {
     result = [...result].sort((a, b) => b.year - a.year);
   }
   if (SORT_FILTER.value === "km-asc") {
     result = [...result].sort((a, b) => a.km - b.km); // lowest km first
   }
   if (searchText !== "") {
-  const text = searchText.trim().toLowerCase();
-  result = result.filter((product) =>
-    product.name.toLowerCase().includes(text) ||
-    product.brand.toLowerCase().includes(text)
-  );
-}
+    const text = searchText.trim().toLowerCase();
+    result = result.filter(
+      (product) =>
+        product.name.toLowerCase().includes(text) ||
+        product.brand.toLowerCase().includes(text),
+    );
+  }
 
   showProducts(result);
 };

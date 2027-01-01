@@ -4,9 +4,6 @@ import { createProductCard } from "./cards.js";
 import { addToCart } from "./add-cart.js";
 import { setupQuantity } from "./quantity.js";
 
-
-
-
 //Variables
 
 const PRODUCT_IMAGE = document.getElementById("product-img");
@@ -27,7 +24,6 @@ const PRODUCT_ACTIONS = document.getElementById("product-actions");
 const PRODUCT_ADD_BTN = document.getElementById("product-add-btn");
 const PRODUCT_ADD_FAV = document.getElementById("product-add-fav");
 
-
 const INTEREST_RATE = 0.1; // 10%
 
 // codigo hecho por claude para traer las imagenes y el seguimiento de los enventos.
@@ -37,7 +33,6 @@ const params = new URLSearchParams(window.location.search);
 const id = Number(params.get("id"));
 
 // 2. Find that bike in the array  esta funcion se va a exportar a distintos modulos para manejar el carrito
-
 
 const product = getProductById(id);
 
@@ -124,16 +119,14 @@ const productDescription = () => {
 
 // Funcion que maneja el incrementar productos
 
-
-const productAddCartBtn = () =>{
+const productAddCartBtn = () => {
   PRODUCT_ADD_BTN.addEventListener("click", (e) => {
-        e.preventDefault();
-        addToCart(product.id, Number(QUANTITY.value));
-       PRODUCT_ADD_BTN.textContent = "Added to the cart"
-        console.log(PRODUCT_ADD_BTN);
-    });
-}
-
+    e.preventDefault();
+    addToCart(product.id, Number(QUANTITY.value));
+    PRODUCT_ADD_BTN.textContent = "Added to the cart";
+    console.log(PRODUCT_ADD_BTN);
+  });
+};
 
 //funcion que maneja el financiamiento
 
@@ -161,18 +154,16 @@ const calcFinanceSimulator = () => {
   TOTAL_PAY.textContent = PRICE_FORMAT.format(total);
 };
 
-
-
-
 // hecho con claude. Maneja si no existe la moto y productos relacionados
 
-
-
 const createRelated = () => {
-  const related = products.filter((bike) =>
-    bike.id !== product.id &&
-    (bike.brand === product.brand ||
-     bike.type === product.type)).slice(0 , 4);
+  const related = products
+    .filter(
+      (bike) =>
+        bike.id !== product.id &&
+        (bike.brand === product.brand || bike.type === product.type),
+    )
+    .slice(0, 4);
 
   related.forEach((bike) => {
     RELATED_GRID.appendChild(createProductCard(bike));
@@ -197,13 +188,10 @@ if (product) {
     <p>This bike doesn't exist or was sold.</p>
     <a class="btn btn--red" href="store.html" title="Back to the store">Back to the store</a>
   `;
-  FINANCING.classList.remove('financing');
-  FINANCING.classList.add('hidden');
-  PRODUCT_ACTIONS.classList.remove('product__actions');
-  PRODUCT_ACTIONS.classList.add('hidden');
-
-
+  FINANCING.classList.remove("financing");
+  FINANCING.classList.add("hidden");
+  PRODUCT_ACTIONS.classList.remove("product__actions");
+  PRODUCT_ACTIONS.classList.add("hidden");
 }
-
 
 // fin de seccion hecha con claude

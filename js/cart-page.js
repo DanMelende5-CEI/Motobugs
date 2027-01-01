@@ -1,4 +1,10 @@
-import { getCart, setQty, clearCart, removeFromCart, saveCart} from "./add-cart.js";
+import {
+  getCart,
+  setQty,
+  clearCart,
+  removeFromCart,
+  saveCart,
+} from "./add-cart.js";
 import { getProductById } from "./products.js";
 import { PRICE_FORMAT } from "./format.js";
 import { setupQuantity } from "./quantity.js";
@@ -95,17 +101,17 @@ export const createOrderSummary = () => {
     const product = getProductById(item.id);
     subtotal += product.price * item.qty;
   });
-  
-let discount = 0;
-if (discountApplied) {
-  discount = subtotal * 0.1; 
-}
+
+  let discount = 0;
+  if (discountApplied) {
+    discount = subtotal * 0.1;
+  }
 
   let shipping = (5 / 100) * subtotal;
   if (subtotal > 8000) {
     shipping = 0;
   }
-  const total = subtotal - discount + shipping
+  const total = subtotal - discount + shipping;
 
   ORDER_SUMMARY.innerHTML = `
     <h2 class="heading-sm">Order summary</h2>
@@ -151,10 +157,10 @@ CLEAR_CART.addEventListener("click", handleClearCart);
 DISCOUNT_FORM.addEventListener("submit", (e) => {
   e.preventDefault(); // don't reload the page
   discountApplied = DISCOUNT_INPUT.value === DISCOUNT_CODE;
-  if(discountApplied){
-saveCart(discountApplied);
+  if (discountApplied) {
+    saveCart(discountApplied);
   }
-  
-  console.log("hola")
+
+  console.log("hola");
   createOrderSummary();
 });

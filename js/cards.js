@@ -2,14 +2,13 @@ import { PRICE_FORMAT, KM_FORMAT, calcMonthlyFee } from "./format.js";
 import { addToCart } from "./add-cart.js";
 
 export const createProductCard = (product) => {
-    const monthlyFee = calcMonthlyFee(product.price);
-    const productCard = document.createElement("li");
-    const article = document.createElement("article");
-    const addButton = document.createElement("button");
+  const monthlyFee = calcMonthlyFee(product.price);
+  const productCard = document.createElement("li");
+  const article = document.createElement("article");
+  const addButton = document.createElement("button");
 
-    article.className = "product__card";
-    article.innerHTML =
-        `
+  article.className = "product__card";
+  article.innerHTML = `
         <div class="product__media">
             <a class="product__link" href="product.html?id=${product.id}" title="See ${product.name}">
                 <picture>
@@ -33,21 +32,20 @@ export const createProductCard = (product) => {
         <span> or ${PRICE_FORMAT.format(monthlyFee)} /month </span>
     `;
 
-    addButton.className = "btn btn--add-cart";
-    addButton.id = `${product.id}`;
-    addButton.textContent = "add to cart";
-    addButton.type = "button";
-    addButton.title = `Add ${product.name} to the cart`;
+  addButton.className = "btn btn--add-cart";
+  addButton.id = `${product.id}`;
+  addButton.textContent = "add to cart";
+  addButton.type = "button";
+  addButton.title = `Add ${product.name} to the cart`;
 
-    addButton.addEventListener("click", (e) => {
-        e.preventDefault();
-        addToCart(product.id);
-        addButton.textContent = "Added to the cart"
-        
-    });
+  addButton.addEventListener("click", (e) => {
+    e.preventDefault();
+    addToCart(product.id);
+    addButton.textContent = "Added to the cart";
+  });
 
-    article.appendChild(addButton);
-    productCard.appendChild(article);
+  article.appendChild(addButton);
+  productCard.appendChild(article);
 
-    return productCard;
+  return productCard;
 };

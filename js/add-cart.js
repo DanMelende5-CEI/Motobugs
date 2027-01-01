@@ -1,7 +1,5 @@
 import { getProductById } from "./products.js";
 
-
-
 // Codigo hecho con la ayuda de claude Maneja el guardado del carrito en Local Storore y se llama desde single-product y cards.
 
 const CART_KEY = "motobugs-cart";
@@ -12,8 +10,7 @@ export const getCart = () => JSON.parse(localStorage.getItem(CART_KEY)) || [];
 export const saveCart = (cart) => {
   localStorage.setItem(CART_KEY, JSON.stringify(cart));
   updateCartBadge();
-}
-   
+};
 
 export const addToCart = (id, qty = 1) => {
   const cart = getCart();
@@ -35,7 +32,6 @@ export const setQty = (id, qty) => {
   saveCart(cart);
 };
 
-
 export const removeFromCart = (id) => {
   saveCart(getCart().filter((i) => i.id !== id));
 };
@@ -50,11 +46,9 @@ export const getCartCount = () => {
   return count;
 };
 
-  
 export const updateCartBadge = () => {
-const POPUP_CART_BADGE = document.getElementById("popup-cart-badge");
-const CART_BADGE = document.getElementById("cart-badge");
-
+  const POPUP_CART_BADGE = document.getElementById("popup-cart-badge");
+  const CART_BADGE = document.getElementById("cart-badge");
 
   if (!CART_BADGE) return; // index.html has no cart link
 
@@ -67,10 +61,8 @@ const CART_BADGE = document.getElementById("cart-badge");
     POPUP_CART_BADGE.classList.add("cart__badge--visible");
   } else {
     CART_BADGE.classList.remove("cart__badge--visible");
-     POPUP_CART_BADGE.classList.remove("cart__badge--visible");
+    POPUP_CART_BADGE.classList.remove("cart__badge--visible");
   }
 };
-
-
 
 // fin de codigo hecho con claude

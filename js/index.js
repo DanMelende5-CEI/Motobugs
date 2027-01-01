@@ -1,49 +1,44 @@
 import { products } from "./products.js";
 import { createProductCard } from "./cards.js";
-import {updateCartBadge} from "./add-cart.js"
+import { updateCartBadge } from "./add-cart.js";
 
 /******************* POP UPs ****************************/
 
 /* popup menu */
-const  TRIGGER_MENU = document.getElementById('trigger-menu');
-const POP_MENU = document.getElementById('popup-menu');
-const CLOSE_POP = document.getElementById('close-menu');
+const TRIGGER_MENU = document.getElementById("trigger-menu");
+const POP_MENU = document.getElementById("popup-menu");
+const CLOSE_POP = document.getElementById("close-menu");
 const POPUP_SEARCH_BIKES = document.getElementById("popup-search-bikes");
 const POPUP_MENU_BIKES = document.getElementById("popup-menu-bikes");
 
-
 // handlers: named functions, so each listener says what it does
 const openMenu = () => {
-  POP_MENU.classList.add('active');
+  POP_MENU.classList.add("active");
 };
 
 const closeMenu = () => {
-  POP_MENU.classList.remove('active');
+  POP_MENU.classList.remove("active");
 };
 
-TRIGGER_MENU.addEventListener('click', openMenu);
-CLOSE_POP.addEventListener('click', closeMenu);
-
-
+TRIGGER_MENU.addEventListener("click", openMenu);
+CLOSE_POP.addEventListener("click", closeMenu);
 
 /* Search box */
-const  TRIGGER_SEARCH = document.getElementById('trigger-search');
-const POP_SEARCH = document.getElementById('popup-search');
-const CLOSE_SEARCH = document.getElementById('close-search');
-
-
+const TRIGGER_SEARCH = document.getElementById("trigger-search");
+const POP_SEARCH = document.getElementById("popup-search");
+const CLOSE_SEARCH = document.getElementById("close-search");
 
 const openSearch = () => {
-  POP_SEARCH.classList.add('active');
+  POP_SEARCH.classList.add("active");
 };
 
 const closeSearch = () => {
-  POP_SEARCH.classList.remove('active');
+  POP_SEARCH.classList.remove("active");
 };
 
 if (TRIGGER_SEARCH) {
-  TRIGGER_SEARCH.addEventListener('click', openSearch);
-  CLOSE_SEARCH.addEventListener('click', closeSearch);
+  TRIGGER_SEARCH.addEventListener("click", openSearch);
+  CLOSE_SEARCH.addEventListener("click", closeSearch);
 }
 
 // Seccion hecha con claude para manejar los cards en el popup y el cart badge
